@@ -1,0 +1,1178 @@
+<project title="Diagrama unifilar do sistema de refrigeração híbrido fotovoltaico diesel" version="0.100.0">
+    <titleblocktemplates>
+        <titleblocktemplate name="Sidney">
+            <information/>
+            <logos/>
+            <grid cols="t22%;r100%;t22%;" rows="25;25;">
+                <field col="0" displaylabel="true" name="Sidney Teodoro Araujo JFunior" align="left" hadjust="true" row="0" valign="center">
+                    <value>
+                        <translation lang="en">Sidney Teodoro Araujo Junior</translation>
+                    </value>
+                    <label>
+                        <translation lang="ar">المؤلف</translation>
+                        <translation lang="ca">Autor</translation>
+                        <translation lang="cs">Autor</translation>
+                        <translation lang="da">Forfatter</translation>
+                        <translation lang="de">Autor</translation>
+                        <translation lang="el">Σχεδίαση</translation>
+                        <translation lang="en">Author</translation>
+                        <translation lang="es">Autor</translation>
+                        <translation lang="fr">Auteur</translation>
+                        <translation lang="hr">Autor</translation>
+                        <translation lang="it">Autore</translation>
+                        <translation lang="pl">Autor</translation>
+                        <translation lang="pt">Autor</translation>
+                        <translation lang="pt_BR">Autor</translation>
+                        <translation lang="ro">Autor</translation>
+                        <translation lang="ru">Автор</translation>
+                        <translation lang="zh">作者</translation>
+                    </label>
+                </field>
+                <field col="1" displaylabel="false" name="Projetista Tecnico em Eletrotécnica" rowspan="1" align="center" hadjust="true" row="0" valign="center">
+                    <value>
+                        <translation lang="en">Projetista Técnico em Eletrotécnica</translation>
+                    </value>
+                    <label>
+                        <translation lang="ar">عنوان</translation>
+                        <translation lang="ca">Títol</translation>
+                        <translation lang="cs">Název</translation>
+                        <translation lang="da">Titel</translation>
+                        <translation lang="de">Titel</translation>
+                        <translation lang="en">Title</translation>
+                        <translation lang="es">Título</translation>
+                        <translation lang="fr">Titre</translation>
+                        <translation lang="hr">Naslov</translation>
+                        <translation lang="it">Titolo</translation>
+                        <translation lang="pl">Tytuł</translation>
+                        <translation lang="pt">Título</translation>
+                        <translation lang="pt_BR">Título</translation>
+                        <translation lang="ro">Titlu</translation>
+                        <translation lang="ru">Название</translation>
+                        <translation lang="zh">职称</translation>
+                    </label>
+                </field>
+                <field col="2" displaylabel="true" name="V.1" align="left" hadjust="true" row="0" valign="center">
+                    <value>
+                        <translation lang="en">V.1</translation>
+                    </value>
+                    <label>
+                        <translation lang="ar">ملف</translation>
+                        <translation lang="ca">Fitxer</translation>
+                        <translation lang="cs">Soubor</translation>
+                        <translation lang="da">Filnavn</translation>
+                        <translation lang="de">Datei</translation>
+                        <translation lang="el">Αρχείο</translation>
+                        <translation lang="en">File</translation>
+                        <translation lang="es">Archivo</translation>
+                        <translation lang="fr">Fichier</translation>
+                        <translation lang="hr">Datoteka</translation>
+                        <translation lang="it">File</translation>
+                        <translation lang="pl">Plik</translation>
+                        <translation lang="pt">Ficheiro</translation>
+                        <translation lang="pt_BR">Arquivo</translation>
+                        <translation lang="ro">Fisier</translation>
+                        <translation lang="ru">Файл</translation>
+                        <translation lang="zh">文件名</translation>
+                    </label>
+                </field>
+                <field col="0" displaylabel="true" name="date" align="left" hadjust="true" row="1" valign="center">
+                    <value>
+                        <translation lang="en">%date</translation>
+                    </value>
+                    <label>
+                        <translation lang="ar">تاريخ</translation>
+                        <translation lang="ca">Data</translation>
+                        <translation lang="cs">Datum</translation>
+                        <translation lang="da">Dato</translation>
+                        <translation lang="de">Datum</translation>
+                        <translation lang="el">Ημ/νία</translation>
+                        <translation lang="en">Date</translation>
+                        <translation lang="es">Fecha</translation>
+                        <translation lang="fr">Date</translation>
+                        <translation lang="hr">Datum</translation>
+                        <translation lang="it">Data</translation>
+                        <translation lang="pl">Data</translation>
+                        <translation lang="pt">Data</translation>
+                        <translation lang="pt_BR">Data</translation>
+                        <translation lang="ro">Data</translation>
+                        <translation lang="ru">Дата</translation>
+                        <translation lang="zh">日期</translation>
+                    </label>
+                </field>
+                <field col="2" displaylabel="true" name="folio" align="left" hadjust="true" row="1" valign="center">
+                    <value>
+                        <translation lang="en">%folio</translation>
+                    </value>
+                    <label>
+                        <translation lang="ar">صفحة</translation>
+                        <translation lang="ca">Folio</translation>
+                        <translation lang="cs">Folio</translation>
+                        <translation lang="da">Ark</translation>
+                        <translation lang="de">Seite</translation>
+                        <translation lang="el">Σελίδα</translation>
+                        <translation lang="en">Folio</translation>
+                        <translation lang="es">Folio</translation>
+                        <translation lang="fr">Folio</translation>
+                        <translation lang="hr">List</translation>
+                        <translation lang="it">Foglio</translation>
+                        <translation lang="pl">Arkusz</translation>
+                        <translation lang="pt">Folha</translation>
+                        <translation lang="pt_BR">Folha</translation>
+                        <translation lang="ro">Pagina</translation>
+                        <translation lang="ru">Фолио</translation>
+                        <translation lang="zh">当前页</translation>
+                    </label>
+                </field>
+            </grid>
+        </titleblocktemplate>
+    </titleblocktemplates>
+    <properties>
+        <property name="saveddate" show="1">01/12/2026</property>
+        <property name="saveddate-eu" show="1">01-12-2026</property>
+        <property name="saveddate-us" show="1">2026-12-01</property>
+        <property name="savedfilename" show="1">Diagrama unifilar do sistema de refrigeração híbrido fotovoltaico diesel</property>
+        <property name="savedfilepath" show="1">E:/industrial_automation/QElectroTech/Diagrama unifilar do sistema de refrigeração híbrido fotovoltaico diesel.qet</property>
+        <property name="savedtime" show="1">20:30</property>
+    </properties>
+    <newdiagrams>
+        <border cols="17" colsize="60" rows="8" displaycols="true" displayrows="true" rowsize="80"/>
+        <inset date="null" title="" auto_page_num="" displayAt="bottom" filename="" author="" plant="" locmach="" indexrev="" folio="%id/%total" version=""/>
+        <conductors num="_" conductor_color="" type="multi" displaytext="1" onetextperfolio="0" vertirotatetext="270" color2="#000000" horizrotatetext="0" bicolor="false" condsize="1" numsize="7" tension_protocol="" bus="" dash-size="2" conductor_section="" vertical-alignment="AlignRight" function="" horizontal-alignment="AlignBottom" text_color="#000000" cable="" formula=""/>
+        <report label="%f-%l%c"/>
+        <xrefs>
+            <xref type="protection" displayhas="cross" offset="0" slave_label="(%f-%l%c)" showpowerctc="true" delayprefix="" switchprefix="" powerprefix="" snapto="label" xrefpos="" master_label="%f-%l%c"/>
+            <xref type="coil" displayhas="cross" offset="40" slave_label="(%f-%l%c)" showpowerctc="true" delayprefix="" switchprefix="" powerprefix="" snapto="label" xrefpos="AlignTop" master_label="%f-%l%c"/>
+            <xref type="commutator" displayhas="cross" offset="0" slave_label="(%f-%l%c)" showpowerctc="true" delayprefix="" switchprefix="" powerprefix="" snapto="label" xrefpos="" master_label="%f-%l%c"/>
+        </xrefs>
+        <conductors_autonums freeze_new_conductors="false" current_autonum=""/>
+        <folio_autonums/>
+        <element_autonums freeze_new_elements="false" current_autonum=""/>
+    </newdiagrams>
+    <diagram colsize="60" indexrev="" displaycols="true" plant="" locmach="" title="" rows="8" rowsize="80" height="660" filename="" order="1" date="20261201" author="" version="0.100.0" freezeNewConductor="false" cols="17" titleblocktemplateCollection="embedded" displayAt="bottom" auto_page_num="Créer un Folio Numérotation Auto" folio="%id/%total" displayrows="true" freezeNewElement="false" titleblocktemplate="Sidney">
+        <defaultconductor num="_" conductor_color="" type="multi" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" bicolor="false" condsize="1" numsize="7" tension_protocol="" bus="" dash-size="2" conductor_section="" vertical-alignment="AlignRight" function="" horizontal-alignment="AlignBottom" text_color="#000000" cable="" formula=""/>
+        <inputs>
+            <input x="70" y="310" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:28pt; font-weight:600;&quot;>Diagrama unifilar do sistema de refrigeração híbrido &lt;/span>&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:28pt; font-weight:600;&quot;>                          fotovoltaico diesel&lt;/span>&lt;/p>&lt;/body>&lt;/html>"/>
+        </inputs>
+    </diagram>
+    <diagram colsize="60" indexrev="" displaycols="true" plant="" locmach="" title="" rows="8" rowsize="80" height="660" filename="" order="2" date="20261201" author="" version="0.100.0" freezeNewConductor="false" cols="17" titleblocktemplateCollection="embedded" displayAt="bottom" auto_page_num="Créer un Folio Numérotation Auto" folio="%id/%total" displayrows="true" freezeNewElement="false" titleblocktemplate="Sidney">
+        <defaultconductor num="_" conductor_color="" type="multi" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" bicolor="false" condsize="1" numsize="7" tension_protocol="" bus="" dash-size="2" conductor_section="" vertical-alignment="AlignRight" function="" horizontal-alignment="AlignBottom" text_color="#000000" cable="" formula=""/>
+        <elements>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/130_terminals_terminal_strips/borne_finale.elmt" x="900" y="90" z="10" freezeLabel="false" prefix="" uuid="{2b01da93-fea4-4cf9-9d75-f11689d6db66}" orientation="3">
+                <terminals>
+                    <terminal x="0" y="-6" id="0" orientation="0"/>
+                </terminals>
+                <inputs/>
+                <elementInformations/>
+                <properties>
+                    <element_type terminal_led="false" terminal_type="generic" terminal_function="generic"/>
+                </properties>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-2.5" rotation="0" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{78f17fcf-32cb-4a1f-90ee-a826d271c56f}" keep_visual_rotation="false" text_from="UserText" Valignment="AlignTop">
+                        <text></text>
+                    </dynamic_elmt_text>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-18" rotation="0" font="Liberation Sans,10,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{53e17f71-2af7-4180-a7e5-500f01a9ec1d}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/130_terminals_terminal_strips/borne_finale.elmt" x="100" y="540" z="10" freezeLabel="false" prefix="" uuid="{1b96d372-8543-4a43-aa2d-4f743564901e}" orientation="3">
+                <terminals>
+                    <terminal x="0" y="-6" id="1" orientation="0"/>
+                </terminals>
+                <inputs/>
+                <elementInformations/>
+                <properties>
+                    <element_type terminal_led="false" terminal_type="generic" terminal_function="generic"/>
+                </properties>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-2.5" rotation="0" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{78f17fcf-32cb-4a1f-90ee-a826d271c56f}" keep_visual_rotation="false" text_from="UserText" Valignment="AlignTop">
+                        <text></text>
+                    </dynamic_elmt_text>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-18" rotation="0" font="Liberation Sans,10,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{53e17f71-2af7-4180-a7e5-500f01a9ec1d}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/130_terminals_terminal_strips/borne_finale.elmt" x="690" y="90" z="10" freezeLabel="false" prefix="" uuid="{60791f71-63dc-46bb-95b9-244771413d44}" orientation="1">
+                <terminals>
+                    <terminal x="0" y="-6" id="2" orientation="0"/>
+                </terminals>
+                <inputs/>
+                <elementInformations/>
+                <properties>
+                    <element_type terminal_led="false" terminal_type="generic" terminal_function="generic"/>
+                </properties>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-2.5" rotation="0" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{78f17fcf-32cb-4a1f-90ee-a826d271c56f}" keep_visual_rotation="false" text_from="UserText" Valignment="AlignTop">
+                        <text></text>
+                    </dynamic_elmt_text>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-18" rotation="0" font="Liberation Sans,10,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{53e17f71-2af7-4180-a7e5-500f01a9ec1d}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/130_terminals_terminal_strips/borne_finale.elmt" x="540" y="90" z="10" freezeLabel="false" prefix="" uuid="{79d3d353-0a5d-4879-9d8c-e35d41a901a6}" orientation="3">
+                <terminals>
+                    <terminal x="0" y="-6" id="3" orientation="0"/>
+                </terminals>
+                <inputs/>
+                <elementInformations/>
+                <properties>
+                    <element_type terminal_led="false" terminal_type="generic" terminal_function="generic"/>
+                </properties>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-2.5" rotation="0" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{78f17fcf-32cb-4a1f-90ee-a826d271c56f}" keep_visual_rotation="false" text_from="UserText" Valignment="AlignTop">
+                        <text></text>
+                    </dynamic_elmt_text>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-18" rotation="0" font="Liberation Sans,10,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{53e17f71-2af7-4180-a7e5-500f01a9ec1d}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/130_terminals_terminal_strips/borne_continuite.elmt" x="140" y="90" z="10" freezeLabel="false" prefix="" uuid="{f4e2bccf-94c5-4d52-a1d9-e10d07917350}" orientation="1">
+                <terminals>
+                    <terminal x="0" y="-6" id="4" orientation="0"/>
+                    <terminal x="0" y="6" id="5" orientation="2"/>
+                </terminals>
+                <inputs/>
+                <elementInformations/>
+                <properties>
+                    <element_type terminal_led="false" terminal_type="generic" terminal_function="generic"/>
+                </properties>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-2.5" rotation="0" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{97c4ee3f-e459-4837-821f-7a10a4ceccc0}" keep_visual_rotation="false" text_from="UserText" Valignment="AlignTop">
+                        <text></text>
+                    </dynamic_elmt_text>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-18" rotation="0" font="Liberation Sans,10,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{0e09d868-1d8e-4210-81ac-3f2cc0fda4ac}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/130_terminals_terminal_strips/borne_continuite.elmt" x="320" y="90" z="10" freezeLabel="false" prefix="" uuid="{d23c360a-7ce6-42a7-a955-29d4d498b692}" orientation="1">
+                <terminals>
+                    <terminal x="0" y="-6" id="6" orientation="0"/>
+                    <terminal x="0" y="6" id="7" orientation="2"/>
+                </terminals>
+                <inputs/>
+                <elementInformations/>
+                <properties>
+                    <element_type terminal_led="false" terminal_type="generic" terminal_function="generic"/>
+                </properties>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-2.5" rotation="0" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{97c4ee3f-e459-4837-821f-7a10a4ceccc0}" keep_visual_rotation="false" text_from="UserText" Valignment="AlignTop">
+                        <text></text>
+                    </dynamic_elmt_text>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-18" rotation="0" font="Liberation Sans,10,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{0e09d868-1d8e-4210-81ac-3f2cc0fda4ac}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/130_terminals_terminal_strips/borne_continuite.elmt" x="790" y="330" z="10" freezeLabel="false" prefix="" uuid="{ffbc957c-4dfa-4d5f-baa4-7851fe023f88}" orientation="2">
+                <terminals>
+                    <terminal x="0" y="-6" id="8" orientation="0"/>
+                    <terminal x="0" y="6" id="9" orientation="2"/>
+                </terminals>
+                <inputs/>
+                <elementInformations/>
+                <properties>
+                    <element_type terminal_led="false" terminal_type="generic" terminal_function="generic"/>
+                </properties>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-2.5" rotation="0" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{97c4ee3f-e459-4837-821f-7a10a4ceccc0}" keep_visual_rotation="false" text_from="UserText" Valignment="AlignTop">
+                        <text></text>
+                    </dynamic_elmt_text>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-18" rotation="0" font="Liberation Sans,10,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{0e09d868-1d8e-4210-81ac-3f2cc0fda4ac}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/130_terminals_terminal_strips/borne_continuite.elmt" x="790" y="270" z="10" freezeLabel="false" prefix="" uuid="{4cabf556-ab86-4d8a-ab63-025aa2580610}" orientation="2">
+                <terminals>
+                    <terminal x="0" y="-6" id="10" orientation="0"/>
+                    <terminal x="0" y="6" id="11" orientation="2"/>
+                </terminals>
+                <inputs/>
+                <elementInformations/>
+                <properties>
+                    <element_type terminal_led="false" terminal_type="generic" terminal_function="generic"/>
+                </properties>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-2.5" rotation="0" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{97c4ee3f-e459-4837-821f-7a10a4ceccc0}" keep_visual_rotation="false" text_from="UserText" Valignment="AlignTop">
+                        <text></text>
+                    </dynamic_elmt_text>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-18" rotation="0" font="Liberation Sans,10,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{0e09d868-1d8e-4210-81ac-3f2cc0fda4ac}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/con_simple.elmt" x="190" y="90" z="10" freezeLabel="false" prefix="" uuid="{27638fb1-044e-4be2-9219-bb90cd3a57ec}" orientation="1">
+                <terminals>
+                    <terminal x="0" y="-16" id="12" orientation="0"/>
+                    <terminal x="0" y="16" id="13" orientation="2"/>
+                </terminals>
+                <inputs/>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="2.75" y="-9.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{3c6a6b03-dfe6-4ce9-9dc1-3c28268ce7ce}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/con_simple.elmt" x="260" y="90" z="10" freezeLabel="false" prefix="" uuid="{00ebe26e-42a0-46f8-937d-1f1cdf2730a7}" orientation="1">
+                <terminals>
+                    <terminal x="0" y="-16" id="14" orientation="0"/>
+                    <terminal x="0" y="16" id="15" orientation="2"/>
+                </terminals>
+                <inputs/>
+                <elementInformations/>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="2.75" y="-9.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{3c6a6b03-dfe6-4ce9-9dc1-3c28268ce7ce}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/130_terminals_terminal_strips/borne_finale.elmt" x="790" y="460" z="10" freezeLabel="false" prefix="" uuid="{f535b12a-8107-4069-a5c0-a2cb304e0abc}" orientation="0">
+                <terminals>
+                    <terminal x="0" y="-6" id="16" orientation="0"/>
+                </terminals>
+                <inputs/>
+                <elementInformations/>
+                <properties>
+                    <element_type terminal_led="false" terminal_type="generic" terminal_function="generic"/>
+                </properties>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-2.5" rotation="0" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{78f17fcf-32cb-4a1f-90ee-a826d271c56f}" keep_visual_rotation="false" text_from="UserText" Valignment="AlignTop">
+                        <text></text>
+                    </dynamic_elmt_text>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-18" rotation="0" font="Liberation Sans,10,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{53e17f71-2af7-4180-a7e5-500f01a9ec1d}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/130_terminals_terminal_strips/borne_finale.elmt" x="440" y="470" z="10" freezeLabel="false" prefix="" uuid="{02048e68-6701-47a0-a7f9-382b171dd2cb}" orientation="0">
+                <terminals>
+                    <terminal x="0" y="-6" id="17" orientation="0"/>
+                </terminals>
+                <inputs/>
+                <elementInformations/>
+                <properties>
+                    <element_type terminal_led="false" terminal_type="generic" terminal_function="generic"/>
+                </properties>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-2.5" rotation="0" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{78f17fcf-32cb-4a1f-90ee-a826d271c56f}" keep_visual_rotation="false" text_from="UserText" Valignment="AlignTop">
+                        <text></text>
+                    </dynamic_elmt_text>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-18" rotation="0" font="Liberation Sans,10,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{53e17f71-2af7-4180-a7e5-500f01a9ec1d}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/con_simple.elmt" x="790" y="300" z="10" freezeLabel="false" prefix="" uuid="{b8b1c34d-d5b5-4d11-86bd-a15a48ca0b33}" orientation="0">
+                <terminals>
+                    <terminal x="0" y="-16" id="18" orientation="0"/>
+                    <terminal x="0" y="16" id="19" orientation="2"/>
+                </terminals>
+                <inputs/>
+                <elementInformations/>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="2.75" y="-9.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{3c6a6b03-dfe6-4ce9-9dc1-3c28268ce7ce}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+        </elements>
+        <conductors>
+            <conductor num="" conductor_color="" type="multi" element2_name="Terminal block" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Terminal block" bicolor="false" element1="{ffbc957c-4dfa-4d5f-baa4-7851fe023f88}" condsize="1" numsize="7" element2="{f535b12a-8107-4069-a5c0-a2cb304e0abc}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{396041da-b0d7-480a-8c0b-5bf2b1cca6f5}" terminalname1="" terminal2="{60dfbe44-503d-42ca-b827-469296468240}" terminalname2="" element2_label="" element1_label="" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor num="" conductor_color="" type="multi" element2_name="Terminal block" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Terminal block" bicolor="false" element1="{4cabf556-ab86-4d8a-ab63-025aa2580610}" condsize="1" numsize="7" element2="{60791f71-63dc-46bb-95b9-244771413d44}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{ce25d169-cbfd-4df9-8f1a-b808b4167e9d}" terminalname1="" terminal2="{60dfbe44-503d-42ca-b827-469296468240}" terminalname2="" element2_label="" element1_label="" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor num="" conductor_color="" type="multi" element2_name="Simple contact" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Simple contact" bicolor="false" element1="{00ebe26e-42a0-46f8-937d-1f1cdf2730a7}" condsize="1" numsize="7" element2="{27638fb1-044e-4be2-9219-bb90cd3a57ec}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{b9683546-f0a2-4386-b114-ef1d46b2df3d}" terminalname1="" terminal2="{b3b3dc63-1c98-409b-ab79-3dbaea3556cb}" terminalname2="" element2_label="" element1_label="" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor num="" conductor_color="" type="multi" element2_name="Simple contact" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Terminal block" bicolor="false" element1="{d23c360a-7ce6-42a7-a955-29d4d498b692}" condsize="1" numsize="7" element2="{00ebe26e-42a0-46f8-937d-1f1cdf2730a7}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{ce25d169-cbfd-4df9-8f1a-b808b4167e9d}" terminalname1="" terminal2="{b3b3dc63-1c98-409b-ab79-3dbaea3556cb}" terminalname2="" element2_label="" element1_label="" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor num="" conductor_color="" type="multi" element2_name="Terminal block" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Simple contact" bicolor="false" element1="{27638fb1-044e-4be2-9219-bb90cd3a57ec}" condsize="1" numsize="7" element2="{f4e2bccf-94c5-4d52-a1d9-e10d07917350}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{b9683546-f0a2-4386-b114-ef1d46b2df3d}" terminalname1="" terminal2="{396041da-b0d7-480a-8c0b-5bf2b1cca6f5}" terminalname2="" element2_label="" element1_label="" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor num="" conductor_color="" type="multi" element2_name="Terminal block" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Terminal block" bicolor="false" element1="{60791f71-63dc-46bb-95b9-244771413d44}" condsize="1" numsize="7" element2="{2b01da93-fea4-4cf9-9d75-f11689d6db66}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{60dfbe44-503d-42ca-b827-469296468240}" terminalname1="" terminal2="{60dfbe44-503d-42ca-b827-469296468240}" terminalname2="" element2_label="" element1_label="" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor num="" conductor_color="" type="multi" element2_name="Terminal block" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Terminal block" bicolor="false" element1="{1b96d372-8543-4a43-aa2d-4f743564901e}" condsize="1" numsize="7" element2="{f4e2bccf-94c5-4d52-a1d9-e10d07917350}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{60dfbe44-503d-42ca-b827-469296468240}" terminalname1="" terminal2="{ce25d169-cbfd-4df9-8f1a-b808b4167e9d}" terminalname2="" element2_label="" element1_label="" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor num="" conductor_color="" type="multi" element2_name="Terminal block" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Terminal block" bicolor="false" element1="{d23c360a-7ce6-42a7-a955-29d4d498b692}" condsize="1" numsize="7" element2="{79d3d353-0a5d-4879-9d8c-e35d41a901a6}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{396041da-b0d7-480a-8c0b-5bf2b1cca6f5}" terminalname1="" terminal2="{60dfbe44-503d-42ca-b827-469296468240}" terminalname2="" element2_label="" element1_label="" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor num="" conductor_color="" type="multi" element2_name="Terminal block" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Terminal block" bicolor="false" element1="{02048e68-6701-47a0-a7f9-382b171dd2cb}" condsize="1" numsize="7" element2="{d23c360a-7ce6-42a7-a955-29d4d498b692}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{60dfbe44-503d-42ca-b827-469296468240}" terminalname1="" terminal2="{396041da-b0d7-480a-8c0b-5bf2b1cca6f5}" terminalname2="" element2_label="" element1_label="" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
+                <sequentialNumbers/>
+            </conductor>
+        </conductors>
+        <inputs>
+            <input x="140" y="520" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:48pt; font-weight:600;&quot;>G&lt;/span>&lt;/p>&lt;/body>&lt;/html>"/>
+            <input x="57.1204" y="627.225" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:11pt; font-weight:600;&quot;>GERADOR FOTOVOLTAICO&lt;/span>&lt;/p>&lt;/body>&lt;/html>"/>
+            <input x="917.12" y="207.225" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:11pt; font-weight:600;&quot;>FRIGORIFICO&lt;/span>&lt;/p>&lt;/body>&lt;/html>"/>
+            <input x="567.12" y="207.225" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:11pt; font-weight:600;&quot;>INVERSOR&lt;/span>&lt;/p>&lt;/body>&lt;/html>"/>
+            <input x="347.12" y="627.225" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:11pt; font-weight:600;&quot;>BATERIA ESTACIONÁRIA&lt;/span>&lt;/p>&lt;/body>&lt;/html>"/>
+            <input x="760" y="480" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:48pt; font-weight:600;&quot;>M&lt;/span>&lt;/p>&lt;/body>&lt;/html>"/>
+            <input x="117.12" y="127.225" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:11pt; font-weight:600;&quot;>CONTROLADOR DE CARGA&lt;/span>&lt;/p>&lt;/body>&lt;/html>"/>
+            <input x="620" y="110" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:48pt; font-weight:600;&quot;>~&lt;/span>&lt;/p>&lt;/body>&lt;/html>"/>
+            <input x="760" y="630" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:11pt; font-weight:600;&quot;>MOTOR&lt;/span>&lt;/p>&lt;/body>&lt;/html>"/>
+            <input x="940" y="90" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:48pt; font-weight:600;&quot;>F&lt;/span>&lt;/p>&lt;/body>&lt;/html>"/>
+        </inputs>
+        <shapes>
+            <shape type="Line" closed="0" z="0" is_movable="1" y1="450" y2="500" x1="230" x2="160">
+                <pen style="SolidLine" widthF="3" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape type="Line" closed="0" z="0" is_movable="1" y1="450" y2="500" x1="100" x2="160">
+                <pen style="SolidLine" widthF="3" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape type="Rectangle" ry="0" closed="0" z="0" is_movable="1" y1="470" y2="610" x1="370" x2="520" rx="0">
+                <pen style="SolidLine" widthF="3" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape type="Rectangle" ry="0" closed="0" z="0" is_movable="1" y1="60" y2="110" x1="120" x2="340" rx="0">
+                <pen style="SolidLine" widthF="3" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape type="Rectangle" ry="0" closed="0" z="0" is_movable="1" y1="450" y2="610" x1="100" x2="230" rx="0">
+                <pen style="SolidLine" widthF="3" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape type="Line" closed="0" z="0" is_movable="1" y1="50" y2="190" x1="690" x2="540">
+                <pen style="SolidLine" widthF="3" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape type="Rectangle" ry="0" closed="0" z="0" is_movable="1" y1="50" y2="190" x1="540" x2="690" rx="0">
+                <pen style="SolidLine" widthF="3" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape type="Line" closed="0" z="0" is_movable="1" y1="570" y2="610" x1="760" x2="760">
+                <pen style="SolidLine" widthF="3" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape type="Ellipse" closed="0" z="0" is_movable="1" y1="460" y2="580" x1="730" x2="850">
+                <pen style="SolidLine" widthF="3" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape type="Line" closed="0" z="0" is_movable="1" y1="610" y2="610" x1="760" x2="820">
+                <pen style="SolidLine" widthF="3" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape type="Line" closed="0" z="0" is_movable="1" y1="570" y2="610" x1="820" x2="820">
+                <pen style="SolidLine" widthF="3" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape type="Line" closed="0" z="0" is_movable="1" y1="90" y2="90" x1="550" x2="620">
+                <pen style="DashLine" widthF="3" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape type="Line" closed="0" z="0" is_movable="1" y1="80" y2="80" x1="550" x2="620">
+                <pen style="SolidLine" widthF="3" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape type="Rectangle" ry="0" closed="0" z="0" is_movable="1" y1="40" y2="200" x1="900" x2="1030" rx="0">
+                <pen style="SolidLine" widthF="3" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape type="Line" closed="0" z="0" is_movable="1" y1="550" y2="550" x1="410" x2="480">
+                <pen style="SolidLine" widthF="3" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape type="Line" closed="0" z="0" is_movable="1" y1="500" y2="530" x1="440" x2="440">
+                <pen style="SolidLine" widthF="3" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape type="Line" closed="0" z="0" is_movable="1" y1="550" y2="580" x1="440" x2="440">
+                <pen style="SolidLine" widthF="3" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape type="Line" closed="0" z="0" is_movable="1" y1="530" y2="530" x1="390" x2="500">
+                <pen style="SolidLine" widthF="3" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+        </shapes>
+    </diagram>
+    <collection>
+        <category name="import">
+            <names>
+                <name lang="ca">Elements importats</name>
+                <name lang="cs">Zavedené prvky</name>
+                <name lang="da">Importerede elementer</name>
+                <name lang="de">Importierte Elemente</name>
+                <name lang="el">Εισηγμένα στοιχεία</name>
+                <name lang="en">Imported elements</name>
+                <name lang="es">Elementos importados</name>
+                <name lang="fr">Éléments importés</name>
+                <name lang="hr">Uvezeni elementi</name>
+                <name lang="it">Elementi importati</name>
+                <name lang="ja">インバートされた要素</name>
+                <name lang="nl">Elementen geïmporteerd</name>
+                <name lang="nl_BE">Elementen geïmporteerd</name>
+                <name lang="pl">Elementy importowane</name>
+                <name lang="pt">Elementos importados</name>
+                <name lang="pt_BR">Elementos importados</name>
+                <name lang="ro">Elemente importate</name>
+                <name lang="ru">Импортированные элементы</name>
+                <name lang="sl">Uvoženi elementi</name>
+                <name lang="sv">Importerade element</name>
+                <name lang="tr">İthal öğeler</name>
+                <name lang="uk">Імпортовані елементи</name>
+                <name lang="zh">导入元件</name>
+            </names>
+            <element name="con_simple.elmt">
+                <definition type="element" link_type="slave" hotspot_x="10" hotspot_y="30" width="20" height="60" version="0.100.0">
+                    <uuid uuid="{9d34fad7-8a48-2a3e-df68-74d26a8f1012}"/>
+                    <names>
+                        <name lang="ar">مُلامس بسيط (NO)</name>
+                        <name lang="ca">Contacte senzill</name>
+                        <name lang="cs">Spínací kontakt</name>
+                        <name lang="de">Schliesser</name>
+                        <name lang="el">Απλή επαφή, ανοικτή</name>
+                        <name lang="en">Simple contact</name>
+                        <name lang="es">Contactor simple</name>
+                        <name lang="fr">Contact simple</name>
+                        <name lang="it">Contatto semplice (NO)</name>
+                        <name lang="nl">contact enkel</name>
+                        <name lang="pl">Zestyk zwierny</name>
+                        <name lang="pt">Contacto simples (NO)</name>
+                        <name lang="ru">Проктой контакт (НР)</name>
+                        <name lang="zh">简单连接器</name>
+                    </names>
+                    <kindInformations>
+                        <kindInformation name="type">simple</kindInformation>
+                        <kindInformation name="state">NO</kindInformation>
+                        <kindInformation name="number">1</kindInformation>
+                    </kindInformations>
+                    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+                    <description>
+                        <polygon closed="false" y1="-10" antialias="true" y2="10" y3="20" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-5" x2="0" x3="0"/>
+                        <dynamic_text Halignment="AlignLeft" frame="false" x="2.75" y="-9.5" z="2" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{a4a5addc-2580-413c-828c-6e93cfe494ef}" keep_visual_rotation="false" Valignment="AlignTop" text_from="ElementInfo">
+                            <text/>
+                            <info_name>label</info_name>
+                        </dynamic_text>
+                        <line end1="none" end2="none" y1="-20" antialias="false" y2="-10" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" length1="1.5" x2="0" length2="1.5"/>
+                        <terminal type="Generic" x="0" y="-20" name="" uuid="{b3b3dc63-1c98-409b-ab79-3dbaea3556cb}" orientation="n"/>
+                        <terminal type="Generic" x="0" y="20" name="" uuid="{b9683546-f0a2-4386-b114-ef1d46b2df3d}" orientation="s"/>
+                    </description>
+                </definition>
+            </element>
+            <category name="qelectrotech-elements-main">
+                <category name="10_electric">
+                    <names>
+                        <name lang="cs">Elektrotechnika</name>
+                        <name lang="da">Elektrisk</name>
+                        <name lang="de">Elektrik</name>
+                        <name lang="el">Ηλεκτρικά</name>
+                        <name lang="en">Electric</name>
+                        <name lang="es">Eléctrica</name>
+                        <name lang="fr">Electrique</name>
+                        <name lang="it">Elettrica</name>
+                        <name lang="ja">電気</name>
+                        <name lang="ko">전기</name>
+                        <name lang="nl">Elektrotechniek</name>
+                        <name lang="pl">Elektrotechnika</name>
+                        <name lang="pt_BR">Elétrica</name>
+                        <name lang="ru">Электротехника</name>
+                        <name lang="zh">10_电气</name>
+                        <name lang="zn">电气工程</name>
+                    </names>
+                    <category name="10_allpole">
+                        <names>
+                            <name lang="cs">Vícežilový</name>
+                            <name lang="da">Flere ledere</name>
+                            <name lang="de">Allpolig</name>
+                            <name lang="el">Πολυγραμμικό</name>
+                            <name lang="en">All-pole</name>
+                            <name lang="es">Multifilar</name>
+                            <name lang="fr">Multifilaire</name>
+                            <name lang="hu">Többvonalas szimbólumok</name>
+                            <name lang="it">Multifilare</name>
+                            <name lang="ja">複線</name>
+                            <name lang="ko">다-극</name>
+                            <name lang="nl">Veel polig</name>
+                            <name lang="pl">Schematy wieloliniowe</name>
+                            <name lang="pt_BR">Multifilar</name>
+                            <name lang="ru">Многополюсные</name>
+                            <name lang="zh">10_全极</name>
+                        </names>
+                        <category name="130_terminals_terminal_strips">
+                            <names>
+                                <name lang="ar">طرفيات توصيل</name>
+                                <name lang="cs">Svorky</name>
+                                <name lang="da">Klemmer og klemmerækker</name>
+                                <name lang="de">Klemmen und Klemmleisten</name>
+                                <name lang="el">Ακροδέκτες και σειρές ακροδεκτών</name>
+                                <name lang="en">Terminals and terminal strips</name>
+                                <name lang="es">Terminales</name>
+                                <name lang="fr">Bornes et borniers</name>
+                                <name lang="hu">Sorkapcsok</name>
+                                <name lang="it">Terminali</name>
+                                <name lang="ja">端子と端子台</name>
+                                <name lang="ko">단자 및 단자대</name>
+                                <name lang="nl">Klemmenlijst</name>
+                                <name lang="pl">Złącza i zaciski</name>
+                                <name lang="pt">Terminais</name>
+                                <name lang="pt_BR">Terminais</name>
+                                <name lang="ru">Клеммы и клеммники</name>
+                                <name lang="zh">接线端子与端子排</name>
+                            </names>
+                            <element name="borne_continuite.elmt">
+                                <definition type="element" link_type="terminal" hotspot_x="10" hotspot_y="20" width="20" height="40" version="0.100.0">
+                                    <uuid uuid="{bf19dfb4-0788-4a3f-b565-fcabc5a23978}"/>
+                                    <names>
+                                        <name lang="ar">طرف توصيل</name>
+                                        <name lang="ca">Born de continuïtat</name>
+                                        <name lang="cs">Spojovací svorka</name>
+                                        <name lang="de">Klemme</name>
+                                        <name lang="en">Terminal block</name>
+                                        <name lang="es">Terminal de unión</name>
+                                        <name lang="fr">Borne continuité</name>
+                                        <name lang="hu">Sorkapocs</name>
+                                        <name lang="it">Terminale di unione</name>
+                                        <name lang="nl">klem doorgang</name>
+                                        <name lang="pl">Zacisk</name>
+                                        <name lang="pt">Terminal de combinação</name>
+                                        <name lang="ru">Клеммное соединение</name>
+                                        <name lang="zh">连续性接线端子</name>
+                                    </names>
+                                    <kindInformations>
+                                        <kindInformation name="type">generic</kindInformation>
+                                        <kindInformation name="function">generic</kindInformation>
+                                    </kindInformations>
+                                    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+                                    <description>
+                                        <dynamic_text Halignment="AlignLeft" frame="false" x="5" y="-2.5" z="1" rotation="0" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{4fd10592-5123-45bd-8350-1728f89bcab3}" keep_visual_rotation="false" Valignment="AlignTop" text_from="UserText">
+                                            <text>_</text>
+                                        </dynamic_text>
+                                        <dynamic_text Halignment="AlignLeft" frame="false" x="5" y="-18" z="2" rotation="0" font="Liberation Sans,10,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{7c991418-29d1-42a3-af6e-bae38c949416}" keep_visual_rotation="false" Valignment="AlignTop" text_from="ElementInfo">
+                                            <text/>
+                                            <info_name>label</info_name>
+                                        </dynamic_text>
+                                        <line end1="none" end2="none" y1="10" antialias="false" y2="3" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" length1="1.5" x2="0" length2="1.5"/>
+                                        <line end1="none" end2="none" y1="-10" antialias="false" y2="-3" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" length1="1.5" x2="0" length2="1.5"/>
+                                        <ellipse x="-2.5" y="-2.5" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" width="5" height="5"/>
+                                        <terminal type="Generic" x="0" y="-10" name="" uuid="{396041da-b0d7-480a-8c0b-5bf2b1cca6f5}" orientation="n"/>
+                                        <terminal type="Generic" x="0" y="10" name="" uuid="{ce25d169-cbfd-4df9-8f1a-b808b4167e9d}" orientation="s"/>
+                                    </description>
+                                </definition>
+                            </element>
+                            <element name="borne_finale.elmt">
+                                <definition type="element" link_type="terminal" hotspot_x="10" hotspot_y="21" width="20" height="30" version="0.100.0">
+                                    <uuid uuid="{2bd9a000-12a4-3665-9feb-4e44bdd3b2ed}"/>
+                                    <names>
+                                        <name lang="ar">طرف نهائي</name>
+                                        <name lang="ca">Born final</name>
+                                        <name lang="cs">Koncová svorka</name>
+                                        <name lang="de">Endklemme</name>
+                                        <name lang="en">Terminal block</name>
+                                        <name lang="es">Punto de unión</name>
+                                        <name lang="fr">Borne finale</name>
+                                        <name lang="hu">Sorkapocs</name>
+                                        <name lang="it">Terminale di fine</name>
+                                        <name lang="nl">Klem eind</name>
+                                        <name lang="pl">Zacisk</name>
+                                        <name lang="pt">Terminal de fim</name>
+                                        <name lang="ru">Клеммник</name>
+                                        <name lang="zh">终端接线端子</name>
+                                    </names>
+                                    <kindInformations>
+                                        <kindInformation name="type">generic</kindInformation>
+                                        <kindInformation name="function">generic</kindInformation>
+                                    </kindInformations>
+                                    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+                                    <description>
+                                        <dynamic_text Halignment="AlignLeft" frame="false" x="5" y="-2.5" z="1" rotation="0" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{774c1c86-3136-4535-b9ee-dea137151183}" keep_visual_rotation="false" Valignment="AlignTop" text_from="UserText">
+                                            <text>_</text>
+                                        </dynamic_text>
+                                        <dynamic_text Halignment="AlignLeft" frame="false" x="5" y="-18" z="2" rotation="0" font="Liberation Sans,10,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{3d28d543-04ce-41da-818f-b53a1c4df214}" keep_visual_rotation="false" Valignment="AlignTop" text_from="ElementInfo">
+                                            <text/>
+                                            <info_name>label</info_name>
+                                        </dynamic_text>
+                                        <line end1="none" end2="none" y1="-10" antialias="false" y2="-3" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" length1="1.5" x2="0" length2="1.5"/>
+                                        <ellipse x="-2.5" y="-2.5" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" width="5" height="5"/>
+                                        <terminal type="Generic" x="0" y="-10" name="" uuid="{60dfbe44-503d-42ca-b827-469296468240}" orientation="n"/>
+                                    </description>
+                                </definition>
+                            </element>
+                        </category>
+                    </category>
+                    <category name="91_en_60617">
+                        <names>
+                            <name lang="cs">EN 60617</name>
+                            <name lang="da">DS/IEC 60617</name>
+                            <name lang="de">DIN EN 60617</name>
+                            <name lang="en">IEC 60617</name>
+                            <name lang="es">IEC 60617</name>
+                            <name lang="fr">EN 60617</name>
+                            <name lang="ja">電気用図記号 (JIS C 0617 / IEC 60617)</name>
+                            <name lang="ko">IEC 60617</name>
+                            <name lang="pt_BR">IEC 60617</name>
+                            <name lang="zh">91_EN_60617</name>
+                        </names>
+                        <category name="en_60617_06">
+                            <names>
+                                <name lang="cs">06- Výroba a přeměna elektrické energie</name>
+                                <name lang="da">06- Produktion og omformning af elektrisk energi</name>
+                                <name lang="de">06- Erzeugung und Umwandlung elektrischer Energie</name>
+                                <name lang="en">06- Production and conversion of electrical energy</name>
+                                <name lang="es">06- Producción, transformación y conversión de electricidad</name>
+                                <name lang="fr">06- Production, transformation et conversion de l'électricité</name>
+                                <name lang="ja">06- 電気エネルギーの発生及び変換</name>
+                                <name lang="ko">06- 전기 에너지의 생산 및 변환</name>
+                                <name lang="pt_BR">06- Produção e conversão de energia elétrica</name>
+                                <name lang="zh">EN 60617 第06部分</name>
+                            </names>
+                            <category name="en_60617_06_14">
+                                <names>
+                                    <name lang="cs">14- Blokové značky pro výkonové převodníky-měniče</name>
+                                    <name lang="de">14- Blocksymbole für Leistungsumrichter</name>
+                                    <name lang="en">14- Power converters</name>
+                                    <name lang="fr">14- Symboles fonctionnels pour convertiseurs de puissance</name>
+                                    <name lang="ja">14- 電力変換装置に用いるブロック図記号</name>
+                                    <name lang="ko">14- 전력 변환기용 블록 기호</name>
+                                    <name lang="pt_BR">14- Conversores de potência</name>
+                                    <name lang="zh">06-14 发电机</name>
+                                </names>
+                                <element name="en_60617_06_14_05.elmt">
+                                    <definition type="element" link_type="simple" hotspot_x="45" hotspot_y="45" width="50" height="50" version="0.100.0">
+                                        <uuid uuid="{c341a028-98e8-06f7-e8f3-9dd761f5aed7}"/>
+                                        <names>
+                                            <name lang="ca">Inversor</name>
+                                            <name lang="cs">Invertor, střídač, převodník(měnič)
+stejnosměrného proudu na střídavý</name>
+                                            <name lang="de">Wechselrichter</name>
+                                            <name lang="en">Inverter</name>
+                                            <name lang="fr">Onduleur</name>
+                                            <name lang="zh">测试端子</name>
+                                        </names>
+                                        <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+                                        <description>
+                                            <arc x="-25" y="-10.5" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" start="0" width="10" height="5" angle="180"/>
+                                            <dynamic_text Halignment="AlignLeft" frame="false" x="5" y="22.5" z="2" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{ee4b9ccb-20f9-4418-a269-0836826da067}" keep_visual_rotation="false" Valignment="AlignTop" text_from="ElementInfo">
+                                                <text/>
+                                                <info_name>label</info_name>
+                                            </dynamic_text>
+                                            <line end1="none" end2="none" y1="0" antialias="false" y2="-40" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-40" length1="1.5" x2="0" length2="1.5"/>
+                                            <arc x="-15" y="-10.5" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" start="180" width="10" height="5" angle="180"/>
+                                            <rect ry="0" x="-40" y="-40" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" width="40" height="40" rx="0"/>
+                                            <line end1="none" end2="none" y1="-36" antialias="false" y2="-36" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-36" length1="1.5" x2="-20" length2="1.5"/>
+                                            <line end1="none" end2="none" y1="-32" antialias="false" y2="-32" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-36" length1="1.5" x2="-30" length2="1.5"/>
+                                            <line end1="none" end2="none" y1="-32" antialias="false" y2="-32" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-26" length1="1.5" x2="-20" length2="1.5"/>
+                                        </description>
+                                    </definition>
+                                </element>
+                            </category>
+                        </category>
+                        <category name="en_60617_02">
+                            <names>
+                                <name lang="cs">02- Prvky značek, doplňkové značky a ostatní značky pro všeobecné použití</name>
+                                <name lang="da">02- Symbolelementer, tillægssymboler og andre symboler, som har almindelig anvendelse</name>
+                                <name lang="de">02- Symbolelemente, Kennzeichen und andere Schaltzeichen für allgemeine Anwendungen</name>
+                                <name lang="en">02- Symbol elements, qualifying symbols and other symbols having general application</name>
+                                <name lang="es">02- Elementos e identificadores de símbolos</name>
+                                <name lang="fr">02- Éléments de symboles, symboles distinctifs et autres symboles d'application générale</name>
+                                <name lang="ja">02- 図記号要素，限定図記号及びその他の一般用途図記号</name>
+                                <name lang="ko">02- 기호 요소, 한정 기호 및 일반적인 적용 기호</name>
+                                <name lang="pt_BR">02- Elementos de símbolos, símbolos qualificadores e outros símbolos de aplicação geral</name>
+                                <name lang="zh">EN 60617 第02部分</name>
+                            </names>
+                            <category name="en_60617_02_17">
+                                <names>
+                                    <name lang="cs">17- Různé</name>
+                                    <name lang="de">17- Verschiedenes</name>
+                                    <name lang="en">17- Miscellaneous</name>
+                                    <name lang="es">17- Diverso</name>
+                                    <name lang="fr">17- Divers</name>
+                                    <name lang="ja">17- その他</name>
+                                    <name lang="ko">17- 기타</name>
+                                    <name lang="pt_BR">17- Diversos</name>
+                                    <name lang="zh">电缆接头</name>
+                                </names>
+                                <category name="en_60617_03">
+                                    <names>
+                                        <name lang="cs">03- Vodiče a spojovací součásti</name>
+                                        <name lang="da">03- Ledere og forbindelsesanordninger</name>
+                                        <name lang="de">03- Leiter und Verbinder</name>
+                                        <name lang="en">03- Conductors and connecting devices</name>
+                                        <name lang="es">03- Conductores y dispositivos de enlace</name>
+                                        <name lang="fr">03- Conducteurs et dispositifs de liaison</name>
+                                        <name lang="ja">03- 導体及び接続部品</name>
+                                        <name lang="ko">03- 도체 및 연결 장치</name>
+                                        <name lang="pt_BR">03- Condutores e dispositivos de conexão</name>
+                                        <name lang="zh">EN 60617 第03部分</name>
+                                    </names>
+                                    <category name="en_60617_03_02">
+                                        <names>
+                                            <name lang="cs">02- Spojení, svorky a odbočení</name>
+                                            <name lang="de">02- Anschlüsse und Leiterverbindungen</name>
+                                            <name lang="en">02- Branchings, connections, junctions</name>
+                                            <name lang="fr">02- Dérivations, bornes et branchements</name>
+                                            <name lang="ja">02- 接続点，端子及び分岐</name>
+                                            <name lang="ko">02- 분기, 연결, 접합</name>
+                                            <name lang="pt_BR">02- Derivações, conexões, junções</name>
+                                            <name lang="zh">接线端子02</name>
+                                        </names>
+                                        <element name="en_60617_03_02_15.elmt">
+                                            <definition type="element" link_type="simple" hotspot_x="60" hotspot_y="137" width="120" height="140" version="0.100.0">
+                                                <uuid uuid="{eaf1e0da-7954-8c61-f37b-e078d3735075}"/>
+                                                <names>
+                                                    <name lang="ca">Punt neutre d'un generador (representació multilínia)</name>
+                                                    <name lang="cs">Trojfázový synchronní alternátor</name>
+                                                    <name lang="de">Drehstrom-Synchrongenerator mehrpolig
+dargestellt</name>
+                                                    <name lang="en">Neutral point of a generator (multi-line representation)</name>
+                                                    <name lang="fr">Alternateur triphasé figuré en représentation
+multifilaire</name>
+                                                    <name lang="zh">接线端子15</name>
+                                                </names>
+                                                <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+                                                <description>
+                                                    <dynamic_text Halignment="AlignLeft" frame="false" x="5" y="2.5" z="1" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{7e756442-04d7-4cd6-a6ca-d097341fb7d2}" keep_visual_rotation="false" Valignment="AlignTop" text_from="ElementInfo">
+                                                        <text/>
+                                                        <info_name>label</info_name>
+                                                    </dynamic_text>
+                                                    <line end1="none" end2="none" y1="0" antialias="false" y2="-30" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" length1="1.5" x2="0" length2="1.5"/>
+                                                    <polygon closed="false" y1="-37" antialias="false" y2="0" y3="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-20" y4="-37" x2="-20" x3="20" x4="20"/>
+                                                    <ellipse x="-30" y="-90" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" width="60" height="60"/>
+                                                    <line end1="none" end2="none" y1="-90" antialias="false" y2="-120" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" length1="1.5" x2="0" length2="1.5"/>
+                                                    <line end1="none" end2="none" y1="-110" antialias="false" y2="-110" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-50" length1="1.5" x2="50" length2="1.5"/>
+                                                    <line end1="none" end2="none" y1="-50" antialias="false" y2="-40" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-10" length1="1.5" x2="-10" length2="1.5"/>
+                                                    <line end1="none" end2="none" y1="-50" antialias="false" y2="-40" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" length1="1.5" x2="0" length2="1.5"/>
+                                                    <line end1="none" end2="none" y1="-50" antialias="false" y2="-40" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="10" length1="1.5" x2="10" length2="1.5"/>
+                                                    <text x="-8" y="-65" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" color="#000000" text="GS"/>
+                                                    <line end1="none" end2="none" y1="-120" antialias="false" y2="-120" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-50" length1="1.5" x2="50" length2="1.5"/>
+                                                    <line end1="none" end2="none" y1="-130" antialias="false" y2="-130" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-50" length1="1.5" x2="50" length2="1.5"/>
+                                                    <line end1="none" end2="none" y1="-82" antialias="false" y2="-130" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-20" length1="1.5" x2="-20" length2="1.5"/>
+                                                    <line end1="none" end2="none" y1="-82" antialias="false" y2="-110" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="20" length1="1.5" x2="20" length2="1.5"/>
+                                                    <terminal type="Generic" x="50" y="-130" name="" uuid="{f9f7e14d-f70d-48c7-9312-817dd16f6f60}" orientation="e"/>
+                                                    <terminal type="Generic" x="50" y="-110" name="" uuid="{2e5119c8-23f5-4f1f-89b0-b6fb7b367026}" orientation="e"/>
+                                                    <terminal type="Generic" x="-50" y="-110" name="" uuid="{f16c9c01-b6c7-4e04-92bc-3af673810acc}" orientation="w"/>
+                                                    <terminal type="Generic" x="-50" y="-130" name="" uuid="{734d659e-73c6-4f0a-aa45-712a3c47eae5}" orientation="w"/>
+                                                    <terminal type="Generic" x="-50" y="-120" name="" uuid="{b6e2e8a8-7185-465f-9ac4-950ddd8e0779}" orientation="w"/>
+                                                    <terminal type="Generic" x="50" y="-120" name="" uuid="{2837391f-7ed6-4b2c-a3fc-4701ee41e645}" orientation="e"/>
+                                                </description>
+                                            </definition>
+                                        </element>
+                                        <element name="en_60617_03_02_14.elmt">
+                                            <definition type="element" link_type="simple" hotspot_x="60" hotspot_y="125" width="120" height="130" version="0.100.0">
+                                                <uuid uuid="{76c2c6a2-6cb1-e944-b929-08f29778a796}"/>
+                                                <names>
+                                                    <name lang="ca">Punt neutre d'un generador (representació d'una sola línia)</name>
+                                                    <name lang="cs">Trojfázový synchronní alternátor</name>
+                                                    <name lang="de">Drehstrom-Synchrongenerator</name>
+                                                    <name lang="en">Neutral point of a generator (single-line representation)</name>
+                                                    <name lang="fr">Alternateur triphasé</name>
+                                                    <name lang="zh">接线端子14</name>
+                                                </names>
+                                                <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+                                                <description>
+                                                    <dynamic_text Halignment="AlignLeft" frame="false" x="5" y="2.5" z="1" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{d024bf7a-aa0d-4911-9a7f-8864f8e88ac7}" keep_visual_rotation="false" Valignment="AlignTop" text_from="ElementInfo">
+                                                        <text/>
+                                                        <info_name>label</info_name>
+                                                    </dynamic_text>
+                                                    <line end1="none" end2="none" y1="0" antialias="false" y2="-30" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" length1="1.5" x2="0" length2="1.5"/>
+                                                    <polygon closed="false" y1="-10" antialias="false" y2="0" y3="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-20" y4="-10" x2="-20" x3="20" x4="20"/>
+                                                    <ellipse x="-30" y="-90" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" width="60" height="60"/>
+                                                    <line end1="none" end2="none" y1="-90" antialias="false" y2="-110" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" length1="1.5" x2="0" length2="1.5"/>
+                                                    <line end1="none" end2="none" y1="-110" antialias="false" y2="-110" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-50" length1="1.5" x2="50" length2="1.5"/>
+                                                    <text x="-40" y="-113" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" text="3~"/>
+                                                    <line end1="none" end2="none" y1="-100" antialias="false" y2="-120" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-30" length1="1.5" x2="-10" length2="1.5"/>
+                                                    <line end1="none" end2="none" y1="-100" antialias="false" y2="-120" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-20" length1="1.5" x2="0" length2="1.5"/>
+                                                    <line end1="none" end2="none" y1="-100" antialias="false" y2="-120" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-40" length1="1.5" x2="-20" length2="1.5"/>
+                                                    <line end1="none" end2="none" y1="-50" antialias="false" y2="-40" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-10" length1="1.5" x2="-10" length2="1.5"/>
+                                                    <line end1="none" end2="none" y1="-50" antialias="false" y2="-40" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" length1="1.5" x2="0" length2="1.5"/>
+                                                    <line end1="none" end2="none" y1="-50" antialias="false" y2="-40" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="10" length1="1.5" x2="10" length2="1.5"/>
+                                                    <text x="-8" y="-65" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" color="#000000" text="GS"/>
+                                                    <terminal type="Generic" x="-50" y="-110" name="" uuid="{b81ad6be-0de4-4b1d-89e5-905abc3bce7e}" orientation="w"/>
+                                                    <terminal type="Generic" x="50" y="-110" name="" uuid="{726a4035-4647-474a-b81f-253a9526a2b0}" orientation="e"/>
+                                                </description>
+                                            </definition>
+                                        </element>
+                                    </category>
+                                </category>
+                            </category>
+                        </category>
+                        <category name="en_60617_05">
+                            <names>
+                                <name lang="cs">05- Polovodiče a elektronky</name>
+                                <name lang="da">05- Halvledere og elektronrør</name>
+                                <name lang="de">05- Halbleiter und Elektronenröhren</name>
+                                <name lang="en">05- Semiconductors and electron tubes</name>
+                                <name lang="es">05- Semiconductores y tubos electrónicos</name>
+                                <name lang="fr">05- Semiconducteurs et tubes électroniques</name>
+                                <name lang="ja">05- 半導体及び電子管</name>
+                                <name lang="ko">05- 반도체 및 전자관</name>
+                                <name lang="pt_BR">05- Semicondutores e válvulas eletrônicas</name>
+                                <name lang="zh">EN 60617 第05部分</name>
+                            </names>
+                            <category name="en_60617_05_03">
+                                <names>
+                                    <name lang="cs">03- Příklady polovodičových diod</name>
+                                    <name lang="de">03- Beispiele für Halbleiterdioden</name>
+                                    <name lang="en">03- Examples of semiconductor diodes</name>
+                                    <name lang="fr">03- Exemples de diodes à semiconducteur</name>
+                                    <name lang="ja">03- 半導体ダイオードの例</name>
+                                    <name lang="ko">03- 반도체 다이오드의 예</name>
+                                    <name lang="pt_BR">03- Exemplos de diodos semicondutores</name>
+                                    <name lang="zh">电容器</name>
+                                </names>
+                                <element name="en_60617_05_03_03.elmt">
+                                    <definition type="element" link_type="simple" hotspot_x="15" hotspot_y="50" width="30" height="60" version="0.100.0">
+                                        <uuid uuid="{1b1c7544-3277-eece-dcc1-ada9a9648a4b}"/>
+                                        <names>
+                                            <name lang="ca">Díode sensor de temperatura</name>
+                                            <name lang="cs">Dioda s teplotní závislostí</name>
+                                            <name lang="de">Halbleiterdiode, allgemein</name>
+                                            <name lang="en">Temperature sensing diode</name>
+                                            <name lang="fr">Diode à semiconducteur (symbole général)</name>
+                                            <name lang="zh">接线端子03</name>
+                                        </names>
+                                        <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+                                        <description>
+                                            <dynamic_text Halignment="AlignLeft" frame="false" x="5" y="2.5" z="1" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{7ecda9b1-41a7-4c86-b871-46312753a584}" keep_visual_rotation="false" Valignment="AlignTop" text_from="ElementInfo">
+                                                <text/>
+                                                <info_name>label</info_name>
+                                            </dynamic_text>
+                                            <line end1="none" end2="none" y1="-40" antialias="false" y2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" length1="1.5" x2="0" length2="1.5"/>
+                                            <line end1="none" end2="none" y1="-10" antialias="false" y2="-10" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-10" length1="1.5" x2="10" length2="1.5"/>
+                                            <polygon y1="-30" antialias="false" y2="-30" y3="-10" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-10" x2="10" x3="0"/>
+                                            <terminal type="Generic" x="0" y="0" name="" uuid="{3793def3-eba6-4d3a-8db2-26133d17fe47}" orientation="s"/>
+                                            <terminal type="Generic" x="0" y="-40" name="" uuid="{34046af2-1059-42a6-a3b5-27595770adff}" orientation="n"/>
+                                        </description>
+                                    </definition>
+                                </element>
+                            </category>
+                        </category>
+                    </category>
+                    <category name="11_singlepole">
+                        <names>
+                            <name lang="cs">Jednopólové</name>
+                            <name lang="da">Enkel leder</name>
+                            <name lang="de">Einpolig</name>
+                            <name lang="el">Μονογραμμικό</name>
+                            <name lang="en">Single pole</name>
+                            <name lang="es">Polo simple</name>
+                            <name lang="fr">Unifilaire</name>
+                            <name lang="it">Unifilare</name>
+                            <name lang="ja">単線</name>
+                            <name lang="ko">단-극</name>
+                            <name lang="nl">Enkel pool</name>
+                            <name lang="pl">Schematy jednoliniowe</name>
+                            <name lang="ru">Однополюсные</name>
+                            <name lang="zh">11_单极</name>
+                        </names>
+                        <category name="500_home_installation">
+                            <names>
+                                <name lang="ar">منزليات</name>
+                                <name lang="cs">Domácí elektrotechnika</name>
+                                <name lang="de">Haustechnik Installation</name>
+                                <name lang="el">Οικιακά</name>
+                                <name lang="en">Home installation</name>
+                                <name lang="es">Electrodoméstico</name>
+                                <name lang="fr">Installation domestique</name>
+                                <name lang="it">Impianti civili</name>
+                                <name lang="ja">住宅機器</name>
+                                <name lang="ko">주택 설비</name>
+                                <name lang="nl">Huisinstallatie</name>
+                                <name lang="pl">Instalacje w obiektach budowlanych</name>
+                                <name lang="pt">Electrodomésticos</name>
+                                <name lang="ru">Бытовая техника</name>
+                                <name lang="zh">家居安装</name>
+                            </names>
+                            <category name="20_home_appliances">
+                                <names>
+                                    <name lang="ar">أجهزة</name>
+                                    <name lang="cs">Spotřebiče</name>
+                                    <name lang="de">Haushaltsgeräte</name>
+                                    <name lang="el">Ηλεκτρικές συσκευές</name>
+                                    <name lang="en">Home appliances</name>
+                                    <name lang="es">Electrodoméstico</name>
+                                    <name lang="fr">Electroménager</name>
+                                    <name lang="it">Elettrodomestici</name>
+                                    <name lang="ko">가정용 전기 기기</name>
+                                    <name lang="nl">Elektrisch</name>
+                                    <name lang="pl">Urządzenia do użytku domowego</name>
+                                    <name lang="ru">Бытовая техника</name>
+                                    <name lang="zh">家用电器</name>
+                                </names>
+                                <element name="refrigerateur.elmt">
+                                    <definition type="element" link_type="simple" hotspot_x="15" hotspot_y="22" width="30" height="50" version="0.100.0">
+                                        <uuid uuid="{b86c1039-c1a6-0251-b574-aa828a2c83a3}"/>
+                                        <names>
+                                            <name lang="ar">ثلاّجة</name>
+                                            <name lang="ca">Nevera</name>
+                                            <name lang="cs">Lednička, chladnička</name>
+                                            <name lang="de">Kühlschrank</name>
+                                            <name lang="el">Ψυγείο</name>
+                                            <name lang="en">Refrigerator</name>
+                                            <name lang="fr">Réfrigérateur</name>
+                                            <name lang="it">Frigorifero</name>
+                                            <name lang="nl">Koelkast</name>
+                                            <name lang="pl">Chłodziarka</name>
+                                            <name lang="zh">冰箱</name>
+                                        </names>
+                                        <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+                                        <description>
+                                            <dynamic_text Halignment="AlignLeft" frame="false" x="-7" y="11" z="1" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{3e70833f-4ba1-4b12-b906-8cfbdfd69e50}" keep_visual_rotation="false" Valignment="AlignTop" text_from="ElementInfo">
+                                                <text/>
+                                                <info_name>label</info_name>
+                                            </dynamic_text>
+                                            <polygon y1="-1" antialias="false" y2="23" y3="23" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-12" y4="-1" x2="-12" x3="12" x4="12"/>
+                                            <line end1="none" end2="none" y1="13" antialias="false" y2="9" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-2" length1="1.5" x2="2" length2="1.5"/>
+                                            <line end1="none" end2="none" y1="9" antialias="false" y2="13" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-2" length1="1.5" x2="2" length2="1.5"/>
+                                            <line end1="none" end2="none" y1="11" antialias="false" y2="11" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-3" length1="1.5" x2="3" length2="1.5"/>
+                                            <line end1="none" end2="none" y1="8" antialias="false" y2="14" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" length1="1.5" x2="0" length2="1.5"/>
+                                            <line end1="none" end2="none" y1="-13" antialias="false" y2="-1" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" length1="1.5" x2="0" length2="1.5"/>
+                                            <terminal type="Generic" x="0" y="-13" name="" uuid="{76f78cda-cea9-4729-bcf0-4bf1b2c5a352}" orientation="n"/>
+                                        </description>
+                                    </definition>
+                                </element>
+                            </category>
+                        </category>
+                    </category>
+                    <category name="20_manufacturers_articles">
+                        <names>
+                            <name lang="cs">Tovární díly</name>
+                            <name lang="da">Producent produkter</name>
+                            <name lang="de">Herstellerartikel</name>
+                            <name lang="el">Κατασκευαστές υλικού</name>
+                            <name lang="en">Manufacturers articles</name>
+                            <name lang="es">Articulos de fabricantes</name>
+                            <name lang="fr">Articles constructeurs</name>
+                            <name lang="it">Marchi produttori</name>
+                            <name lang="ja">製品</name>
+                            <name lang="ko">제조사 부품</name>
+                            <name lang="pl">Urządzenia producentów</name>
+                            <name lang="ru">База изделий производителей</name>
+                            <name lang="zh">20_制造商产品</name>
+                        </names>
+                        <category name="fibaro">
+                            <names>
+                                <name lang="cs">Fibaro</name>
+                                <name lang="de">Fibaro</name>
+                                <name lang="en">Fibaro</name>
+                                <name lang="fr">Fibaro</name>
+                                <name lang="ko">Fibaro</name>
+                                <name lang="zh">Fibaro</name>
+                            </names>
+                            <element name="fibaro-universal-binary-sensor.elmt">
+                                <definition type="element" link_type="simple" hotspot_x="240" hotspot_y="90" width="270" height="160" version="0.100.0">
+                                    <uuid uuid="{82a9f019-8374-d694-0d4e-9262871a74cf}"/>
+                                    <names>
+                                        <name lang="ca">Sensor binari universal Fibaro</name>
+                                        <name lang="en">Fibaro universal binary sensor</name>
+                                        <name lang="nl">Fibaro universal binary sensor</name>
+                                        <name lang="zh">通用二进制传感器</name>
+                                    </names>
+                                    <elementInformations>
+                                        <elementInformation name="description" show="1">Universal Binary Sensor</elementInformation>
+                                        <elementInformation name="designation" show="1">FGBS-001</elementInformation>
+                                        <elementInformation name="manufacturer" show="1">Fibaro</elementInformation>
+                                        <elementInformation name="plant" show="1">9-30V DC / Z-wave</elementInformation>
+                                    </elementInformations>
+                                    <informations>edited with "QET_ElementScaler"</informations>
+                                    <description>
+                                        <text x="-35" y="13" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" text="OUT1"/>
+                                        <text x="-230" y="-45" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" text="TD"/>
+                                        <text x="-230" y="-25" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" text="TP"/>
+                                        <text x="-230" y="-65" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" text="GND"/>
+                                        <text x="-230" y="55" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" text="P"/>
+                                        <text x="-230" y="15" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" text="IN1"/>
+                                        <text x="-230" y="-5" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" text="IN2"/>
+                                        <text x="-230" y="35" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" text="GND"/>
+                                        <rect ry="0" x="0" y="-50" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" width="20" height="20" rx="0"/>
+                                        <rect ry="0" x="0" y="-30" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" width="20" height="20" rx="0"/>
+                                        <rect ry="0" x="0" y="-10" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" width="20" height="20" rx="0"/>
+                                        <rect ry="0" x="0" y="10" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" width="20" height="20" rx="0"/>
+                                        <ellipse x="5" y="-45" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" width="10" height="10"/>
+                                        <ellipse x="5" y="-25" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" width="10" height="10"/>
+                                        <ellipse x="5" y="-5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" width="10" height="10"/>
+                                        <ellipse x="5" y="15" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" width="10" height="10"/>
+                                        <line end1="none" end2="none" y1="-40" antialias="false" y2="-40" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" length1="1.5" x2="-15" length2="1.5"/>
+                                        <line end1="none" end2="none" y1="-20" antialias="false" y2="-20" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" length1="1.5" x2="-10" length2="1.5"/>
+                                        <line end1="none" end2="none" y1="0" antialias="false" y2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" length1="1.5" x2="-15" length2="1.5"/>
+                                        <line end1="none" end2="none" y1="20" antialias="false" y2="20" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" length1="1.5" x2="-40" length2="1.5"/>
+                                        <line end1="none" end2="none" y1="0" antialias="false" y2="20" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-40" length1="1.5" x2="-40" length2="1.5"/>
+                                        <line end1="none" end2="none" y1="0" antialias="false" y2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-40" length1="1.5" x2="-30" length2="1.5"/>
+                                        <line end1="none" end2="none" y1="0" antialias="false" y2="-5" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-30" length1="1.5" x2="-15" length2="1.5"/>
+                                        <line end1="none" end2="none" y1="-20" antialias="false" y2="-20" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-40" length1="1.5" x2="-5" length2="1.5"/>
+                                        <line end1="none" end2="none" y1="-40" antialias="false" y2="-20" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-40" length1="1.5" x2="-40" length2="1.5"/>
+                                        <line end1="none" end2="none" y1="-40" antialias="false" y2="-40" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-40" length1="1.5" x2="-30" length2="1.5"/>
+                                        <line end1="none" end2="none" y1="-40" antialias="false" y2="-45" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-30" length1="1.5" x2="-15" length2="1.5"/>
+                                        <rect ry="0" x="-75" y="-30" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" width="20" height="40" rx="0"/>
+                                        <rect ry="0" x="-70" y="-20" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" width="10" height="20" rx="0"/>
+                                        <polygon closed="false" y1="-50" antialias="false" y2="-50" y3="-45" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" x2="-105" x3="-105"/>
+                                        <polygon closed="false" y1="30" antialias="false" y2="30" y3="25" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" x2="-105" x3="-105"/>
+                                        <rect ry="0" x="-110" y="-45" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" width="20" height="70" rx="0"/>
+                                        <line end1="none" end2="none" y1="-50" antialias="false" y2="-45" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-110" length1="1.5" x2="-110" length2="1.5"/>
+                                        <line end1="none" end2="none" y1="25" antialias="false" y2="30" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-110" length1="1.5" x2="-110" length2="1.5"/>
+                                        <polygon closed="false" y1="-35" antialias="false" y2="-35" y3="-60" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-110" y4="-60" x2="-160" x3="-200" x4="-230"/>
+                                        <polygon closed="false" y1="-25" antialias="false" y2="-25" y3="-40" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-110" y4="-40" x2="-160" x3="-200" x4="-230"/>
+                                        <polygon closed="false" y1="-45" antialias="false" y2="-45" y3="-80" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-110" y4="-80" x2="-160" x3="-200" x4="-230"/>
+                                        <polygon closed="false" y1="-5" antialias="false" y2="-5" y3="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-110" y4="0" x2="-160" x3="-200" x4="-230"/>
+                                        <polygon closed="false" y1="5" antialias="false" y2="5" y3="20" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-110" y4="20" x2="-160" x3="-200" x4="-230"/>
+                                        <polygon closed="false" y1="15" antialias="false" y2="15" y3="40" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-110" y4="40" x2="-160" x3="-200" x4="-230"/>
+                                        <polygon closed="false" y1="25" antialias="false" y2="25" y3="60" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-110" y4="60" x2="-160" x3="-200" x4="-230"/>
+                                        <polygon closed="false" y1="-15" antialias="false" y2="-15" y3="-20" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-110" y4="-20" x2="-160" x3="-200" x4="-230"/>
+                                        <text x="-230" y="-80" rotation="0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" text="ANT"/>
+                                        <text x="-35" y="-23" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" text="OUT2"/>
+                                        <terminal type="Generic" x="-230" y="0" name="" uuid="{7680da01-1587-485b-819a-01d464d7d290}" orientation="w"/>
+                                        <terminal type="Generic" x="20" y="-40" name="" uuid="{e669da8a-c237-4e0a-a8fb-c3f3998977c9}" orientation="e"/>
+                                        <terminal type="Generic" x="-230" y="-60" name="" uuid="{539f8974-6202-4ac4-b550-544c8cd26ad6}" orientation="w"/>
+                                        <terminal type="Generic" x="-230" y="40" name="" uuid="{7167d78c-2e93-4b9a-843e-5ae3e95abd45}" orientation="w"/>
+                                        <terminal type="Generic" x="-230" y="20" name="" uuid="{237bb924-d757-4706-9e4a-9762189684e7}" orientation="w"/>
+                                        <terminal type="Generic" x="-230" y="-20" name="" uuid="{9881a888-3f18-4dc5-b1ba-d2b75fb3a8fd}" orientation="w"/>
+                                        <terminal type="Generic" x="20" y="20" name="" uuid="{1ed971f6-0ba3-4c7b-94e7-c9d15a8df4cd}" orientation="e"/>
+                                        <terminal type="Generic" x="-230" y="-80" name="" uuid="{cfdeb598-644d-482f-b27c-c05311bc5dd4}" orientation="w"/>
+                                        <terminal type="Generic" x="20" y="0" name="" uuid="{820fec22-dc8c-4abf-830e-f36e7dc4374e}" orientation="e"/>
+                                        <terminal type="Generic" x="20" y="-20" name="" uuid="{f010dfb4-bc8c-4dab-96b2-8ab0ad52746d}" orientation="e"/>
+                                        <terminal type="Generic" x="-230" y="60" name="" uuid="{542b4ab9-3293-4fbc-91d7-71b1ca736069}" orientation="w"/>
+                                        <terminal type="Generic" x="-230" y="-40" name="" uuid="{cbc5a5cd-8994-4414-ada2-727f43f341a9}" orientation="w"/>
+                                    </description>
+                                </definition>
+                            </element>
+                        </category>
+                    </category>
+                </category>
+            </category>
+        </category>
+    </collection>
+</project>
