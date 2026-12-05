@@ -127,12 +127,12 @@
         </titleblocktemplate>
     </titleblocktemplates>
     <properties>
-        <property name="saveddate" show="1">19/10/2026</property>
-        <property name="saveddate-eu" show="1">19-10-2026</property>
-        <property name="saveddate-us" show="1">2026-10-19</property>
+        <property name="saveddate" show="1">05/12/2026</property>
+        <property name="saveddate-eu" show="1">05-12-2026</property>
+        <property name="saveddate-us" show="1">2026-12-05</property>
         <property name="savedfilename" show="1">Material de Estudo - Partida Reversão Motor Trifásico</property>
         <property name="savedfilepath" show="1">E:/industrial_automation/QElectroTech/Material de Estudo - Partida Reversão Motor Trifásico.qet</property>
-        <property name="savedtime" show="1">22:47</property>
+        <property name="savedtime" show="1">15:16</property>
     </properties>
     <newdiagrams>
         <border cols="17" colsize="60" rows="8" displaycols="true" displayrows="true" rowsize="80"/>
@@ -173,47 +173,9 @@
                 </dynamic_texts>
                 <texts_groups/>
             </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/100_folio_referencing/02going_arrow.elmt" x="1000" y="50" z="10" freezeLabel="false" prefix="" uuid="{400146de-b9f1-4284-a19f-2093407e8ba8}" orientation="0">
-                <terminals>
-                    <terminal x="-9" y="0" id="4" orientation="3"/>
-                </terminals>
-                <inputs/>
-                <links_uuids>
-                    <link_uuid uuid="{2da1c484-3d01-44c8-a6af-b463b8b3c76f}"/>
-                </links_uuids>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="6" y="-11.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{5e1d3a33-03ed-49e2-a0fd-8cf0e258b662}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
-                        <text>3-H0</text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/200_fuses_protective_gears/20_disconnecting_switches/inter_sectionneur_tri.elmt" x="280" y="100" z="10" freezeLabel="false" prefix="" uuid="{b295d79d-c768-4ac4-854a-065149504b91}" orientation="3">
-                <terminals>
-                    <terminal x="-20" y="-16" id="5" orientation="0"/>
-                    <terminal x="0" y="-16" id="6" orientation="0"/>
-                    <terminal x="20" y="-16" id="7" orientation="0"/>
-                    <terminal x="-20" y="16" id="8" orientation="2"/>
-                    <terminal x="0" y="16" id="9" orientation="2"/>
-                    <terminal x="20" y="16" id="10" orientation="2"/>
-                </terminals>
-                <inputs/>
-                <elementInformations>
-                    <elementInformation name="formula" show="1">CS</elementInformation>
-                    <elementInformation name="label" show="1">CS</elementInformation>
-                </elementInformations>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="22.75" y="-9.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{92220015-5135-454f-bbde-a18e55a84e9a}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
-                        <text>CS</text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
             <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/100_folio_referencing/02going_arrow.elmt" x="1000" y="100" z="10" freezeLabel="false" prefix="" uuid="{2600496f-1cb1-47e6-935d-64053705f46e}" orientation="0">
                 <terminals>
-                    <terminal x="-9" y="0" id="11" orientation="3"/>
+                    <terminal x="-9" y="0" id="4" orientation="3"/>
                 </terminals>
                 <inputs/>
                 <links_uuids>
@@ -229,12 +191,12 @@
             </element>
             <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/200_fuses_protective_gears/50_residual_current_circuit_breaker/ddr4.elmt" x="540" y="100" z="10" freezeLabel="false" prefix="" uuid="{08789c52-5631-4f4e-8cf9-d00fd49f76ae}" orientation="3">
                 <terminals>
-                    <terminal x="-20" y="-16" id="12" orientation="0"/>
-                    <terminal x="0" y="-16" id="13" orientation="0"/>
-                    <terminal x="20" y="-16" id="14" orientation="0"/>
-                    <terminal x="-20" y="16" id="15" orientation="2"/>
-                    <terminal x="0" y="16" id="16" orientation="2"/>
-                    <terminal x="20" y="16" id="17" orientation="2"/>
+                    <terminal x="-20" y="-16" id="5" orientation="0"/>
+                    <terminal x="0" y="-16" id="6" orientation="0"/>
+                    <terminal x="20" y="-16" id="7" orientation="0"/>
+                    <terminal x="-20" y="16" id="8" orientation="2"/>
+                    <terminal x="0" y="16" id="9" orientation="2"/>
+                    <terminal x="20" y="16" id="10" orientation="2"/>
                 </terminals>
                 <inputs/>
                 <elementInformations>
@@ -244,6 +206,44 @@
                 <dynamic_texts>
                     <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="40" y="-17.5" rotation="90" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{a751ca43-ce61-4204-bc3f-4f84a31c0bee}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
                         <text>IDR</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/100_folio_referencing/02going_arrow.elmt" x="1000" y="80" z="10" freezeLabel="false" prefix="" uuid="{3bae6880-3734-4174-83d5-892fd6268f87}" orientation="0">
+                <terminals>
+                    <terminal x="-9" y="0" id="11" orientation="3"/>
+                </terminals>
+                <inputs/>
+                <links_uuids>
+                    <link_uuid uuid="{41a76cb3-6a83-4a16-8ccd-b9902b8f4adc}"/>
+                </links_uuids>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="6" y="-11.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{ab59fda1-237c-4fcc-af0d-1e3314d6be6a}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
+                        <text>3-A0</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/200_fuses_protective_gears/20_disconnecting_switches/inter_sectionneur_tri.elmt" x="280" y="100" z="10" freezeLabel="false" prefix="" uuid="{b295d79d-c768-4ac4-854a-065149504b91}" orientation="3">
+                <terminals>
+                    <terminal x="-20" y="-16" id="12" orientation="0"/>
+                    <terminal x="0" y="-16" id="13" orientation="0"/>
+                    <terminal x="20" y="-16" id="14" orientation="0"/>
+                    <terminal x="-20" y="16" id="15" orientation="2"/>
+                    <terminal x="0" y="16" id="16" orientation="2"/>
+                    <terminal x="20" y="16" id="17" orientation="2"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1">CS</elementInformation>
+                    <elementInformation name="label" show="1">CS</elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="22.75" y="-9.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{92220015-5135-454f-bbde-a18e55a84e9a}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text>CS</text>
                         <info_name>label</info_name>
                     </dynamic_elmt_text>
                 </dynamic_texts>
@@ -265,17 +265,17 @@
                 </dynamic_texts>
                 <texts_groups/>
             </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/100_folio_referencing/02going_arrow.elmt" x="1000" y="80" z="10" freezeLabel="false" prefix="" uuid="{3bae6880-3734-4174-83d5-892fd6268f87}" orientation="0">
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/100_folio_referencing/02going_arrow.elmt" x="1000" y="50" z="10" freezeLabel="false" prefix="" uuid="{400146de-b9f1-4284-a19f-2093407e8ba8}" orientation="0">
                 <terminals>
                     <terminal x="-9" y="0" id="19" orientation="3"/>
                 </terminals>
                 <inputs/>
                 <links_uuids>
-                    <link_uuid uuid="{41a76cb3-6a83-4a16-8ccd-b9902b8f4adc}"/>
+                    <link_uuid uuid="{2da1c484-3d01-44c8-a6af-b463b8b3c76f}"/>
                 </links_uuids>
                 <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="6" y="-11.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{ab59fda1-237c-4fcc-af0d-1e3314d6be6a}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
-                        <text>3-A0</text>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="6" y="-11.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{5e1d3a33-03ed-49e2-a0fd-8cf0e258b662}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
+                        <text>3-H0</text>
                         <info_name>label</info_name>
                     </dynamic_elmt_text>
                 </dynamic_texts>
@@ -315,7 +315,7 @@
             </conductor>
         </conductors>
         <inputs>
-            <input x="138.546" y="618.174" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>220V CA - F + F +  F / 60Hz&lt;/p>&lt;/body>&lt;/html>"/>
+            <input x="138.546" y="618.174" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>220V CA - 3F / 60Hz&lt;/p>&lt;/body>&lt;/html>"/>
             <input x="290" y="580" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>EXTERNO AO QUADRO&lt;/p>&lt;/body>&lt;/html>"/>
             <input x="400" y="140" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;> INTERRUPTOR DIFERENCIAL RESIDUAL&lt;/p>&lt;/body>&lt;/html>"/>
             <input x="203.617" y="158.848" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>CHAVE SECCIONADORA&lt;/p>&lt;/body>&lt;/html>"/>
@@ -334,35 +334,144 @@
     <diagram colsize="60" indexrev="" displaycols="true" plant="" locmach="" title="" rows="8" rowsize="80" height="660" filename="" order="3" date="20260909" author="" version="0.100.0" freezeNewConductor="false" cols="17" titleblocktemplateCollection="embedded" displayAt="bottom" auto_page_num="Créer un Folio Numérotation Auto" folio="%id/%total" displayrows="true" freezeNewElement="false" titleblocktemplate="Sidney">
         <defaultconductor num="_" conductor_color="" type="multi" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" bicolor="false" condsize="1" numsize="7" tension_protocol="" bus="" dash-size="2" conductor_section="" vertical-alignment="AlignRight" function="" horizontal-alignment="AlignBottom" text_color="#000000" cable="" formula=""/>
         <elements>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/200_fuses_protective_gears/30_thermal_relays/relais_therm4_wide.elmt" x="140" y="480" z="10" freezeLabel="false" prefix="" uuid="{517093fb-62ea-4580-8da6-971c9a9dead3}" orientation="0">
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/100_folio_referencing/01coming_arrow.elmt" x="70" y="650" z="10" freezeLabel="false" prefix="" uuid="{2da1c484-3d01-44c8-a6af-b463b8b3c76f}" orientation="0">
                 <terminals>
-                    <terminal x="0" y="-17" id="0" orientation="0"/>
-                    <terminal x="20" y="-17" id="1" orientation="0"/>
-                    <terminal x="40" y="-17" id="2" orientation="0"/>
-                    <terminal x="0" y="17" id="3" orientation="2"/>
-                    <terminal x="20" y="17" id="4" orientation="2"/>
-                    <terminal x="40" y="17" id="5" orientation="2"/>
+                    <terminal x="9" y="0" id="0" orientation="1"/>
                 </terminals>
                 <inputs/>
+                <links_uuids>
+                    <link_uuid uuid="{400146de-b9f1-4284-a19f-2093407e8ba8}"/>
+                </links_uuids>
                 <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="50" y="-10" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{4124cb9d-6a17-4c4b-8ff8-eafac525e24e}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                    <dynamic_elmt_text frame="false" Halignment="AlignRight" x="-44" y="-11.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{7616ef4d-bb10-437f-8f4e-0c957e9c6c0c}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
+                        <text>2-A16</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/100_folio_referencing/02going_arrow.elmt" x="1000" y="620" z="10" freezeLabel="false" prefix="" uuid="{bb6f3f53-c402-45a0-b031-9add8492f852}" orientation="0">
+                <terminals>
+                    <terminal x="-9" y="0" id="1" orientation="3"/>
+                </terminals>
+                <inputs/>
+                <links_uuids>
+                    <link_uuid uuid="{81cbc96c-ee2b-49c1-9c55-604877ae14fa}"/>
+                </links_uuids>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="6" y="-11.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{b4aa02cc-978e-46aa-9de6-29dbbb6dd6c9}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
+                        <text>4-A0</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/130_terminals_terminal_strips/borne_finale.elmt" x="390" y="270" z="10" freezeLabel="false" prefix="" uuid="{e9851f76-4819-4df2-b3dd-6e56166cbf1e}" orientation="0">
+                <terminals>
+                    <terminal x="0" y="-6" id="2" orientation="0"/>
+                </terminals>
+                <inputs/>
+                <properties>
+                    <element_type terminal_led="false" terminal_type="generic" terminal_function="generic"/>
+                </properties>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-2.5" rotation="0" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{0db363a5-de86-42fd-a192-29f82f1f94c0}" keep_visual_rotation="false" text_from="UserText" Valignment="AlignTop">
+                        <text></text>
+                    </dynamic_elmt_text>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-18" rotation="0" font="Liberation Sans,10,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{e374ebbb-6ddc-4057-966e-afc816df011a}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
                         <text></text>
                         <info_name>label</info_name>
                     </dynamic_elmt_text>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="-40" y="0" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text_width="-1" uuid="{93075a40-67ac-4160-a688-3df2726448c6}" keep_visual_rotation="true" text_from="UserText" Valignment="AlignTop">
-                        <text>RT</text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/130_terminals_terminal_strips/borne_finale.elmt" x="430" y="270" z="10" freezeLabel="false" prefix="" uuid="{76e3a6f1-ab9c-4ee9-b3ca-86904cc24466}" orientation="0">
+                <terminals>
+                    <terminal x="0" y="-6" id="3" orientation="0"/>
+                </terminals>
+                <inputs/>
+                <properties>
+                    <element_type terminal_led="false" terminal_type="generic" terminal_function="generic"/>
+                </properties>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-2.5" rotation="0" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{acb029bb-2bc7-4df4-be83-00bd9571a961}" keep_visual_rotation="false" text_from="UserText" Valignment="AlignTop">
+                        <text></text>
+                    </dynamic_elmt_text>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-18" rotation="0" font="Liberation Sans,10,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{0e558736-1c96-4df2-96a4-a78c7b72e2f8}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/200_fuses_protective_gears/11_circuit_breakers/disjoncteur4.elmt" x="290" y="360" z="10" freezeLabel="false" prefix="" uuid="{45d707f7-6ef1-466a-8e0d-f5655d0efb2c}" orientation="0">
+                <terminals>
+                    <terminal x="-20" y="-16" id="4" orientation="0"/>
+                    <terminal x="0" y="-16" id="5" orientation="0"/>
+                    <terminal x="20" y="-16" id="6" orientation="0"/>
+                    <terminal x="-20" y="16" id="7" orientation="2"/>
+                    <terminal x="0" y="16" id="8" orientation="2"/>
+                    <terminal x="20" y="16" id="9" orientation="2"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1">K2</elementInformation>
+                    <elementInformation name="label" show="1">K2</elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="40" y="-17.17" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{171ae02d-dc47-477e-b5a1-5a8e4ba05377}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text>K2</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/100_folio_referencing/02going_arrow.elmt" x="1000" y="650" z="10" freezeLabel="false" prefix="" uuid="{1196b53a-4911-4db9-8e82-c65187a317ca}" orientation="0">
+                <terminals>
+                    <terminal x="-9" y="0" id="10" orientation="3"/>
+                </terminals>
+                <inputs/>
+                <links_uuids>
+                    <link_uuid uuid="{d5257b5e-cb7c-43d8-8946-e02149ab9ef9}"/>
+                </links_uuids>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="6" y="-11.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{5d4394fc-3144-4301-bb2a-51c41f02836f}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
+                        <text>4-H0</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/200_fuses_protective_gears/11_circuit_breakers/disjonct-m_3f.elmt" x="160" y="130" z="10" freezeLabel="false" prefix="" uuid="{026b95e2-ad7f-4b51-84fb-97b97730553b}" orientation="0">
+                <terminals>
+                    <terminal x="-20" y="-26" id="11" orientation="0"/>
+                    <terminal x="0" y="-26" id="12" orientation="0"/>
+                    <terminal x="20" y="-26" id="13" orientation="0"/>
+                    <terminal x="-20" y="16" id="14" orientation="2"/>
+                    <terminal x="0" y="16" id="15" orientation="2"/>
+                    <terminal x="20" y="16" id="16" orientation="2"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1">Q1</elementInformation>
+                    <elementInformation name="label" show="1">Q1</elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="31" y="-17.83" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{429bb3d0-16d9-4835-9c91-d192e16899da}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text>Q1</text>
+                        <info_name>label</info_name>
                     </dynamic_elmt_text>
                 </dynamic_texts>
                 <texts_groups/>
             </element>
             <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/200_fuses_protective_gears/11_circuit_breakers/disjoncteur4.elmt" x="160" y="360" z="10" freezeLabel="false" prefix="" uuid="{90bdeb93-f63a-40b9-8937-1f86fb55a7f9}" orientation="0">
                 <terminals>
-                    <terminal x="-20" y="-16" id="6" orientation="0"/>
-                    <terminal x="0" y="-16" id="7" orientation="0"/>
-                    <terminal x="20" y="-16" id="8" orientation="0"/>
-                    <terminal x="-20" y="16" id="9" orientation="2"/>
-                    <terminal x="0" y="16" id="10" orientation="2"/>
-                    <terminal x="20" y="16" id="11" orientation="2"/>
+                    <terminal x="-20" y="-16" id="17" orientation="0"/>
+                    <terminal x="0" y="-16" id="18" orientation="0"/>
+                    <terminal x="20" y="-16" id="19" orientation="0"/>
+                    <terminal x="-20" y="16" id="20" orientation="2"/>
+                    <terminal x="0" y="16" id="21" orientation="2"/>
+                    <terminal x="20" y="16" id="22" orientation="2"/>
                 </terminals>
                 <inputs/>
                 <elementInformations>
@@ -377,12 +486,117 @@
                 </dynamic_texts>
                 <texts_groups/>
             </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/130_terminals_terminal_strips/borne_finale.elmt" x="200" y="570" z="10" freezeLabel="false" prefix="" uuid="{dc531863-7ca8-485d-960f-45526c8b08c5}" orientation="1">
+                <terminals>
+                    <terminal x="0" y="-6" id="23" orientation="0"/>
+                </terminals>
+                <inputs/>
+                <properties>
+                    <element_type terminal_led="false" terminal_type="generic" terminal_function="generic"/>
+                </properties>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-2.5" rotation="0" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{ab36f193-d29d-419b-97a5-33c00c91b431}" keep_visual_rotation="false" text_from="UserText" Valignment="AlignTop">
+                        <text></text>
+                    </dynamic_elmt_text>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-18" rotation="0" font="Liberation Sans,10,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{8d6b87f0-6a55-4d91-8933-fe3f38728b04}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/100_folio_referencing/01coming_arrow.elmt" x="70" y="80" z="10" freezeLabel="false" prefix="" uuid="{644eff21-1810-44f5-b75d-656ab0459793}" orientation="0">
+                <terminals>
+                    <terminal x="9" y="0" id="24" orientation="1"/>
+                </terminals>
+                <inputs/>
+                <links_uuids>
+                    <link_uuid uuid="{c0fcab86-618a-4473-96bd-8d966dd0df4d}"/>
+                </links_uuids>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignRight" x="-44" y="-11.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{51c168ad-6863-4d0c-b140-95a2894c82f8}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
+                        <text>2-B16</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/130_terminals_terminal_strips/borne_finale.elmt" x="410" y="270" z="10" freezeLabel="false" prefix="" uuid="{92a5beaa-8ad9-417d-8570-9c79be8283d2}" orientation="0">
+                <terminals>
+                    <terminal x="0" y="-6" id="25" orientation="0"/>
+                </terminals>
+                <inputs/>
+                <properties>
+                    <element_type terminal_led="false" terminal_type="generic" terminal_function="generic"/>
+                </properties>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-2.5" rotation="0" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{8921af9c-e802-45bf-aae3-c9b61ead5db2}" keep_visual_rotation="false" text_from="UserText" Valignment="AlignTop">
+                        <text></text>
+                    </dynamic_elmt_text>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-18" rotation="0" font="Liberation Sans,10,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{3ce5d777-c6e6-4781-be5a-ce1c56dbdd45}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/130_terminals_terminal_strips/borne_finale.elmt" x="430" y="270" z="10" freezeLabel="false" prefix="" uuid="{517968fe-6e91-449f-b512-b5553f9cf79f}" orientation="0">
+                <terminals>
+                    <terminal x="0" y="-6" id="26" orientation="0"/>
+                </terminals>
+                <inputs/>
+                <properties>
+                    <element_type terminal_led="false" terminal_type="generic" terminal_function="generic"/>
+                </properties>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-2.5" rotation="0" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{cd668fa7-67c8-4caf-9703-535aed8dd72d}" keep_visual_rotation="false" text_from="UserText" Valignment="AlignTop">
+                        <text></text>
+                    </dynamic_elmt_text>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-18" rotation="0" font="Liberation Sans,10,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{974427a3-f90f-4372-ac60-04304bfc3323}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/100_folio_referencing/01coming_arrow.elmt" x="70" y="60" z="10" freezeLabel="false" prefix="" uuid="{dcdf6ca5-57c2-4708-a132-dd5f3f1e53f4}" orientation="0">
+                <terminals>
+                    <terminal x="9" y="0" id="27" orientation="1"/>
+                </terminals>
+                <inputs/>
+                <links_uuids>
+                    <link_uuid uuid="{2600496f-1cb1-47e6-935d-64053705f46e}"/>
+                </links_uuids>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignRight" x="-44" y="-11.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{b57f30e6-328a-4a33-ac15-bfe06dfa89cb}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
+                        <text>2-A16</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/100_folio_referencing/01coming_arrow.elmt" x="70" y="40" z="10" freezeLabel="false" prefix="" uuid="{41a76cb3-6a83-4a16-8ccd-b9902b8f4adc}" orientation="0">
+                <terminals>
+                    <terminal x="9" y="0" id="28" orientation="1"/>
+                </terminals>
+                <inputs/>
+                <links_uuids>
+                    <link_uuid uuid="{3bae6880-3734-4174-83d5-892fd6268f87}"/>
+                </links_uuids>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignRight" x="-44" y="-11.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{40e6a3b2-b60b-4a83-b3ca-dde57978f862}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
+                        <text>2-A16</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
             <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/200_fuses_protective_gears/11_circuit_breakers/disjonct-m_2f2.elmt" x="540" y="110" z="10" freezeLabel="false" prefix="" uuid="{a74d398b-fc6c-4496-9085-4a761522a13a}" orientation="0">
                 <terminals>
-                    <terminal x="0" y="-6" id="12" orientation="0"/>
-                    <terminal x="20" y="-6" id="13" orientation="0"/>
-                    <terminal x="0" y="36" id="14" orientation="2"/>
-                    <terminal x="20" y="36" id="15" orientation="2"/>
+                    <terminal x="0" y="-6" id="29" orientation="0"/>
+                    <terminal x="20" y="-6" id="30" orientation="0"/>
+                    <terminal x="0" y="36" id="31" orientation="2"/>
+                    <terminal x="20" y="36" id="32" orientation="2"/>
                 </terminals>
                 <inputs/>
                 <elementInformations>
@@ -413,106 +627,9 @@
                 </dynamic_texts>
                 <texts_groups/>
             </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/200_fuses_protective_gears/11_circuit_breakers/disjoncteur4.elmt" x="290" y="360" z="10" freezeLabel="false" prefix="" uuid="{45d707f7-6ef1-466a-8e0d-f5655d0efb2c}" orientation="0">
-                <terminals>
-                    <terminal x="-20" y="-16" id="16" orientation="0"/>
-                    <terminal x="0" y="-16" id="17" orientation="0"/>
-                    <terminal x="20" y="-16" id="18" orientation="0"/>
-                    <terminal x="-20" y="16" id="19" orientation="2"/>
-                    <terminal x="0" y="16" id="20" orientation="2"/>
-                    <terminal x="20" y="16" id="21" orientation="2"/>
-                </terminals>
-                <inputs/>
-                <elementInformations>
-                    <elementInformation name="formula" show="1">K2</elementInformation>
-                    <elementInformation name="label" show="1">K2</elementInformation>
-                </elementInformations>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="40" y="-17.17" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{171ae02d-dc47-477e-b5a1-5a8e4ba05377}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
-                        <text>K2</text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/200_fuses_protective_gears/11_circuit_breakers/disjonct-m_3f.elmt" x="160" y="130" z="10" freezeLabel="false" prefix="" uuid="{026b95e2-ad7f-4b51-84fb-97b97730553b}" orientation="0">
-                <terminals>
-                    <terminal x="-20" y="-26" id="22" orientation="0"/>
-                    <terminal x="0" y="-26" id="23" orientation="0"/>
-                    <terminal x="20" y="-26" id="24" orientation="0"/>
-                    <terminal x="-20" y="16" id="25" orientation="2"/>
-                    <terminal x="0" y="16" id="26" orientation="2"/>
-                    <terminal x="20" y="16" id="27" orientation="2"/>
-                </terminals>
-                <inputs/>
-                <elementInformations>
-                    <elementInformation name="formula" show="1">Q1</elementInformation>
-                    <elementInformation name="label" show="1">Q1</elementInformation>
-                </elementInformations>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="31" y="-17.83" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{429bb3d0-16d9-4835-9c91-d192e16899da}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
-                        <text>Q1</text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/100_folio_referencing/01coming_arrow.elmt" x="70" y="650" z="10" freezeLabel="false" prefix="" uuid="{2da1c484-3d01-44c8-a6af-b463b8b3c76f}" orientation="0">
-                <terminals>
-                    <terminal x="9" y="0" id="28" orientation="1"/>
-                </terminals>
-                <inputs/>
-                <links_uuids>
-                    <link_uuid uuid="{400146de-b9f1-4284-a19f-2093407e8ba8}"/>
-                </links_uuids>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignRight" x="-44" y="-11.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{7616ef4d-bb10-437f-8f4e-0c957e9c6c0c}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
-                        <text>2-A16</text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/130_terminals_terminal_strips/borne_finale.elmt" x="200" y="570" z="10" freezeLabel="false" prefix="" uuid="{dc531863-7ca8-485d-960f-45526c8b08c5}" orientation="1">
-                <terminals>
-                    <terminal x="0" y="-6" id="29" orientation="0"/>
-                </terminals>
-                <inputs/>
-                <elementInformations/>
-                <properties>
-                    <element_type terminal_led="false" terminal_type="generic" terminal_function="generic"/>
-                </properties>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-2.5" rotation="0" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{ab36f193-d29d-419b-97a5-33c00c91b431}" keep_visual_rotation="false" text_from="UserText" Valignment="AlignTop">
-                        <text></text>
-                    </dynamic_elmt_text>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-18" rotation="0" font="Liberation Sans,10,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{8d6b87f0-6a55-4d91-8933-fe3f38728b04}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
-                        <text></text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/100_folio_referencing/01coming_arrow.elmt" x="70" y="60" z="10" freezeLabel="false" prefix="" uuid="{dcdf6ca5-57c2-4708-a132-dd5f3f1e53f4}" orientation="0">
-                <terminals>
-                    <terminal x="9" y="0" id="30" orientation="1"/>
-                </terminals>
-                <inputs/>
-                <links_uuids>
-                    <link_uuid uuid="{2600496f-1cb1-47e6-935d-64053705f46e}"/>
-                </links_uuids>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignRight" x="-44" y="-11.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{b57f30e6-328a-4a33-ac15-bfe06dfa89cb}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
-                        <text>2-A16</text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
             <element type="embed://import/qelectrotech-elements-main/10_electric/91_en_60617/en_60617_06/en_60617_06_02/en_60617_06_02_05.elmt" x="170" y="620" z="10" freezeLabel="false" prefix="" uuid="{71f61882-4d96-4c00-9133-445b85229795}" orientation="0">
                 <terminals/>
                 <inputs/>
-                <elementInformations/>
                 <dynamic_texts>
                     <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="2.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{cd29e6b5-4a91-43ba-9339-50924cd8f81e}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
                         <text></text>
@@ -521,13 +638,28 @@
                 </dynamic_texts>
                 <texts_groups/>
             </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/91_en_60617/en_60617_06/en_60617_06_08/en_60617_06_08_01.elmt" x="190" y="590" z="10" freezeLabel="false" prefix="" uuid="{da73db0d-a7f0-4374-8865-6e7101fc21a0}" orientation="0">
+                <terminals>
+                    <terminal x="-50" y="-76" id="33" orientation="0"/>
+                    <terminal x="-30" y="-76" id="34" orientation="0"/>
+                    <terminal x="-10" y="-76" id="35" orientation="0"/>
+                </terminals>
+                <inputs/>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="12.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{a186461c-ea27-4918-b77f-c3379ba83fe8}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
             <element type="embed://import/weg/fonte/PSS24 W - 5,0.elmt" x="610" y="240" z="10" freezeLabel="false" prefix="" uuid="{da0c5088-958e-45ad-b202-b382d78e5891}" orientation="0">
                 <terminals>
-                    <terminal x="2" y="30" id="31" orientation="3"/>
-                    <terminal x="178" y="30" id="32" orientation="1"/>
-                    <terminal x="2" y="90" id="33" orientation="3"/>
-                    <terminal x="178" y="90" id="34" orientation="1"/>
-                    <terminal x="90" y="150" id="35" orientation="2"/>
+                    <terminal x="2" y="30" id="36" orientation="3"/>
+                    <terminal x="178" y="30" id="37" orientation="1"/>
+                    <terminal x="2" y="90" id="38" orientation="3"/>
+                    <terminal x="178" y="90" id="39" orientation="1"/>
+                    <terminal x="90" y="150" id="40" orientation="2"/>
                 </terminals>
                 <inputs/>
                 <elementInformations>
@@ -543,86 +675,33 @@
                 </dynamic_texts>
                 <texts_groups/>
             </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/91_en_60617/en_60617_06/en_60617_06_08/en_60617_06_08_01.elmt" x="190" y="590" z="10" freezeLabel="false" prefix="" uuid="{da73db0d-a7f0-4374-8865-6e7101fc21a0}" orientation="0">
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/200_fuses_protective_gears/30_thermal_relays/relais_therm4_wide.elmt" x="140" y="480" z="10" freezeLabel="false" prefix="" uuid="{517093fb-62ea-4580-8da6-971c9a9dead3}" orientation="0">
                 <terminals>
-                    <terminal x="-50" y="-76" id="36" orientation="0"/>
-                    <terminal x="-30" y="-76" id="37" orientation="0"/>
-                    <terminal x="-10" y="-76" id="38" orientation="0"/>
+                    <terminal x="0" y="-17" id="41" orientation="0"/>
+                    <terminal x="20" y="-17" id="42" orientation="0"/>
+                    <terminal x="40" y="-17" id="43" orientation="0"/>
+                    <terminal x="0" y="17" id="44" orientation="2"/>
+                    <terminal x="20" y="17" id="45" orientation="2"/>
+                    <terminal x="40" y="17" id="46" orientation="2"/>
                 </terminals>
                 <inputs/>
-                <elementInformations/>
                 <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="12.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{a186461c-ea27-4918-b77f-c3379ba83fe8}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="50" y="-10" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{4124cb9d-6a17-4c4b-8ff8-eafac525e24e}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
                         <text></text>
                         <info_name>label</info_name>
                     </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/100_folio_referencing/01coming_arrow.elmt" x="70" y="40" z="10" freezeLabel="false" prefix="" uuid="{41a76cb3-6a83-4a16-8ccd-b9902b8f4adc}" orientation="0">
-                <terminals>
-                    <terminal x="9" y="0" id="39" orientation="1"/>
-                </terminals>
-                <inputs/>
-                <links_uuids>
-                    <link_uuid uuid="{3bae6880-3734-4174-83d5-892fd6268f87}"/>
-                </links_uuids>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignRight" x="-44" y="-11.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{40e6a3b2-b60b-4a83-b3ca-dde57978f862}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
-                        <text>2-A16</text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/100_folio_referencing/01coming_arrow.elmt" x="70" y="80" z="10" freezeLabel="false" prefix="" uuid="{644eff21-1810-44f5-b75d-656ab0459793}" orientation="0">
-                <terminals>
-                    <terminal x="9" y="0" id="40" orientation="1"/>
-                </terminals>
-                <inputs/>
-                <links_uuids>
-                    <link_uuid uuid="{c0fcab86-618a-4473-96bd-8d966dd0df4d}"/>
-                </links_uuids>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignRight" x="-44" y="-11.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{51c168ad-6863-4d0c-b140-95a2894c82f8}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
-                        <text>2-B16</text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/200_fuses_protective_gears/10_fuses/pojistka1p.elmt" x="850" y="490" z="10" freezeLabel="false" prefix="" uuid="{789ea078-7f26-4cd5-9ea7-49eb1bd96393}" orientation="0">
-                <terminals>
-                    <terminal x="0" y="-16" id="41" orientation="0"/>
-                    <terminal x="0" y="16" id="42" orientation="2"/>
-                </terminals>
-                <inputs/>
-                <elementInformations/>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="-2" y="-25" rotation="0" font="Liberation Sans,5,-1,5,25,0,0,0,0,0,Regular" text_width="-1" uuid="{03397d31-234f-4d4c-9534-31227e01bb41}" keep_visual_rotation="true" text_from="UserText" Valignment="AlignTop">
-                        <text>1</text>
-                    </dynamic_elmt_text>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="-2" y="6" rotation="0" font="Liberation Sans,5,-1,5,25,0,0,0,0,0,Regular" text_width="-1" uuid="{c48cab82-b623-4d8a-9e1a-572e5a9ddccb}" keep_visual_rotation="true" text_from="UserText" Valignment="AlignTop">
-                        <text>2</text>
-                    </dynamic_elmt_text>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="-30" y="-17" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{85299342-727d-4bb4-92cb-59089acc7656}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
-                        <text></text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="-35" y="-1" rotation="0" font="Liberation Sans,7,-1,5,0,0,0,0,0,0,Regular" text_width="-1" uuid="{13bb47a8-c6f4-4211-8f98-047187a5ac96}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
-                        <text></text>
-                        <info_name>comment</info_name>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="-40" y="0" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text_width="-1" uuid="{93075a40-67ac-4160-a688-3df2726448c6}" keep_visual_rotation="true" text_from="UserText" Valignment="AlignTop">
+                        <text>RT</text>
                     </dynamic_elmt_text>
                 </dynamic_texts>
                 <texts_groups/>
             </element>
             <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/200_fuses_protective_gears/10_fuses/pojistka1p.elmt" x="900" y="490" z="10" freezeLabel="false" prefix="" uuid="{a36bc220-3c7a-4245-94d1-57c5cd5186cc}" orientation="0">
                 <terminals>
-                    <terminal x="0" y="-16" id="43" orientation="0"/>
-                    <terminal x="0" y="16" id="44" orientation="2"/>
+                    <terminal x="0" y="-16" id="47" orientation="0"/>
+                    <terminal x="0" y="16" id="48" orientation="2"/>
                 </terminals>
                 <inputs/>
-                <elementInformations/>
                 <dynamic_texts>
                     <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="-2" y="-25" rotation="0" font="Liberation Sans,5,-1,5,25,0,0,0,0,0,Regular" text_width="-1" uuid="{a69039a0-9039-4cb9-821f-5230fd1909e4}" keep_visual_rotation="true" text_from="UserText" Valignment="AlignTop">
                         <text>1</text>
@@ -641,135 +720,17 @@
                 </dynamic_texts>
                 <texts_groups/>
             </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/130_terminals_terminal_strips/borne_finale.elmt" x="390" y="270" z="10" freezeLabel="false" prefix="" uuid="{e9851f76-4819-4df2-b3dd-6e56166cbf1e}" orientation="0">
-                <terminals>
-                    <terminal x="0" y="-6" id="45" orientation="0"/>
-                </terminals>
-                <inputs/>
-                <elementInformations/>
-                <properties>
-                    <element_type terminal_led="false" terminal_type="generic" terminal_function="generic"/>
-                </properties>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-2.5" rotation="0" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{0db363a5-de86-42fd-a192-29f82f1f94c0}" keep_visual_rotation="false" text_from="UserText" Valignment="AlignTop">
-                        <text></text>
-                    </dynamic_elmt_text>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-18" rotation="0" font="Liberation Sans,10,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{e374ebbb-6ddc-4057-966e-afc816df011a}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
-                        <text></text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/130_terminals_terminal_strips/borne_finale.elmt" x="430" y="270" z="10" freezeLabel="false" prefix="" uuid="{517968fe-6e91-449f-b512-b5553f9cf79f}" orientation="0">
-                <terminals>
-                    <terminal x="0" y="-6" id="46" orientation="0"/>
-                </terminals>
-                <inputs/>
-                <elementInformations/>
-                <properties>
-                    <element_type terminal_led="false" terminal_type="generic" terminal_function="generic"/>
-                </properties>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-2.5" rotation="0" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{cd668fa7-67c8-4caf-9703-535aed8dd72d}" keep_visual_rotation="false" text_from="UserText" Valignment="AlignTop">
-                        <text></text>
-                    </dynamic_elmt_text>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-18" rotation="0" font="Liberation Sans,10,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{974427a3-f90f-4372-ac60-04304bfc3323}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
-                        <text></text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/100_folio_referencing/02going_arrow.elmt" x="1000" y="650" z="10" freezeLabel="false" prefix="" uuid="{1196b53a-4911-4db9-8e82-c65187a317ca}" orientation="0">
-                <terminals>
-                    <terminal x="-9" y="0" id="47" orientation="3"/>
-                </terminals>
-                <inputs/>
-                <links_uuids>
-                    <link_uuid uuid="{d5257b5e-cb7c-43d8-8946-e02149ab9ef9}"/>
-                </links_uuids>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="6" y="-11.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{5d4394fc-3144-4301-bb2a-51c41f02836f}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
-                        <text>4-H0</text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/130_terminals_terminal_strips/borne_finale.elmt" x="410" y="270" z="10" freezeLabel="false" prefix="" uuid="{92a5beaa-8ad9-417d-8570-9c79be8283d2}" orientation="0">
-                <terminals>
-                    <terminal x="0" y="-6" id="48" orientation="0"/>
-                </terminals>
-                <inputs/>
-                <elementInformations/>
-                <properties>
-                    <element_type terminal_led="false" terminal_type="generic" terminal_function="generic"/>
-                </properties>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-2.5" rotation="0" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{8921af9c-e802-45bf-aae3-c9b61ead5db2}" keep_visual_rotation="false" text_from="UserText" Valignment="AlignTop">
-                        <text></text>
-                    </dynamic_elmt_text>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-18" rotation="0" font="Liberation Sans,10,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{3ce5d777-c6e6-4781-be5a-ce1c56dbdd45}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
-                        <text></text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/130_terminals_terminal_strips/borne_finale.elmt" x="430" y="270" z="10" freezeLabel="false" prefix="" uuid="{76e3a6f1-ab9c-4ee9-b3ca-86904cc24466}" orientation="0">
-                <terminals>
-                    <terminal x="0" y="-6" id="49" orientation="0"/>
-                </terminals>
-                <inputs/>
-                <elementInformations/>
-                <properties>
-                    <element_type terminal_led="false" terminal_type="generic" terminal_function="generic"/>
-                </properties>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-2.5" rotation="0" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{acb029bb-2bc7-4df4-be83-00bd9571a961}" keep_visual_rotation="false" text_from="UserText" Valignment="AlignTop">
-                        <text></text>
-                    </dynamic_elmt_text>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-18" rotation="0" font="Liberation Sans,10,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{0e558736-1c96-4df2-96a4-a78c7b72e2f8}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
-                        <text></text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/100_folio_referencing/02going_arrow.elmt" x="1000" y="620" z="10" freezeLabel="false" prefix="" uuid="{bb6f3f53-c402-45a0-b031-9add8492f852}" orientation="0">
-                <terminals>
-                    <terminal x="-9" y="0" id="50" orientation="3"/>
-                </terminals>
-                <inputs/>
-                <links_uuids>
-                    <link_uuid uuid="{81cbc96c-ee2b-49c1-9c55-604877ae14fa}"/>
-                </links_uuids>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="6" y="-11.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{b4aa02cc-978e-46aa-9de6-29dbbb6dd6c9}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
-                        <text>4-A0</text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
         </elements>
         <conductors>
-            <conductor num="" conductor_color="" type="multi" element2_name="Thermal relay wide" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Circuit-breaker" bicolor="false" element1="{90bdeb93-f63a-40b9-8937-1f86fb55a7f9}" condsize="1" numsize="7" element2="{517093fb-62ea-4580-8da6-971c9a9dead3}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{b961a9e0-2898-4850-946e-5d5e5d0ade2d}" terminalname1="" terminal2="{3182c6b9-c1ad-4b8d-9926-80352e9cb613}" terminalname2="" element2_label="" element1_label="K1" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
+            <conductor num="0V" conductor_color="" type="multi" x="0" element1_linked="" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Going arrow" bicolor="false" element1="{1196b53a-4911-4db9-8e82-c65187a317ca}" condsize="1" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{975add6f-4ba5-44af-a4c0-e1f1c2024601}" terminalname1="1" terminal2="39" element1_label="" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="0V" cable="">
+                <segment orientation="horizontal" length="-7"/>
+                <segment orientation="horizontal" length="-140"/>
+                <segment orientation="vertical" length="-320"/>
+                <segment orientation="horizontal" length="-40"/>
+                <segment orientation="horizontal" length="-8"/>
                 <sequentialNumbers/>
             </conductor>
             <conductor num="" conductor_color="" type="multi" element2_name="Induction motor, three-phase, squirrel cage" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Thermal relay wide" bicolor="false" element1="{517093fb-62ea-4580-8da6-971c9a9dead3}" condsize="1" numsize="7" element2="{da73db0d-a7f0-4374-8865-6e7101fc21a0}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{7d0334bd-b4ac-4294-a1aa-b628765fdb81}" terminalname1="" terminal2="{cad085ae-78a6-4d2d-9f63-0d7e31f6f6f3}" terminalname2="" element2_label="" element1_label="" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
-                <sequentialNumbers/>
-            </conductor>
-            <conductor num="" conductor_color="" type="multi" element2_name="Circuit-breaker" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Circuit-breaker 3p" bicolor="false" element1="{026b95e2-ad7f-4b51-84fb-97b97730553b}" condsize="1" numsize="7" element2="{90bdeb93-f63a-40b9-8937-1f86fb55a7f9}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{1a17b53e-9133-47a0-a2d2-7daf4774570b}" terminalname1="OUT.6" terminal2="{2529a253-f01b-4dae-af2a-402c6f0e9ead}" terminalname2="" element2_label="K1" element1_label="Q1" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
-                <sequentialNumbers/>
-            </conductor>
-            <conductor num="" conductor_color="" type="multi" element2_name="Circuit-breaker" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Circuit-breaker" bicolor="false" element1="{45d707f7-6ef1-466a-8e0d-f5655d0efb2c}" condsize="1" numsize="7" element2="{90bdeb93-f63a-40b9-8937-1f86fb55a7f9}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{b961a9e0-2898-4850-946e-5d5e5d0ade2d}" terminalname1="" terminal2="{9a46adb9-727e-4e33-a312-fd7a3a36b4de}" terminalname2="" element2_label="K1" element1_label="K2" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
-                <segment orientation="vertical" length="10"/>
-                <segment orientation="vertical" length="50"/>
-                <segment orientation="horizontal" length="-170"/>
-                <segment orientation="vertical" length="-50"/>
-                <segment orientation="vertical" length="-10"/>
                 <sequentialNumbers/>
             </conductor>
             <conductor num="" conductor_color="" type="multi" element2_name="Circuit-breaker" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Circuit-breaker" bicolor="false" element1="{45d707f7-6ef1-466a-8e0d-f5655d0efb2c}" condsize="1" numsize="7" element2="{90bdeb93-f63a-40b9-8937-1f86fb55a7f9}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{9a46adb9-727e-4e33-a312-fd7a3a36b4de}" terminalname1="" terminal2="{b961a9e0-2898-4850-946e-5d5e5d0ade2d}" terminalname2="" element2_label="K1" element1_label="K2" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
@@ -794,94 +755,18 @@
             <conductor num="R" conductor_color="" type="multi" element2_name="Circuit-breaker 3p" x="0" element1_linked="" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Coming arrow" bicolor="false" element1="{644eff21-1810-44f5-b75d-656ab0459793}" condsize="1" element2="{026b95e2-ad7f-4b51-84fb-97b97730553b}" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{d7fd0bec-9f05-4651-a50b-29d7ffabeb41}" terminalname1="1" terminal2="{c6d852fa-ca97-4fd7-96f5-5a20ae72a50b}" terminalname2="IN.1" element2_label="Q1" element1_label="" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="R" cable="">
                 <sequentialNumbers/>
             </conductor>
-            <conductor num="S" conductor_color="" type="multi" element2_name="Circuit-breaker 3p" x="0" element1_linked="" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Coming arrow" bicolor="false" element1="{dcdf6ca5-57c2-4708-a132-dd5f3f1e53f4}" condsize="1" element2="{026b95e2-ad7f-4b51-84fb-97b97730553b}" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{d7fd0bec-9f05-4651-a50b-29d7ffabeb41}" terminalname1="1" terminal2="{89d723f7-c716-484d-a4ba-f93c484bed02}" terminalname2="IN.3" element2_label="Q1" element1_label="" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="S" cable="">
+            <conductor num="" conductor_color="" type="multi" element2_name="Circuit-breaker" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Circuit-breaker 3p" bicolor="false" element1="{026b95e2-ad7f-4b51-84fb-97b97730553b}" condsize="1" numsize="7" element2="{90bdeb93-f63a-40b9-8937-1f86fb55a7f9}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{1a17b53e-9133-47a0-a2d2-7daf4774570b}" terminalname1="OUT.6" terminal2="{2529a253-f01b-4dae-af2a-402c6f0e9ead}" terminalname2="" element2_label="K1" element1_label="Q1" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
                 <sequentialNumbers/>
             </conductor>
-            <conductor num="S" conductor_color="" type="multi" element2_name="Circuit-breaker" x="0" element1_linked="" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Coming arrow" bicolor="false" element1="{dcdf6ca5-57c2-4708-a132-dd5f3f1e53f4}" condsize="1" element2="{a74d398b-fc6c-4496-9085-4a761522a13a}" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{d7fd0bec-9f05-4651-a50b-29d7ffabeb41}" terminalname1="1" terminal2="{a84e2212-64a0-47c3-bf3c-a8f49face181}" terminalname2="IN.1" element2_label="Q2" element1_label="" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="S" cable="">
+            <conductor num="" conductor_color="" type="multi" element2_name="Thermal relay wide" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Circuit-breaker" bicolor="false" element1="{90bdeb93-f63a-40b9-8937-1f86fb55a7f9}" condsize="1" numsize="7" element2="{517093fb-62ea-4580-8da6-971c9a9dead3}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{b961a9e0-2898-4850-946e-5d5e5d0ade2d}" terminalname1="" terminal2="{3182c6b9-c1ad-4b8d-9926-80352e9cb613}" terminalname2="" element2_label="" element1_label="K1" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
                 <sequentialNumbers/>
             </conductor>
-            <conductor num="T" conductor_color="" type="multi" element2_name="Circuit-breaker" x="0" element1_linked="" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Coming arrow" bicolor="false" element1="{41a76cb3-6a83-4a16-8ccd-b9902b8f4adc}" condsize="1" element2="{a74d398b-fc6c-4496-9085-4a761522a13a}" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{d7fd0bec-9f05-4651-a50b-29d7ffabeb41}" terminalname1="1" terminal2="{b5e8aec9-9d8e-4dd1-aa4c-73fbfc871e8f}" terminalname2="IN.3" element2_label="Q2" element1_label="" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="T" cable="">
-                <sequentialNumbers/>
-            </conductor>
-            <conductor num="T" conductor_color="" type="multi" element2_name="Circuit-breaker 3p" x="0" element1_linked="" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Coming arrow" bicolor="false" element1="{41a76cb3-6a83-4a16-8ccd-b9902b8f4adc}" condsize="1" element2="{026b95e2-ad7f-4b51-84fb-97b97730553b}" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{d7fd0bec-9f05-4651-a50b-29d7ffabeb41}" terminalname1="1" terminal2="{eb28bc37-ffda-4536-bfef-121ab20126aa}" terminalname2="IN.5" element2_label="Q1" element1_label="" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="T" cable="">
-                <sequentialNumbers/>
-            </conductor>
-            <conductor num="" conductor_color="" type="multi" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Circuit-breaker" bicolor="false" element1="{a74d398b-fc6c-4496-9085-4a761522a13a}" condsize="1" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{7b548bb9-0a81-41c5-a09c-76438c2d5860}" terminalname1="OUT.2" terminal2="33" element1_label="Q2" function="" horizontal-alignment="AlignBottom" text_color="#000000" cable="" formula="">
-                <sequentialNumbers/>
-            </conductor>
-            <conductor num="PE" conductor_color="" type="multi" element2_name="Coming arrow" x="0" y="0" element2_linked="" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Terminal block" bicolor="false" element1="{dc531863-7ca8-485d-960f-45526c8b08c5}" condsize="1" element2="{2da1c484-3d01-44c8-a6af-b463b8b3c76f}" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{60dfbe44-503d-42ca-b827-469296468240}" terminalname1="" terminal2="{d7fd0bec-9f05-4651-a50b-29d7ffabeb41}" terminalname2="1" element2_label="" element1_label="" color="#00aa00" style="line-style: dashed;" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="PE" cable="">
-                <sequentialNumbers/>
-            </conductor>
-            <conductor num="PE" conductor_color="" type="multi" element2_name="Coming arrow" x="0" y="0" element2_linked="" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" bicolor="false" condsize="1" numsize="7" element2="{2da1c484-3d01-44c8-a6af-b463b8b3c76f}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="35" terminal2="{d7fd0bec-9f05-4651-a50b-29d7ffabeb41}" terminalname2="1" element2_label="" color="#00aa00" style="line-style: dashed;" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="PE" cable="">
-                <sequentialNumbers/>
-            </conductor>
-            <conductor num="" conductor_color="" type="multi" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Circuit-breaker" bicolor="false" element1="{a74d398b-fc6c-4496-9085-4a761522a13a}" condsize="1" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{4201acd8-eb65-491b-8bd5-1aa0acc77cfa}" terminalname1="OUT.4" terminal2="31" element1_label="Q2" function="" horizontal-alignment="AlignBottom" text_color="#000000" cable="" formula="">
-                <sequentialNumbers/>
-            </conductor>
-            <conductor num="" conductor_color="" type="multi" element2_name="Circuit-breaker 3p" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Terminal block" bicolor="false" element1="{92a5beaa-8ad9-417d-8570-9c79be8283d2}" condsize="1" numsize="7" element2="{026b95e2-ad7f-4b51-84fb-97b97730553b}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{60dfbe44-503d-42ca-b827-469296468240}" terminalname1="" terminal2="{a4789b40-c323-4ff6-a93f-f1198af71a11}" terminalname2="OUT.4" element2_label="Q1" element1_label="" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
-                <segment orientation="vertical" length="-12.5"/>
-                <segment orientation="vertical" length="-47.5"/>
-                <segment orientation="horizontal" length="-250"/>
-                <segment orientation="vertical" length="-37.5"/>
-                <segment orientation="vertical" length="-12.5"/>
-                <sequentialNumbers/>
-            </conductor>
-            <conductor num="" conductor_color="" type="multi" element2_name="Circuit-breaker 3p" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Terminal block" bicolor="false" element1="{e9851f76-4819-4df2-b3dd-6e56166cbf1e}" condsize="1" numsize="7" element2="{026b95e2-ad7f-4b51-84fb-97b97730553b}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{60dfbe44-503d-42ca-b827-469296468240}" terminalname1="" terminal2="{21e3f305-551c-42a2-b215-6ae7acee3953}" terminalname2="OUT.2" element2_label="Q1" element1_label="" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
+            <conductor num="" conductor_color="" type="multi" element2_name="Circuit-breaker" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Circuit-breaker" bicolor="false" element1="{45d707f7-6ef1-466a-8e0d-f5655d0efb2c}" condsize="1" numsize="7" element2="{90bdeb93-f63a-40b9-8937-1f86fb55a7f9}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{b961a9e0-2898-4850-946e-5d5e5d0ade2d}" terminalname1="" terminal2="{9a46adb9-727e-4e33-a312-fd7a3a36b4de}" terminalname2="" element2_label="K1" element1_label="K2" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
+                <segment orientation="vertical" length="10"/>
+                <segment orientation="vertical" length="50"/>
+                <segment orientation="horizontal" length="-170"/>
+                <segment orientation="vertical" length="-50"/>
                 <segment orientation="vertical" length="-10"/>
-                <segment orientation="vertical" length="-30"/>
-                <segment orientation="horizontal" length="-250"/>
-                <segment orientation="vertical" length="-60"/>
-                <segment orientation="vertical" length="-10"/>
-                <sequentialNumbers/>
-            </conductor>
-            <conductor num="" conductor_color="" type="multi" element2_name="Circuit-breaker" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Circuit-breaker 3p" bicolor="false" element1="{026b95e2-ad7f-4b51-84fb-97b97730553b}" condsize="1" numsize="7" element2="{45d707f7-6ef1-466a-8e0d-f5655d0efb2c}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{a4789b40-c323-4ff6-a93f-f1198af71a11}" terminalname1="OUT.4" terminal2="{7c776de2-9010-41a0-b667-67372d868f1f}" terminalname2="" element2_label="K2" element1_label="Q1" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
-                <segment orientation="vertical" length="27.5"/>
-                <segment orientation="vertical" length="112.5"/>
-                <segment orientation="horizontal" length="130"/>
-                <segment orientation="vertical" length="22.5"/>
-                <segment orientation="vertical" length="27.5"/>
-                <sequentialNumbers/>
-            </conductor>
-            <conductor num="" conductor_color="" type="multi" element2_name="Circuit-breaker 3p" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Terminal block" bicolor="false" element1="{76e3a6f1-ab9c-4ee9-b3ca-86904cc24466}" condsize="1" numsize="7" element2="{026b95e2-ad7f-4b51-84fb-97b97730553b}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{60dfbe44-503d-42ca-b827-469296468240}" terminalname1="" terminal2="{1a17b53e-9133-47a0-a2d2-7daf4774570b}" terminalname2="OUT.6" element2_label="Q1" element1_label="" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
-                <segment orientation="vertical" length="-13.3333"/>
-                <segment orientation="vertical" length="-66.6667"/>
-                <segment orientation="horizontal" length="-250"/>
-                <segment orientation="vertical" length="-16.6667"/>
-                <segment orientation="vertical" length="-13.3333"/>
-                <sequentialNumbers/>
-            </conductor>
-            <conductor num="" conductor_color="" type="multi" element2_name="Circuit-breaker 3p" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Circuit-breaker" bicolor="false" element1="{45d707f7-6ef1-466a-8e0d-f5655d0efb2c}" condsize="1" numsize="7" element2="{026b95e2-ad7f-4b51-84fb-97b97730553b}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{9f54dd31-f181-4f93-9154-989dcc149134}" terminalname1="" terminal2="{21e3f305-551c-42a2-b215-6ae7acee3953}" terminalname2="OUT.2" element2_label="Q1" element1_label="K2" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
-                <segment orientation="vertical" length="-27.5"/>
-                <segment orientation="vertical" length="-2.5"/>
-                <segment orientation="horizontal" length="-130"/>
-                <segment orientation="vertical" length="-132.5"/>
-                <segment orientation="vertical" length="-27.5"/>
-                <sequentialNumbers/>
-            </conductor>
-            <conductor num="" conductor_color="" type="multi" element2_name="Circuit-breaker 3p" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Circuit-breaker" bicolor="false" element1="{45d707f7-6ef1-466a-8e0d-f5655d0efb2c}" condsize="1" numsize="7" element2="{026b95e2-ad7f-4b51-84fb-97b97730553b}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{2529a253-f01b-4dae-af2a-402c6f0e9ead}" terminalname1="" terminal2="{1a17b53e-9133-47a0-a2d2-7daf4774570b}" terminalname2="OUT.6" element2_label="Q1" element1_label="K2" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
-                <segment orientation="vertical" length="-27.5"/>
-                <segment orientation="vertical" length="-42.5"/>
-                <segment orientation="horizontal" length="-130"/>
-                <segment orientation="vertical" length="-92.5"/>
-                <segment orientation="vertical" length="-27.5"/>
-                <sequentialNumbers/>
-            </conductor>
-            <conductor num="0V" conductor_color="" type="multi" element2_name="Going arrow" x="0" y="0" element2_linked="" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Fuse 1p" bicolor="false" element1="{789ea078-7f26-4cd5-9ea7-49eb1bd96393}" condsize="1" element2="{1196b53a-4911-4db9-8e82-c65187a317ca}" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{05fdba7b-6122-47ce-9e68-fe7ebc9c3df3}" terminalname1="2" terminal2="{975add6f-4ba5-44af-a4c0-e1f1c2024601}" terminalname2="1" element2_label="" element1_label="" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="0V" cable="">
-                <sequentialNumbers/>
-            </conductor>
-            <conductor num="" conductor_color="" type="multi" element2_name="Thermal relay wide" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Circuit-breaker" bicolor="false" element1="{90bdeb93-f63a-40b9-8937-1f86fb55a7f9}" condsize="1" numsize="7" element2="{517093fb-62ea-4580-8da6-971c9a9dead3}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{2e71dee3-f624-4e53-9da9-309ac52ed110}" terminalname1="" terminal2="{4bc9084e-930d-47a0-82d5-c3dc7b3de135}" terminalname2="" element2_label="" element1_label="K1" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
-                <sequentialNumbers/>
-            </conductor>
-            <conductor num="0V" conductor_color="" type="multi" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Fuse 1p" bicolor="false" element1="{789ea078-7f26-4cd5-9ea7-49eb1bd96393}" condsize="1" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{67931c05-57c6-40dd-8607-3e2bb47feaa8}" terminalname1="1" terminal2="34" element1_label="" function="" horizontal-alignment="AlignBottom" text_color="#000000" cable="" formula="0V">
-                <sequentialNumbers/>
-            </conductor>
-            <conductor num="24V CC" conductor_color="" type="multi" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Fuse 1p" bicolor="false" element1="{a36bc220-3c7a-4245-94d1-57c5cd5186cc}" condsize="1" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{67931c05-57c6-40dd-8607-3e2bb47feaa8}" terminalname1="1" terminal2="32" element1_label="" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="24V CC" cable="">
-                <sequentialNumbers/>
-            </conductor>
-            <conductor num="24V CC" conductor_color="" type="multi" element2_name="Going arrow" x="0" y="0" element2_linked="" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Fuse 1p" bicolor="false" element1="{a36bc220-3c7a-4245-94d1-57c5cd5186cc}" condsize="1" element2="{bb6f3f53-c402-45a0-b031-9add8492f852}" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{05fdba7b-6122-47ce-9e68-fe7ebc9c3df3}" terminalname1="2" terminal2="{975add6f-4ba5-44af-a4c0-e1f1c2024601}" terminalname2="1" element2_label="" element1_label="" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="24V CC" cable="">
-                <sequentialNumbers/>
-            </conductor>
-            <conductor num="" conductor_color="" type="multi" element2_name="Circuit-breaker" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Circuit-breaker 3p" bicolor="false" element1="{026b95e2-ad7f-4b51-84fb-97b97730553b}" condsize="1" numsize="7" element2="{90bdeb93-f63a-40b9-8937-1f86fb55a7f9}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{21e3f305-551c-42a2-b215-6ae7acee3953}" terminalname1="OUT.2" terminal2="{9f54dd31-f181-4f93-9154-989dcc149134}" terminalname2="" element2_label="K1" element1_label="Q1" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
                 <sequentialNumbers/>
             </conductor>
             <conductor num="" conductor_color="" type="multi" element2_name="Thermal relay wide" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Circuit-breaker" bicolor="false" element1="{90bdeb93-f63a-40b9-8937-1f86fb55a7f9}" condsize="1" numsize="7" element2="{517093fb-62ea-4580-8da6-971c9a9dead3}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{9a46adb9-727e-4e33-a312-fd7a3a36b4de}" terminalname1="" terminal2="{2d01b195-3d22-43de-ace4-14f83f07b8a1}" terminalname2="" element2_label="" element1_label="K1" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
@@ -893,18 +778,102 @@
             <conductor num="" conductor_color="" type="multi" element2_name="Circuit-breaker" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Circuit-breaker 3p" bicolor="false" element1="{026b95e2-ad7f-4b51-84fb-97b97730553b}" condsize="1" numsize="7" element2="{90bdeb93-f63a-40b9-8937-1f86fb55a7f9}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{a4789b40-c323-4ff6-a93f-f1198af71a11}" terminalname1="OUT.4" terminal2="{7c776de2-9010-41a0-b667-67372d868f1f}" terminalname2="" element2_label="K1" element1_label="Q1" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
                 <sequentialNumbers/>
             </conductor>
+            <conductor num="24V CC" conductor_color="" type="multi" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Fuse 1p" bicolor="false" element1="{a36bc220-3c7a-4245-94d1-57c5cd5186cc}" condsize="1" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{67931c05-57c6-40dd-8607-3e2bb47feaa8}" terminalname1="1" terminal2="37" element1_label="" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="24V CC" cable="">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor num="" conductor_color="" type="multi" element2_name="Circuit-breaker 3p" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Circuit-breaker" bicolor="false" element1="{45d707f7-6ef1-466a-8e0d-f5655d0efb2c}" condsize="1" numsize="7" element2="{026b95e2-ad7f-4b51-84fb-97b97730553b}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{2529a253-f01b-4dae-af2a-402c6f0e9ead}" terminalname1="" terminal2="{1a17b53e-9133-47a0-a2d2-7daf4774570b}" terminalname2="OUT.6" element2_label="Q1" element1_label="K2" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
+                <segment orientation="vertical" length="-27.5"/>
+                <segment orientation="vertical" length="-42.5"/>
+                <segment orientation="horizontal" length="-130"/>
+                <segment orientation="vertical" length="-92.5"/>
+                <segment orientation="vertical" length="-27.5"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor num="24V CC" conductor_color="" type="multi" element2_name="Going arrow" x="0" y="0" element2_linked="" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Fuse 1p" bicolor="false" element1="{a36bc220-3c7a-4245-94d1-57c5cd5186cc}" condsize="1" element2="{bb6f3f53-c402-45a0-b031-9add8492f852}" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{05fdba7b-6122-47ce-9e68-fe7ebc9c3df3}" terminalname1="2" terminal2="{975add6f-4ba5-44af-a4c0-e1f1c2024601}" terminalname2="1" element2_label="" element1_label="" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="24V CC" cable="">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor num="" conductor_color="" type="multi" element2_name="Circuit-breaker" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Circuit-breaker 3p" bicolor="false" element1="{026b95e2-ad7f-4b51-84fb-97b97730553b}" condsize="1" numsize="7" element2="{90bdeb93-f63a-40b9-8937-1f86fb55a7f9}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{21e3f305-551c-42a2-b215-6ae7acee3953}" terminalname1="OUT.2" terminal2="{9f54dd31-f181-4f93-9154-989dcc149134}" terminalname2="" element2_label="K1" element1_label="Q1" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor num="" conductor_color="" type="multi" element2_name="Circuit-breaker 3p" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Circuit-breaker" bicolor="false" element1="{45d707f7-6ef1-466a-8e0d-f5655d0efb2c}" condsize="1" numsize="7" element2="{026b95e2-ad7f-4b51-84fb-97b97730553b}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{9f54dd31-f181-4f93-9154-989dcc149134}" terminalname1="" terminal2="{21e3f305-551c-42a2-b215-6ae7acee3953}" terminalname2="OUT.2" element2_label="Q1" element1_label="K2" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
+                <segment orientation="vertical" length="-27.5"/>
+                <segment orientation="vertical" length="-2.5"/>
+                <segment orientation="horizontal" length="-130"/>
+                <segment orientation="vertical" length="-132.5"/>
+                <segment orientation="vertical" length="-27.5"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor num="" conductor_color="" type="multi" element2_name="Circuit-breaker 3p" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Terminal block" bicolor="false" element1="{76e3a6f1-ab9c-4ee9-b3ca-86904cc24466}" condsize="1" numsize="7" element2="{026b95e2-ad7f-4b51-84fb-97b97730553b}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{60dfbe44-503d-42ca-b827-469296468240}" terminalname1="" terminal2="{1a17b53e-9133-47a0-a2d2-7daf4774570b}" terminalname2="OUT.6" element2_label="Q1" element1_label="" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
+                <segment orientation="vertical" length="-13.3333"/>
+                <segment orientation="vertical" length="-66.6667"/>
+                <segment orientation="horizontal" length="-250"/>
+                <segment orientation="vertical" length="-16.6667"/>
+                <segment orientation="vertical" length="-13.3333"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor num="" conductor_color="" type="multi" element2_name="Circuit-breaker" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Circuit-breaker 3p" bicolor="false" element1="{026b95e2-ad7f-4b51-84fb-97b97730553b}" condsize="1" numsize="7" element2="{45d707f7-6ef1-466a-8e0d-f5655d0efb2c}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{a4789b40-c323-4ff6-a93f-f1198af71a11}" terminalname1="OUT.4" terminal2="{7c776de2-9010-41a0-b667-67372d868f1f}" terminalname2="" element2_label="K2" element1_label="Q1" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
+                <segment orientation="vertical" length="27.5"/>
+                <segment orientation="vertical" length="112.5"/>
+                <segment orientation="horizontal" length="130"/>
+                <segment orientation="vertical" length="22.5"/>
+                <segment orientation="vertical" length="27.5"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor num="" conductor_color="" type="multi" element2_name="Thermal relay wide" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Circuit-breaker" bicolor="false" element1="{90bdeb93-f63a-40b9-8937-1f86fb55a7f9}" condsize="1" numsize="7" element2="{517093fb-62ea-4580-8da6-971c9a9dead3}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{2e71dee3-f624-4e53-9da9-309ac52ed110}" terminalname1="" terminal2="{4bc9084e-930d-47a0-82d5-c3dc7b3de135}" terminalname2="" element2_label="" element1_label="K1" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor num="PE" conductor_color="" type="multi" element2_name="Coming arrow" x="0" y="0" element2_linked="" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Terminal block" bicolor="false" element1="{dc531863-7ca8-485d-960f-45526c8b08c5}" condsize="1" element2="{2da1c484-3d01-44c8-a6af-b463b8b3c76f}" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{60dfbe44-503d-42ca-b827-469296468240}" terminalname1="" terminal2="{d7fd0bec-9f05-4651-a50b-29d7ffabeb41}" terminalname2="1" element2_label="" element1_label="" color="#00aa00" style="line-style: dashed;" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="PE" cable="">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor num="S" conductor_color="" type="multi" element2_name="Circuit-breaker" x="0" element1_linked="" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Coming arrow" bicolor="false" element1="{dcdf6ca5-57c2-4708-a132-dd5f3f1e53f4}" condsize="1" element2="{a74d398b-fc6c-4496-9085-4a761522a13a}" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{d7fd0bec-9f05-4651-a50b-29d7ffabeb41}" terminalname1="1" terminal2="{a84e2212-64a0-47c3-bf3c-a8f49face181}" terminalname2="IN.1" element2_label="Q2" element1_label="" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="S" cable="">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor num="T" conductor_color="" type="multi" element2_name="Circuit-breaker 3p" x="0" element1_linked="" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Coming arrow" bicolor="false" element1="{41a76cb3-6a83-4a16-8ccd-b9902b8f4adc}" condsize="1" element2="{026b95e2-ad7f-4b51-84fb-97b97730553b}" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{d7fd0bec-9f05-4651-a50b-29d7ffabeb41}" terminalname1="1" terminal2="{eb28bc37-ffda-4536-bfef-121ab20126aa}" terminalname2="IN.5" element2_label="Q1" element1_label="" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="T" cable="">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor num="" conductor_color="" type="multi" element2_name="Circuit-breaker 3p" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Terminal block" bicolor="false" element1="{92a5beaa-8ad9-417d-8570-9c79be8283d2}" condsize="1" numsize="7" element2="{026b95e2-ad7f-4b51-84fb-97b97730553b}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{60dfbe44-503d-42ca-b827-469296468240}" terminalname1="" terminal2="{a4789b40-c323-4ff6-a93f-f1198af71a11}" terminalname2="OUT.4" element2_label="Q1" element1_label="" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
+                <segment orientation="vertical" length="-12.5"/>
+                <segment orientation="vertical" length="-47.5"/>
+                <segment orientation="horizontal" length="-250"/>
+                <segment orientation="vertical" length="-37.5"/>
+                <segment orientation="vertical" length="-12.5"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor num="S" conductor_color="" type="multi" element2_name="Circuit-breaker 3p" x="0" element1_linked="" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Coming arrow" bicolor="false" element1="{dcdf6ca5-57c2-4708-a132-dd5f3f1e53f4}" condsize="1" element2="{026b95e2-ad7f-4b51-84fb-97b97730553b}" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{d7fd0bec-9f05-4651-a50b-29d7ffabeb41}" terminalname1="1" terminal2="{89d723f7-c716-484d-a4ba-f93c484bed02}" terminalname2="IN.3" element2_label="Q1" element1_label="" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="S" cable="">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor num="T" conductor_color="" type="multi" element2_name="Circuit-breaker" x="0" element1_linked="" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Coming arrow" bicolor="false" element1="{41a76cb3-6a83-4a16-8ccd-b9902b8f4adc}" condsize="1" element2="{a74d398b-fc6c-4496-9085-4a761522a13a}" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{d7fd0bec-9f05-4651-a50b-29d7ffabeb41}" terminalname1="1" terminal2="{b5e8aec9-9d8e-4dd1-aa4c-73fbfc871e8f}" terminalname2="IN.3" element2_label="Q2" element1_label="" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="T" cable="">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor num="PE" conductor_color="" type="multi" element2_name="Coming arrow" x="0" y="0" element2_linked="" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" bicolor="false" condsize="1" numsize="7" element2="{2da1c484-3d01-44c8-a6af-b463b8b3c76f}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="40" terminal2="{d7fd0bec-9f05-4651-a50b-29d7ffabeb41}" terminalname2="1" element2_label="" color="#00aa00" style="line-style: dashed;" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="PE" cable="">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor num="" conductor_color="" type="multi" element2_name="Circuit-breaker 3p" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Terminal block" bicolor="false" element1="{e9851f76-4819-4df2-b3dd-6e56166cbf1e}" condsize="1" numsize="7" element2="{026b95e2-ad7f-4b51-84fb-97b97730553b}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{60dfbe44-503d-42ca-b827-469296468240}" terminalname1="" terminal2="{21e3f305-551c-42a2-b215-6ae7acee3953}" terminalname2="OUT.2" element2_label="Q1" element1_label="" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
+                <segment orientation="vertical" length="-10"/>
+                <segment orientation="vertical" length="-30"/>
+                <segment orientation="horizontal" length="-250"/>
+                <segment orientation="vertical" length="-60"/>
+                <segment orientation="vertical" length="-10"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor num="" conductor_color="" type="multi" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Circuit-breaker" bicolor="false" element1="{a74d398b-fc6c-4496-9085-4a761522a13a}" condsize="1" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{4201acd8-eb65-491b-8bd5-1aa0acc77cfa}" terminalname1="OUT.4" terminal2="36" element1_label="Q2" function="" horizontal-alignment="AlignBottom" text_color="#000000" cable="" formula="">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor num="" conductor_color="" type="multi" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Circuit-breaker" bicolor="false" element1="{a74d398b-fc6c-4496-9085-4a761522a13a}" condsize="1" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{7b548bb9-0a81-41c5-a09c-76438c2d5860}" terminalname1="OUT.2" terminal2="38" element1_label="Q2" function="" horizontal-alignment="AlignBottom" text_color="#000000" cable="" formula="">
+                <sequentialNumbers/>
+            </conductor>
         </conductors>
         <inputs>
             <input x="120" y="130" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;br />&lt;/p>&lt;/body>&lt;/html>"/>
             <input x="630" y="200" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>FONTE DE COMANDO&lt;/p>&lt;/body>&lt;/html>"/>
             <input x="30" y="150" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>DISJUNTOR DIN&lt;/p>&lt;/body>&lt;/html>"/>
+            <input x="170" y="320" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;br />&lt;/p>&lt;/body>&lt;/html>"/>
             <input x="284.309" y="519.202" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>EXTERNO AO QUADRO&lt;/p>&lt;/body>&lt;/html>"/>
             <input x="50" y="570" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>MOTOR M1&lt;/p>&lt;/body>&lt;/html>"/>
-            <input x="170" y="320" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;br />&lt;/p>&lt;/body>&lt;/html>"/>
             <input x="454.211" y="268.174" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>RFF&lt;/p>&lt;/body>&lt;/html>"/>
             <input x="348.866" y="305.406" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>RELÉ FALTA DE FASE&lt;/p>&lt;/body>&lt;/html>"/>
-            <input x="400" y="270" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>F&lt;/p>&lt;/body>&lt;/html>"/>
             <input x="590" y="110" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>DISJUNTOR DIN&lt;/p>&lt;/body>&lt;/html>"/>
+            <input x="400" y="270" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>F&lt;/p>&lt;/body>&lt;/html>"/>
         </inputs>
         <shapes>
             <shape type="Rectangle" ry="0" closed="0" z="0" is_movable="1" y1="510" y2="630" x1="40" x2="440" rx="0">
@@ -920,289 +889,10 @@
     <diagram colsize="60" indexrev="" displaycols="true" plant="" locmach="" title="" rows="8" rowsize="80" height="660" filename="" order="4" date="20260909" author="" version="0.100.0" freezeNewConductor="false" cols="17" titleblocktemplateCollection="embedded" displayAt="bottom" auto_page_num="Créer un Folio Numérotation Auto" folio="%id/%total" displayrows="true" freezeNewElement="false" titleblocktemplate="Sidney">
         <defaultconductor num="_" conductor_color="" type="multi" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" bicolor="false" condsize="1" numsize="7" tension_protocol="" bus="" dash-size="2" conductor_section="" vertical-alignment="AlignRight" function="" horizontal-alignment="AlignBottom" text_color="#000000" cable="" formula=""/>
         <elements>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/380_signaling_operating/11_optical_signaling/lampe2.elmt" x="410" y="600" z="10" freezeLabel="false" prefix="" uuid="{1985ba87-848d-431a-a69d-4c8d1d977021}" orientation="0">
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/380_signaling_operating/20_push_buttons/arret_urgence_deverrouillage_a_cle.elmt" x="220" y="190" z="10" freezeLabel="false" prefix="" uuid="{fa5d360a-ed00-40fe-98db-9d2c677cb684}" orientation="0">
                 <terminals>
                     <terminal x="0" y="-16" id="0" orientation="0"/>
                     <terminal x="0" y="16" id="1" orientation="2"/>
-                </terminals>
-                <inputs/>
-                <elementInformations>
-                    <elementInformation name="formula" show="1">H1</elementInformation>
-                    <elementInformation name="label" show="1">H1</elementInformation>
-                </elementInformations>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="15" y="-9.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{2564b2c9-e827-4b5e-bcb4-2b4d7ef7af03}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
-                        <text>H1</text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/310_relays_contactors_contacts/02_contacts_cross_referencing/01_auxiliary_contacts/con_simple.elmt" x="410" y="380" z="10" freezeLabel="false" prefix="" uuid="{079a7d09-b280-4b04-b1ed-c57445f129cd}" orientation="0">
-                <terminals>
-                    <terminal x="0" y="-16" id="2" orientation="0"/>
-                    <terminal x="0" y="16" id="3" orientation="2"/>
-                </terminals>
-                <inputs/>
-                <links_uuids>
-                    <link_uuid uuid="{bf313a00-9aa1-4e0e-8e99-a1070fe9d611}"/>
-                </links_uuids>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="2.75" y="-9.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{de38afd9-2978-41e8-b4a8-8ca29afc8146}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
-                        <text>K1</text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/310_relays_contactors_contacts/02_contacts_cross_referencing/01_auxiliary_contacts/con_simple_nf.elmt" x="580" y="520" z="10" freezeLabel="false" prefix="" uuid="{5298f34e-bf54-4573-ada4-8e5a79424a54}" orientation="0">
-                <terminals>
-                    <terminal x="0" y="-16" id="4" orientation="0"/>
-                    <terminal x="0" y="16" id="5" orientation="2"/>
-                </terminals>
-                <inputs/>
-                <links_uuids>
-                    <link_uuid uuid="{bf313a00-9aa1-4e0e-8e99-a1070fe9d611}"/>
-                </links_uuids>
-                <elementInformations/>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5.75" y="-9.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{28f49169-9cdf-43d8-ae90-ab33a8709c7d}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
-                        <text>K1</text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/310_relays_contactors_contacts/03_contacts/contact_relais.elmt" x="920" y="110" z="10" freezeLabel="false" prefix="" uuid="{ba4b90e0-4ee4-4f06-b6a0-34e21755dd92}" orientation="0">
-                <terminals>
-                    <terminal x="0" y="-17" id="6" orientation="0"/>
-                    <terminal x="0" y="17" id="7" orientation="2"/>
-                </terminals>
-                <inputs/>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="-20" y="4.5" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{7ca482df-904e-4d46-b52f-d45f14daec95}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
-                        <text></text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="0" y="0" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text_width="-1" uuid="{4b0868d8-b02b-4fb6-8377-87d4b91e0369}" keep_visual_rotation="true" text_from="UserText" Valignment="AlignTop">
-                        <text>RT</text>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
-            <element type="embed://import/weg/botoes-comutadoras/puslo/botoopaco/CSW-BF5 WH NA preto.elmt" x="220" y="380" z="10" freezeLabel="false" prefix="" uuid="{f0b65a08-7ee0-4a92-ba4e-7793e0e05dbc}" orientation="0">
-                <terminals>
-                    <terminal x="0" y="-16" id="8" orientation="0"/>
-                    <terminal x="0" y="18" id="9" orientation="2"/>
-                </terminals>
-                <inputs/>
-                <elementInformations>
-                    <elementInformation name="description" show="1">BOTÃO DE PUSLO PRETO + FLANGE + 1 CONT. NA</elementInformation>
-                    <elementInformation name="designation" show="1">CSW-BF5 WH + AF3F + BC10F-CSW</elementInformation>
-                    <elementInformation name="formula" show="1">S2</elementInformation>
-                    <elementInformation name="label" show="1">S2</elementInformation>
-                    <elementInformation name="manufacturer" show="1">WEG</elementInformation>
-                </elementInformations>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-11" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text_width="-1" uuid="{93204d49-bfed-4753-8544-dc5c1c566b45}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
-                        <text>S2</text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/310_relays_contactors_contacts/02_contacts_cross_referencing/01_auxiliary_contacts/con_simple_nf.elmt" x="220" y="520" z="10" freezeLabel="false" prefix="" uuid="{713e646f-ea9a-4b32-97c8-4c82aa87e5d2}" orientation="0">
-                <terminals>
-                    <terminal x="0" y="-16" id="10" orientation="0"/>
-                    <terminal x="0" y="16" id="11" orientation="2"/>
-                </terminals>
-                <inputs/>
-                <links_uuids>
-                    <link_uuid uuid="{0eece54c-5778-43a1-b316-38c212d4e4bf}"/>
-                </links_uuids>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5.75" y="-9.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{28f49169-9cdf-43d8-ae90-ab33a8709c7d}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
-                        <text>K2</text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/310_relays_contactors_contacts/03_contacts/contact_relais_nf.elmt" x="220" y="110" z="10" freezeLabel="false" prefix="" uuid="{8f5a3acd-9f60-43eb-99c1-8ffc10dc540a}" orientation="0">
-                <terminals>
-                    <terminal x="0" y="-17" id="12" orientation="0"/>
-                    <terminal x="0" y="17" id="13" orientation="2"/>
-                </terminals>
-                <inputs/>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="-15" y="0.5" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{1eb470c7-8ccd-4ef9-b814-ee4ce6c4c7e3}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
-                        <text></text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="0" y="0" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text_width="-1" uuid="{6a8ade15-b554-4e61-9d09-7588debe6ef6}" keep_visual_rotation="true" text_from="UserText" Valignment="AlignTop">
-                        <text>RT</text>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/310_relays_contactors_contacts/02_contacts_cross_referencing/01_auxiliary_contacts/con_simple.elmt" x="760" y="380" z="10" freezeLabel="false" prefix="" uuid="{7e2a3dd0-96b6-4cee-b2ea-1dc4a0d812ca}" orientation="0">
-                <terminals>
-                    <terminal x="0" y="-16" id="14" orientation="0"/>
-                    <terminal x="0" y="16" id="15" orientation="2"/>
-                </terminals>
-                <inputs/>
-                <links_uuids>
-                    <link_uuid uuid="{0eece54c-5778-43a1-b316-38c212d4e4bf}"/>
-                </links_uuids>
-                <elementInformations/>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="2.75" y="-9.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{de38afd9-2978-41e8-b4a8-8ca29afc8146}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
-                        <text>K2</text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
-            <element type="embed://import/weg/botoes-comutadoras/puslo/botoopaco/CSW-BF5 WH NA preto.elmt" x="580" y="380" z="10" freezeLabel="false" prefix="" uuid="{d3be4df0-ece2-4389-a8b3-be756d06e014}" orientation="0">
-                <terminals>
-                    <terminal x="0" y="-16" id="16" orientation="0"/>
-                    <terminal x="0" y="18" id="17" orientation="2"/>
-                </terminals>
-                <inputs/>
-                <elementInformations>
-                    <elementInformation name="description" show="1">BOTÃO DE PUSLO PRETO + FLANGE + 1 CONT. NA</elementInformation>
-                    <elementInformation name="designation" show="1">CSW-BF5 WH + AF3F + BC10F-CSW</elementInformation>
-                    <elementInformation name="formula" show="1">S4</elementInformation>
-                    <elementInformation name="label" show="1">S4</elementInformation>
-                    <elementInformation name="manufacturer" show="1">WEG</elementInformation>
-                </elementInformations>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-11" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text_width="-1" uuid="{93204d49-bfed-4753-8544-dc5c1c566b45}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
-                        <text>S4</text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/310_relays_contactors_contacts/02_contacts_cross_referencing/01_auxiliary_contacts/con_simple.elmt" x="1000" y="190" z="10" freezeLabel="false" prefix="" uuid="{719e3db8-4ee5-4469-ad28-ff2c6612a361}" orientation="0">
-                <terminals>
-                    <terminal x="0" y="-16" id="18" orientation="0"/>
-                    <terminal x="0" y="16" id="19" orientation="2"/>
-                </terminals>
-                <inputs/>
-                <links_uuids>
-                    <link_uuid uuid="{fa5d360a-ed00-40fe-98db-9d2c677cb684}"/>
-                </links_uuids>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="0" y="0" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text_width="-1" uuid="{73fc5874-bf02-429f-aa38-4288221f0de1}" keep_visual_rotation="true" text_from="UserText" Valignment="AlignTop">
-                        <text>S0</text>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/100_folio_referencing/01coming_arrow.elmt" x="70" y="650" z="10" freezeLabel="false" prefix="" uuid="{d5257b5e-cb7c-43d8-8946-e02149ab9ef9}" orientation="0">
-                <terminals>
-                    <terminal x="9" y="0" id="20" orientation="1"/>
-                </terminals>
-                <inputs/>
-                <links_uuids>
-                    <link_uuid uuid="{1196b53a-4911-4db9-8e82-c65187a317ca}"/>
-                </links_uuids>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignRight" x="-44.6563" y="-11.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{d5202f89-2ef8-467f-823a-103a8cdf5df5}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
-                        <text>3-H16</text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
-            <element type="embed://import/import/qelectrotech-elements-main/10_electric/10_allpole/310_relays_contactors_contacts/02_contacts_cross_referencing/01_auxiliary_contacts/contnonc.elmt" x="160" y="60" z="10" freezeLabel="false" prefix="" uuid="{52886f45-ad8b-404e-b947-443f9f90bc9a}" orientation="1">
-                <terminals>
-                    <terminal x="-20" y="-16" id="21" orientation="0"/>
-                    <terminal x="0" y="-16" id="22" orientation="0"/>
-                    <terminal x="0" y="16" id="23" orientation="2"/>
-                </terminals>
-                <inputs/>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="13" y="-15.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{afda008f-e243-4f44-8f39-aed7781b4813}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
-                        <text></text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/380_signaling_operating/11_optical_signaling/lampe_clignotante.elmt" x="120" y="600" z="10" freezeLabel="false" prefix="" uuid="{49796d9e-5a45-4cec-afae-d2eaed115cb8}" orientation="0">
-                <terminals>
-                    <terminal x="0" y="-16" id="24" orientation="0"/>
-                    <terminal x="0" y="16" id="25" orientation="2"/>
-                </terminals>
-                <inputs/>
-                <elementInformations>
-                    <elementInformation name="formula" show="1">H0</elementInformation>
-                    <elementInformation name="label" show="1">H0</elementInformation>
-                </elementInformations>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="15" y="-9.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{316b0326-626d-4518-b530-3fc664ed483b}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
-                        <text>H0</text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/100_folio_referencing/01coming_arrow.elmt" x="70" y="60" z="10" freezeLabel="false" prefix="" uuid="{81cbc96c-ee2b-49c1-9c55-604877ae14fa}" orientation="0">
-                <terminals>
-                    <terminal x="9" y="0" id="26" orientation="1"/>
-                </terminals>
-                <inputs/>
-                <links_uuids>
-                    <link_uuid uuid="{bb6f3f53-c402-45a0-b031-9add8492f852}"/>
-                </links_uuids>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignRight" x="-44.6563" y="-11.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{44c3027c-f129-4d8c-a9ec-af0a3412be2f}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
-                        <text>3-H16</text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/100_folio_referencing/02going_arrow.elmt" x="1000" y="40" z="10" freezeLabel="false" prefix="" uuid="{1475db5e-e84b-4a44-9da2-dd53d97f1dcc}" orientation="0">
-                <terminals>
-                    <terminal x="-9" y="0" id="27" orientation="3"/>
-                </terminals>
-                <inputs/>
-                <links_uuids>
-                    <link_uuid uuid="{f9d0a709-9cc5-405c-9b93-1dcbfdf77869}"/>
-                </links_uuids>
-                <elementInformations/>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="6" y="-11.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{b4aa02cc-978e-46aa-9de6-29dbbb6dd6c9}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
-                        <text>4-A1</text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/100_folio_referencing/01coming_arrow.elmt" x="120" y="100" z="10" freezeLabel="false" prefix="" uuid="{f9d0a709-9cc5-405c-9b93-1dcbfdf77869}" orientation="1">
-                <terminals>
-                    <terminal x="9" y="0" id="28" orientation="1"/>
-                </terminals>
-                <inputs/>
-                <links_uuids>
-                    <link_uuid uuid="{1475db5e-e84b-4a44-9da2-dd53d97f1dcc}"/>
-                </links_uuids>
-                <elementInformations/>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignRight" x="-12" y="50" rotation="270" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{d5202f89-2ef8-467f-823a-103a8cdf5df5}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
-                        <text>4-A16</text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/380_signaling_operating/20_push_buttons/arret_urgence_deverrouillage_a_cle.elmt" x="220" y="190" z="10" freezeLabel="false" prefix="" uuid="{fa5d360a-ed00-40fe-98db-9d2c677cb684}" orientation="0">
-                <terminals>
-                    <terminal x="0" y="-16" id="29" orientation="0"/>
-                    <terminal x="0" y="16" id="30" orientation="2"/>
                 </terminals>
                 <inputs/>
                 <links_uuids>
@@ -1220,10 +910,26 @@
                 </dynamic_texts>
                 <texts_groups/>
             </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/100_folio_referencing/01coming_arrow.elmt" x="120" y="100" z="10" freezeLabel="false" prefix="" uuid="{f9d0a709-9cc5-405c-9b93-1dcbfdf77869}" orientation="1">
+                <terminals>
+                    <terminal x="9" y="0" id="2" orientation="1"/>
+                </terminals>
+                <inputs/>
+                <links_uuids>
+                    <link_uuid uuid="{1475db5e-e84b-4a44-9da2-dd53d97f1dcc}"/>
+                </links_uuids>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignRight" x="-12" y="50" rotation="270" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{d5202f89-2ef8-467f-823a-103a8cdf5df5}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
+                        <text>4-A16</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
             <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/310_relays_contactors_contacts/01_coils/bobine3.elmt" x="580" y="600" z="10" freezeLabel="false" prefix="" uuid="{0eece54c-5778-43a1-b316-38c212d4e4bf}" orientation="0">
                 <terminals>
-                    <terminal x="0" y="-16" id="31" orientation="0"/>
-                    <terminal x="0" y="16" id="32" orientation="2"/>
+                    <terminal x="0" y="-16" id="3" orientation="0"/>
+                    <terminal x="0" y="16" id="4" orientation="2"/>
                 </terminals>
                 <inputs/>
                 <links_uuids>
@@ -1248,52 +954,10 @@
                 </dynamic_texts>
                 <texts_groups/>
             </element>
-            <element type="embed://import/weg/botoes-comutadoras/puslo/botoopaco/CSW-BF5 WH NC preto.elmt" x="220" y="270" z="10" freezeLabel="false" prefix="" uuid="{3593506a-d820-40a8-934c-d7333a1d48b2}" orientation="0">
-                <terminals>
-                    <terminal x="0" y="-16" id="33" orientation="0"/>
-                    <terminal x="0" y="18" id="34" orientation="2"/>
-                </terminals>
-                <inputs/>
-                <elementInformations>
-                    <elementInformation name="description" show="1">BOTÃO DE PUSLO PRETO + FLANGE + 1 CONT. NF</elementInformation>
-                    <elementInformation name="designation" show="1">CSW-BF5 WH + AF3F + BC01F-CSW</elementInformation>
-                    <elementInformation name="formula" show="1">S1</elementInformation>
-                    <elementInformation name="label" show="1">S1</elementInformation>
-                    <elementInformation name="manufacturer" show="1">WEG</elementInformation>
-                </elementInformations>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="7" y="-11" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text_width="-1" uuid="{e8d49cc0-debd-4d4c-82a2-c7797ab4a42b}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
-                        <text>S1</text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
-            <element type="embed://import/weg/botoes-comutadoras/puslo/botoopaco/CSW-BF5 WH NC preto.elmt" x="580" y="270" z="10" freezeLabel="false" prefix="" uuid="{db0af2c5-f3ab-42db-aa8f-b79120d2c259}" orientation="0">
-                <terminals>
-                    <terminal x="0" y="-16" id="35" orientation="0"/>
-                    <terminal x="0" y="18" id="36" orientation="2"/>
-                </terminals>
-                <inputs/>
-                <elementInformations>
-                    <elementInformation name="description" show="1">BOTÃO DE PUSLO PRETO + FLANGE + 1 CONT. NF</elementInformation>
-                    <elementInformation name="designation" show="1">CSW-BF5 WH + AF3F + BC01F-CSW</elementInformation>
-                    <elementInformation name="formula" show="1">S3</elementInformation>
-                    <elementInformation name="label" show="1">S3</elementInformation>
-                    <elementInformation name="manufacturer" show="1">WEG</elementInformation>
-                </elementInformations>
-                <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="7" y="-11" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text_width="-1" uuid="{e8d49cc0-debd-4d4c-82a2-c7797ab4a42b}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
-                        <text>S3</text>
-                        <info_name>label</info_name>
-                    </dynamic_elmt_text>
-                </dynamic_texts>
-                <texts_groups/>
-            </element>
             <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/310_relays_contactors_contacts/01_coils/bobine3.elmt" x="220" y="600" z="10" freezeLabel="false" prefix="" uuid="{bf313a00-9aa1-4e0e-8e99-a1070fe9d611}" orientation="0">
                 <terminals>
-                    <terminal x="0" y="-16" id="37" orientation="0"/>
-                    <terminal x="0" y="16" id="38" orientation="2"/>
+                    <terminal x="0" y="-16" id="5" orientation="0"/>
+                    <terminal x="0" y="16" id="6" orientation="2"/>
                 </terminals>
                 <inputs/>
                 <links_uuids>
@@ -1318,46 +982,224 @@
                 </dynamic_texts>
                 <texts_groups/>
             </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/380_signaling_operating/11_optical_signaling/lampe2.elmt" x="1000" y="590" z="10" freezeLabel="false" prefix="" uuid="{bbca2c3c-c3cc-4bfd-ac69-6e794776b623}" orientation="0">
+            <element type="embed://import/weg/botoes-comutadoras/puslo/botoopaco/CSW-BF5 WH NC preto.elmt" x="580" y="270" z="10" freezeLabel="false" prefix="" uuid="{db0af2c5-f3ab-42db-aa8f-b79120d2c259}" orientation="0">
                 <terminals>
-                    <terminal x="0" y="-16" id="39" orientation="0"/>
-                    <terminal x="0" y="16" id="40" orientation="2"/>
+                    <terminal x="0" y="-16" id="7" orientation="0"/>
+                    <terminal x="0" y="18" id="8" orientation="2"/>
                 </terminals>
                 <inputs/>
                 <elementInformations>
-                    <elementInformation name="formula" show="1">H6</elementInformation>
-                    <elementInformation name="label" show="1">H6</elementInformation>
+                    <elementInformation name="description" show="1">BOTÃO DE PUSLO PRETO + FLANGE + 1 CONT. NF</elementInformation>
+                    <elementInformation name="designation" show="1">CSW-BF5 WH + AF3F + BC01F-CSW</elementInformation>
+                    <elementInformation name="formula" show="1">S3</elementInformation>
+                    <elementInformation name="label" show="1">S3</elementInformation>
+                    <elementInformation name="manufacturer" show="1">WEG</elementInformation>
                 </elementInformations>
                 <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="15" y="-9.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{e407b6d7-e054-4d3c-9c8c-7ec563d53dfb}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
-                        <text>H6</text>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="7" y="-11" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text_width="-1" uuid="{e8d49cc0-debd-4d4c-82a2-c7797ab4a42b}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
+                        <text>S3</text>
                         <info_name>label</info_name>
                     </dynamic_elmt_text>
                 </dynamic_texts>
                 <texts_groups/>
             </element>
-            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/380_signaling_operating/11_optical_signaling/lampe2.elmt" x="760" y="590" z="10" freezeLabel="false" prefix="" uuid="{387bf575-3613-4031-93a1-4f9f1b9ce101}" orientation="0">
+            <element type="embed://import/weg/botoes-comutadoras/puslo/botoopaco/CSW-BF5 WH NC preto.elmt" x="220" y="270" z="10" freezeLabel="false" prefix="" uuid="{3593506a-d820-40a8-934c-d7333a1d48b2}" orientation="0">
                 <terminals>
-                    <terminal x="0" y="-16" id="41" orientation="0"/>
-                    <terminal x="0" y="16" id="42" orientation="2"/>
+                    <terminal x="0" y="-16" id="9" orientation="0"/>
+                    <terminal x="0" y="18" id="10" orientation="2"/>
                 </terminals>
                 <inputs/>
                 <elementInformations>
-                    <elementInformation name="formula" show="1">H2</elementInformation>
-                    <elementInformation name="label" show="1">H2</elementInformation>
+                    <elementInformation name="description" show="1">BOTÃO DE PUSLO PRETO + FLANGE + 1 CONT. NF</elementInformation>
+                    <elementInformation name="designation" show="1">CSW-BF5 WH + AF3F + BC01F-CSW</elementInformation>
+                    <elementInformation name="formula" show="1">S1</elementInformation>
+                    <elementInformation name="label" show="1">S1</elementInformation>
+                    <elementInformation name="manufacturer" show="1">WEG</elementInformation>
                 </elementInformations>
                 <dynamic_texts>
-                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="15" y="-9.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{60879931-5a2d-4b93-9f7c-816fdd85a6af}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
-                        <text>H2</text>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="7" y="-11" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text_width="-1" uuid="{e8d49cc0-debd-4d4c-82a2-c7797ab4a42b}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
+                        <text>S1</text>
                         <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/100_folio_referencing/01coming_arrow.elmt" x="70" y="650" z="10" freezeLabel="false" prefix="" uuid="{d5257b5e-cb7c-43d8-8946-e02149ab9ef9}" orientation="0">
+                <terminals>
+                    <terminal x="9" y="0" id="11" orientation="1"/>
+                </terminals>
+                <inputs/>
+                <links_uuids>
+                    <link_uuid uuid="{1196b53a-4911-4db9-8e82-c65187a317ca}"/>
+                </links_uuids>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignRight" x="-44.6563" y="-11.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{d5202f89-2ef8-467f-823a-103a8cdf5df5}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
+                        <text>3-H16</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/100_folio_referencing/02going_arrow.elmt" x="1000" y="40" z="10" freezeLabel="false" prefix="" uuid="{1475db5e-e84b-4a44-9da2-dd53d97f1dcc}" orientation="0">
+                <terminals>
+                    <terminal x="-9" y="0" id="12" orientation="3"/>
+                </terminals>
+                <inputs/>
+                <links_uuids>
+                    <link_uuid uuid="{f9d0a709-9cc5-405c-9b93-1dcbfdf77869}"/>
+                </links_uuids>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="6" y="-11.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{b4aa02cc-978e-46aa-9de6-29dbbb6dd6c9}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
+                        <text>4-A1</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/100_folio_referencing/01coming_arrow.elmt" x="70" y="60" z="10" freezeLabel="false" prefix="" uuid="{81cbc96c-ee2b-49c1-9c55-604877ae14fa}" orientation="0">
+                <terminals>
+                    <terminal x="9" y="0" id="13" orientation="1"/>
+                </terminals>
+                <inputs/>
+                <links_uuids>
+                    <link_uuid uuid="{bb6f3f53-c402-45a0-b031-9add8492f852}"/>
+                </links_uuids>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignRight" x="-44.6563" y="-11.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{44c3027c-f129-4d8c-a9ec-af0a3412be2f}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
+                        <text>3-H16</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/310_relays_contactors_contacts/02_contacts_cross_referencing/01_auxiliary_contacts/con_simple_nf.elmt" x="220" y="520" z="10" freezeLabel="false" prefix="" uuid="{713e646f-ea9a-4b32-97c8-4c82aa87e5d2}" orientation="0">
+                <terminals>
+                    <terminal x="0" y="-16" id="14" orientation="0"/>
+                    <terminal x="0" y="16" id="15" orientation="2"/>
+                </terminals>
+                <inputs/>
+                <links_uuids>
+                    <link_uuid uuid="{0eece54c-5778-43a1-b316-38c212d4e4bf}"/>
+                </links_uuids>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5.75" y="-9.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{28f49169-9cdf-43d8-ae90-ab33a8709c7d}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text>K2</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/310_relays_contactors_contacts/03_contacts/contact_relais.elmt" x="920" y="110" z="10" freezeLabel="false" prefix="" uuid="{ba4b90e0-4ee4-4f06-b6a0-34e21755dd92}" orientation="0">
+                <terminals>
+                    <terminal x="0" y="-17" id="16" orientation="0"/>
+                    <terminal x="0" y="17" id="17" orientation="2"/>
+                </terminals>
+                <inputs/>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="-20" y="4.5" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{7ca482df-904e-4d46-b52f-d45f14daec95}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="0" y="0" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text_width="-1" uuid="{4b0868d8-b02b-4fb6-8377-87d4b91e0369}" keep_visual_rotation="true" text_from="UserText" Valignment="AlignTop">
+                        <text>RT</text>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/310_relays_contactors_contacts/02_contacts_cross_referencing/01_auxiliary_contacts/con_simple_nf.elmt" x="580" y="520" z="10" freezeLabel="false" prefix="" uuid="{5298f34e-bf54-4573-ada4-8e5a79424a54}" orientation="0">
+                <terminals>
+                    <terminal x="0" y="-16" id="18" orientation="0"/>
+                    <terminal x="0" y="16" id="19" orientation="2"/>
+                </terminals>
+                <inputs/>
+                <links_uuids>
+                    <link_uuid uuid="{bf313a00-9aa1-4e0e-8e99-a1070fe9d611}"/>
+                </links_uuids>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5.75" y="-9.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{28f49169-9cdf-43d8-ae90-ab33a8709c7d}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text>K1</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/380_signaling_operating/11_optical_signaling/lampe2.elmt" x="410" y="600" z="10" freezeLabel="false" prefix="" uuid="{1985ba87-848d-431a-a69d-4c8d1d977021}" orientation="0">
+                <terminals>
+                    <terminal x="0" y="-16" id="20" orientation="0"/>
+                    <terminal x="0" y="16" id="21" orientation="2"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1">H1</elementInformation>
+                    <elementInformation name="label" show="1">H1</elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="15" y="-9.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{2564b2c9-e827-4b5e-bcb4-2b4d7ef7af03}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text>H1</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/310_relays_contactors_contacts/02_contacts_cross_referencing/01_auxiliary_contacts/con_simple.elmt" x="410" y="380" z="10" freezeLabel="false" prefix="" uuid="{079a7d09-b280-4b04-b1ed-c57445f129cd}" orientation="0">
+                <terminals>
+                    <terminal x="0" y="-16" id="22" orientation="0"/>
+                    <terminal x="0" y="16" id="23" orientation="2"/>
+                </terminals>
+                <inputs/>
+                <links_uuids>
+                    <link_uuid uuid="{bf313a00-9aa1-4e0e-8e99-a1070fe9d611}"/>
+                </links_uuids>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="2.75" y="-9.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{de38afd9-2978-41e8-b4a8-8ca29afc8146}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text>K1</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/weg/botoes-comutadoras/puslo/botoopaco/CSW-BF5 WH NA preto.elmt" x="220" y="380" z="10" freezeLabel="false" prefix="" uuid="{f0b65a08-7ee0-4a92-ba4e-7793e0e05dbc}" orientation="0">
+                <terminals>
+                    <terminal x="0" y="-16" id="24" orientation="0"/>
+                    <terminal x="0" y="18" id="25" orientation="2"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="description" show="1">BOTÃO DE PUSLO PRETO + FLANGE + 1 CONT. NA</elementInformation>
+                    <elementInformation name="designation" show="1">CSW-BF5 WH + AF3F + BC10F-CSW</elementInformation>
+                    <elementInformation name="formula" show="1">S2</elementInformation>
+                    <elementInformation name="label" show="1">S2</elementInformation>
+                    <elementInformation name="manufacturer" show="1">WEG</elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-11" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text_width="-1" uuid="{93204d49-bfed-4753-8544-dc5c1c566b45}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
+                        <text>S2</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/310_relays_contactors_contacts/03_contacts/contact_relais_nf.elmt" x="220" y="110" z="10" freezeLabel="false" prefix="" uuid="{8f5a3acd-9f60-43eb-99c1-8ffc10dc540a}" orientation="0">
+                <terminals>
+                    <terminal x="0" y="-17" id="26" orientation="0"/>
+                    <terminal x="0" y="17" id="27" orientation="2"/>
+                </terminals>
+                <inputs/>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="-15" y="0.5" rotation="0" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{1eb470c7-8ccd-4ef9-b814-ee4ce6c4c7e3}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="0" y="0" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text_width="-1" uuid="{6a8ade15-b554-4e61-9d09-7588debe6ef6}" keep_visual_rotation="true" text_from="UserText" Valignment="AlignTop">
+                        <text>RT</text>
                     </dynamic_elmt_text>
                 </dynamic_texts>
                 <texts_groups/>
             </element>
             <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/380_signaling_operating/11_optical_signaling/lampe2.elmt" x="850" y="590" z="10" freezeLabel="false" prefix="" uuid="{84a03406-d2a4-424c-ac48-436375b0572b}" orientation="0">
                 <terminals>
-                    <terminal x="0" y="-16" id="43" orientation="0"/>
-                    <terminal x="0" y="16" id="44" orientation="2"/>
+                    <terminal x="0" y="-16" id="28" orientation="0"/>
+                    <terminal x="0" y="16" id="29" orientation="2"/>
                 </terminals>
                 <inputs/>
                 <elementInformations>
@@ -1372,10 +1214,97 @@
                 </dynamic_texts>
                 <texts_groups/>
             </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/310_relays_contactors_contacts/02_contacts_cross_referencing/01_auxiliary_contacts/con_simple.elmt" x="760" y="380" z="10" freezeLabel="false" prefix="" uuid="{7e2a3dd0-96b6-4cee-b2ea-1dc4a0d812ca}" orientation="0">
+                <terminals>
+                    <terminal x="0" y="-16" id="30" orientation="0"/>
+                    <terminal x="0" y="16" id="31" orientation="2"/>
+                </terminals>
+                <inputs/>
+                <links_uuids>
+                    <link_uuid uuid="{0eece54c-5778-43a1-b316-38c212d4e4bf}"/>
+                </links_uuids>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="2.75" y="-9.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{de38afd9-2978-41e8-b4a8-8ca29afc8146}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text>K2</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/weg/botoes-comutadoras/puslo/botoopaco/CSW-BF5 WH NA preto.elmt" x="580" y="380" z="10" freezeLabel="false" prefix="" uuid="{d3be4df0-ece2-4389-a8b3-be756d06e014}" orientation="0">
+                <terminals>
+                    <terminal x="0" y="-16" id="32" orientation="0"/>
+                    <terminal x="0" y="18" id="33" orientation="2"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="description" show="1">BOTÃO DE PUSLO PRETO + FLANGE + 1 CONT. NA</elementInformation>
+                    <elementInformation name="designation" show="1">CSW-BF5 WH + AF3F + BC10F-CSW</elementInformation>
+                    <elementInformation name="formula" show="1">S4</elementInformation>
+                    <elementInformation name="label" show="1">S4</elementInformation>
+                    <elementInformation name="manufacturer" show="1">WEG</elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="-11" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text_width="-1" uuid="{93204d49-bfed-4753-8544-dc5c1c566b45}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
+                        <text>S4</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/310_relays_contactors_contacts/02_contacts_cross_referencing/01_auxiliary_contacts/con_simple.elmt" x="1000" y="190" z="10" freezeLabel="false" prefix="" uuid="{719e3db8-4ee5-4469-ad28-ff2c6612a361}" orientation="0">
+                <terminals>
+                    <terminal x="0" y="-16" id="34" orientation="0"/>
+                    <terminal x="0" y="16" id="35" orientation="2"/>
+                </terminals>
+                <inputs/>
+                <links_uuids>
+                    <link_uuid uuid="{fa5d360a-ed00-40fe-98db-9d2c677cb684}"/>
+                </links_uuids>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="0" y="0" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text_width="-1" uuid="{73fc5874-bf02-429f-aa38-4288221f0de1}" keep_visual_rotation="true" text_from="UserText" Valignment="AlignTop">
+                        <text>S0</text>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/import/qelectrotech-elements-main/10_electric/10_allpole/310_relays_contactors_contacts/02_contacts_cross_referencing/01_auxiliary_contacts/contnonc.elmt" x="160" y="60" z="10" freezeLabel="false" prefix="" uuid="{52886f45-ad8b-404e-b947-443f9f90bc9a}" orientation="1">
+                <terminals>
+                    <terminal x="-20" y="-16" id="36" orientation="0"/>
+                    <terminal x="0" y="-16" id="37" orientation="0"/>
+                    <terminal x="0" y="16" id="38" orientation="2"/>
+                </terminals>
+                <inputs/>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="13" y="-15.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{afda008f-e243-4f44-8f39-aed7781b4813}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/380_signaling_operating/11_optical_signaling/lampe2.elmt" x="760" y="590" z="10" freezeLabel="false" prefix="" uuid="{387bf575-3613-4031-93a1-4f9f1b9ce101}" orientation="0">
+                <terminals>
+                    <terminal x="0" y="-16" id="39" orientation="0"/>
+                    <terminal x="0" y="16" id="40" orientation="2"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1">H2</elementInformation>
+                    <elementInformation name="label" show="1">H2</elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="15" y="-9.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{60879931-5a2d-4b93-9f7c-816fdd85a6af}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text>H2</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
             <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/380_signaling_operating/11_optical_signaling/lampe2.elmt" x="920" y="590" z="10" freezeLabel="false" prefix="" uuid="{361e7110-393a-40f1-b005-893ecd0694e8}" orientation="0">
                 <terminals>
-                    <terminal x="0" y="-16" id="45" orientation="0"/>
-                    <terminal x="0" y="16" id="46" orientation="2"/>
+                    <terminal x="0" y="-16" id="41" orientation="0"/>
+                    <terminal x="0" y="16" id="42" orientation="2"/>
                 </terminals>
                 <inputs/>
                 <elementInformations>
@@ -1390,9 +1319,45 @@
                 </dynamic_texts>
                 <texts_groups/>
             </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/380_signaling_operating/11_optical_signaling/lampe2.elmt" x="1000" y="590" z="10" freezeLabel="false" prefix="" uuid="{bbca2c3c-c3cc-4bfd-ac69-6e794776b623}" orientation="0">
+                <terminals>
+                    <terminal x="0" y="-16" id="43" orientation="0"/>
+                    <terminal x="0" y="16" id="44" orientation="2"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1">H6</elementInformation>
+                    <elementInformation name="label" show="1">H6</elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="15" y="-9.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{e407b6d7-e054-4d3c-9c8c-7ec563d53dfb}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text>H6</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/10_allpole/380_signaling_operating/11_optical_signaling/lampe_clignotante.elmt" x="120" y="600" z="10" freezeLabel="false" prefix="" uuid="{49796d9e-5a45-4cec-afae-d2eaed115cb8}" orientation="0">
+                <terminals>
+                    <terminal x="0" y="-16" id="45" orientation="0"/>
+                    <terminal x="0" y="16" id="46" orientation="2"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1">H0</elementInformation>
+                    <elementInformation name="label" show="1">H0</elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="15" y="-9.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{316b0326-626d-4518-b530-3fc664ed483b}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text>H0</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
         </elements>
         <conductors>
-            <conductor num="" conductor_color="" type="multi" element2_name="Emergency stop key release" x="0" y="0" element2_linked="" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" bicolor="false" condsize="1" numsize="7" element2="{fa5d360a-ed00-40fe-98db-9d2c677cb684}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="35" terminal2="{6139cf26-93cc-46c8-8fd2-3749dbbd2195}" terminalname2="" element2_label="S0" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
+            <conductor num="" conductor_color="" type="multi" element2_name="Emergency stop key release" x="0" y="0" element2_linked="" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" bicolor="false" condsize="1" numsize="7" element2="{fa5d360a-ed00-40fe-98db-9d2c677cb684}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="7" terminal2="{6139cf26-93cc-46c8-8fd2-3749dbbd2195}" terminalname2="" element2_label="S0" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
                 <sequentialNumbers/>
             </conductor>
             <conductor num="" conductor_color="" type="multi" element2_name="Simple contact" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Contact relais thermique (NO)" bicolor="false" element1="{ba4b90e0-4ee4-4f06-b6a0-34e21755dd92}" condsize="1" numsize="7" element2="{52886f45-ad8b-404e-b947-443f9f90bc9a}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{c5f00563-02ae-4264-8113-466733255d42}" terminalname1="" terminal2="{69c4792e-5b2e-4c9e-8d01-eff45bc26593}" terminalname2="" element2_label="" element1_label="" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
@@ -1413,19 +1378,19 @@
             <conductor num="" conductor_color="" type="multi" element2_name="Emergency stop key release" x="0" y="0" element2_linked="" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Contact relais thermique (NC)" bicolor="false" element1="{8f5a3acd-9f60-43eb-99c1-8ffc10dc540a}" condsize="1" element2="{fa5d360a-ed00-40fe-98db-9d2c677cb684}" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{dbabb884-3239-41e4-8135-e788c5d831d9}" terminalname1="" terminal2="{eb04c6c7-1be0-435d-9453-c1e53cf050f3}" terminalname2="" element2_label="S0" element1_label="" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
                 <sequentialNumbers/>
             </conductor>
-            <conductor num="" conductor_color="" type="multi" x="0" element1_linked="K1" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Simple contact" bicolor="false" element1="{079a7d09-b280-4b04-b1ed-c57445f129cd}" condsize="1" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{b3b3dc63-1c98-409b-ab79-3dbaea3556cb}" terminalname1="" terminal2="34" element1_label="" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
+            <conductor num="" conductor_color="" type="multi" x="0" element1_linked="K1" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Simple contact" bicolor="false" element1="{079a7d09-b280-4b04-b1ed-c57445f129cd}" condsize="1" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{b3b3dc63-1c98-409b-ab79-3dbaea3556cb}" terminalname1="" terminal2="10" element1_label="" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
                 <sequentialNumbers/>
             </conductor>
             <conductor num="" conductor_color="" type="multi" element2_name="Coil" x="0" element1_linked="K2" y="0" element2_linked="" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Simple contact (NC)" bicolor="false" element1="{713e646f-ea9a-4b32-97c8-4c82aa87e5d2}" condsize="1" element2="{bf313a00-9aa1-4e0e-8e99-a1070fe9d611}" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{9472aef6-8807-4083-bb2c-e774011a97d9}" terminalname1="" terminal2="{8d0fa333-2d98-4a75-8a4e-21c81cce7ec3}" terminalname2="A1" element2_label="K1" element1_label="" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
                 <sequentialNumbers/>
             </conductor>
-            <conductor num="" conductor_color="" type="multi" element2_name="Simple contact (NC)" x="0" y="0" element2_linked="K2" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" bicolor="false" condsize="1" numsize="7" element2="{713e646f-ea9a-4b32-97c8-4c82aa87e5d2}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="9" terminal2="{d6e0cd1d-504b-405a-810c-7d5ae24c981d}" terminalname2="" element2_label="" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
+            <conductor num="" conductor_color="" type="multi" element2_name="Simple contact (NC)" x="0" y="0" element2_linked="K2" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" bicolor="false" condsize="1" numsize="7" element2="{713e646f-ea9a-4b32-97c8-4c82aa87e5d2}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="25" terminal2="{d6e0cd1d-504b-405a-810c-7d5ae24c981d}" terminalname2="" element2_label="" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
                 <sequentialNumbers/>
             </conductor>
             <conductor num="" conductor_color="" type="multi" element2_name="Light" x="0" element1_linked="K1" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Simple contact" bicolor="false" element1="{079a7d09-b280-4b04-b1ed-c57445f129cd}" condsize="1" element2="{1985ba87-848d-431a-a69d-4c8d1d977021}" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{b9683546-f0a2-4386-b114-ef1d46b2df3d}" terminalname1="" terminal2="{e8f2916b-c880-40ab-99eb-0b6842bd3a4c}" terminalname2="A1" element2_label="H1" element1_label="" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
                 <sequentialNumbers/>
             </conductor>
-            <conductor num="" conductor_color="" type="multi" x="0" element1_linked="K1" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Simple contact" bicolor="false" element1="{079a7d09-b280-4b04-b1ed-c57445f129cd}" condsize="1" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{b9683546-f0a2-4386-b114-ef1d46b2df3d}" terminalname1="" terminal2="9" element1_label="" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
+            <conductor num="" conductor_color="" type="multi" x="0" element1_linked="K1" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Simple contact" bicolor="false" element1="{079a7d09-b280-4b04-b1ed-c57445f129cd}" condsize="1" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{b9683546-f0a2-4386-b114-ef1d46b2df3d}" terminalname1="" terminal2="25" element1_label="" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
                 <segment orientation="vertical" length="10"/>
                 <segment orientation="vertical" length="40"/>
                 <segment orientation="horizontal" length="-190"/>
@@ -1436,16 +1401,16 @@
             <conductor num="" conductor_color="" type="multi" element2_name="Simple contact" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Light" bicolor="false" element1="{84a03406-d2a4-424c-ac48-436375b0572b}" condsize="1" numsize="7" element2="{52886f45-ad8b-404e-b947-443f9f90bc9a}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{e8f2916b-c880-40ab-99eb-0b6842bd3a4c}" terminalname1="A1" terminal2="{69c4792e-5b2e-4c9e-8d01-eff45bc26593}" terminalname2="" element2_label="" element1_label="H3" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
                 <sequentialNumbers/>
             </conductor>
-            <conductor num="" conductor_color="" type="multi" x="0" element1_linked="" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Emergency stop key release" bicolor="false" element1="{fa5d360a-ed00-40fe-98db-9d2c677cb684}" condsize="1" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{6139cf26-93cc-46c8-8fd2-3749dbbd2195}" terminalname1="" terminal2="33" element1_label="S0" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
+            <conductor num="" conductor_color="" type="multi" x="0" element1_linked="" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Emergency stop key release" bicolor="false" element1="{fa5d360a-ed00-40fe-98db-9d2c677cb684}" condsize="1" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{6139cf26-93cc-46c8-8fd2-3749dbbd2195}" terminalname1="" terminal2="9" element1_label="S0" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
                 <sequentialNumbers/>
             </conductor>
-            <conductor num="" conductor_color="" type="multi" x="0" element1_linked="K2" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Simple contact" bicolor="false" element1="{7e2a3dd0-96b6-4cee-b2ea-1dc4a0d812ca}" condsize="1" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{b3b3dc63-1c98-409b-ab79-3dbaea3556cb}" terminalname1="" terminal2="36" element1_label="" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
+            <conductor num="" conductor_color="" type="multi" x="0" element1_linked="K2" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Simple contact" bicolor="false" element1="{7e2a3dd0-96b6-4cee-b2ea-1dc4a0d812ca}" condsize="1" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{b3b3dc63-1c98-409b-ab79-3dbaea3556cb}" terminalname1="" terminal2="8" element1_label="" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
                 <sequentialNumbers/>
             </conductor>
             <conductor num="" conductor_color="" type="multi" element2_name="Coil" x="0" element1_linked="K1" y="0" element2_linked="" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Simple contact (NC)" bicolor="false" element1="{5298f34e-bf54-4573-ada4-8e5a79424a54}" condsize="1" element2="{0eece54c-5778-43a1-b316-38c212d4e4bf}" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{9472aef6-8807-4083-bb2c-e774011a97d9}" terminalname1="" terminal2="{8d0fa333-2d98-4a75-8a4e-21c81cce7ec3}" terminalname2="A1" element2_label="K2" element1_label="" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
                 <sequentialNumbers/>
             </conductor>
-            <conductor num="" conductor_color="" type="multi" x="0" element1_linked="K2" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Simple contact" bicolor="false" element1="{7e2a3dd0-96b6-4cee-b2ea-1dc4a0d812ca}" condsize="1" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{b9683546-f0a2-4386-b114-ef1d46b2df3d}" terminalname1="" terminal2="17" element1_label="" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
+            <conductor num="" conductor_color="" type="multi" x="0" element1_linked="K2" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Simple contact" bicolor="false" element1="{7e2a3dd0-96b6-4cee-b2ea-1dc4a0d812ca}" condsize="1" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{b9683546-f0a2-4386-b114-ef1d46b2df3d}" terminalname1="" terminal2="33" element1_label="" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
                 <segment orientation="vertical" length="10"/>
                 <segment orientation="vertical" length="40"/>
                 <segment orientation="horizontal" length="-180"/>
@@ -1453,16 +1418,16 @@
                 <segment orientation="vertical" length="-8"/>
                 <sequentialNumbers/>
             </conductor>
-            <conductor num="" conductor_color="" type="multi" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" bicolor="false" condsize="1" numsize="7" tension_protocol="" bus="" dash-size="2" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="34" terminal2="8" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" cable="" formula="">
+            <conductor num="" conductor_color="" type="multi" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" bicolor="false" condsize="1" numsize="7" tension_protocol="" bus="" dash-size="2" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="10" terminal2="24" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" cable="" formula="">
                 <sequentialNumbers/>
             </conductor>
             <conductor num="" conductor_color="" type="multi" element2_name="Light" x="0" element1_linked="K2" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Simple contact" bicolor="false" element1="{7e2a3dd0-96b6-4cee-b2ea-1dc4a0d812ca}" condsize="1" element2="{387bf575-3613-4031-93a1-4f9f1b9ce101}" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{b9683546-f0a2-4386-b114-ef1d46b2df3d}" terminalname1="" terminal2="{e8f2916b-c880-40ab-99eb-0b6842bd3a4c}" terminalname2="A1" element2_label="H2" element1_label="" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
                 <sequentialNumbers/>
             </conductor>
-            <conductor num="" conductor_color="" type="multi" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" bicolor="false" condsize="1" numsize="7" tension_protocol="" bus="" dash-size="2" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="36" terminal2="16" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" cable="" formula="">
+            <conductor num="" conductor_color="" type="multi" x="0" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" bicolor="false" condsize="1" numsize="7" tension_protocol="" bus="" dash-size="2" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="8" terminal2="32" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" cable="" formula="">
                 <sequentialNumbers/>
             </conductor>
-            <conductor num="" conductor_color="" type="multi" element2_name="Simple contact (NC)" x="0" y="0" element2_linked="K1" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" bicolor="false" condsize="1" numsize="7" element2="{5298f34e-bf54-4573-ada4-8e5a79424a54}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="17" terminal2="{d6e0cd1d-504b-405a-810c-7d5ae24c981d}" terminalname2="" element2_label="" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
+            <conductor num="" conductor_color="" type="multi" element2_name="Simple contact (NC)" x="0" y="0" element2_linked="K1" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" bicolor="false" condsize="1" numsize="7" element2="{5298f34e-bf54-4573-ada4-8e5a79424a54}" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="33" terminal2="{d6e0cd1d-504b-405a-810c-7d5ae24c981d}" terminalname2="" element2_label="" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="" cable="">
                 <sequentialNumbers/>
             </conductor>
             <conductor num="24V CC" conductor_color="" type="multi" element2_name="Simple contact" x="0" element1_linked="" y="0" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" element1_name="Coming arrow" bicolor="false" element1="{81cbc96c-ee2b-49c1-9c55-604877ae14fa}" condsize="1" element2="{52886f45-ad8b-404e-b947-443f9f90bc9a}" numsize="7" tension_protocol="" dash-size="2" bus="" freezeLabel="false" conductor_section="" vertical-alignment="AlignRight" terminal1="{d7fd0bec-9f05-4651-a50b-29d7ffabeb41}" terminalname1="1" terminal2="{f149fc7c-a2ce-4407-afe4-02f03d29f571}" terminalname2="" element2_label="" element1_label="" color="#aa0000" function="" horizontal-alignment="AlignBottom" text_color="#000000" formula="24V CC" cable="">
@@ -4788,7 +4753,7 @@ License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
                 </names>
                 <category name="qelectrotech-elements-main">
                     <names>
-                        <name lang="en"> </name>
+                        <name lang="en"/>
                     </names>
                     <category name="10_electric">
                         <names>
