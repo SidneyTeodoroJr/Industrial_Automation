@@ -1,0 +1,507 @@
+<project title="Material de estudo - Sesor de Proximidade Indutivo PNP 1NF M30 Autonics PR30-10DP2" version="0.100.0">
+    <titleblocktemplates>
+        <titleblocktemplate name="Sidney">
+            <information/>
+            <logos/>
+            <grid cols="t22%;r100%;t22%;" rows="25;25;">
+                <field col="0" displaylabel="true" name="Sidney Teodoro Araujo JFunior" align="left" hadjust="true" row="0" valign="center">
+                    <value>
+                        <translation lang="en">Sidney Teodoro Araujo Junior</translation>
+                    </value>
+                    <label>
+                        <translation lang="ar">المؤلف</translation>
+                        <translation lang="ca">Autor</translation>
+                        <translation lang="cs">Autor</translation>
+                        <translation lang="da">Forfatter</translation>
+                        <translation lang="de">Autor</translation>
+                        <translation lang="el">Σχεδίαση</translation>
+                        <translation lang="en">Author</translation>
+                        <translation lang="es">Autor</translation>
+                        <translation lang="fr">Auteur</translation>
+                        <translation lang="hr">Autor</translation>
+                        <translation lang="it">Autore</translation>
+                        <translation lang="pl">Autor</translation>
+                        <translation lang="pt">Autor</translation>
+                        <translation lang="pt_BR">Autor</translation>
+                        <translation lang="ro">Autor</translation>
+                        <translation lang="ru">Автор</translation>
+                        <translation lang="zh">作者</translation>
+                    </label>
+                </field>
+                <field col="1" displaylabel="false" name="Projetista Tecnico em Eletrotécnica" rowspan="1" align="center" hadjust="true" row="0" valign="center">
+                    <value>
+                        <translation lang="en">Projetista Técnico em Eletrotécnica</translation>
+                    </value>
+                    <label>
+                        <translation lang="ar">عنوان</translation>
+                        <translation lang="ca">Títol</translation>
+                        <translation lang="cs">Název</translation>
+                        <translation lang="da">Titel</translation>
+                        <translation lang="de">Titel</translation>
+                        <translation lang="en">Title</translation>
+                        <translation lang="es">Título</translation>
+                        <translation lang="fr">Titre</translation>
+                        <translation lang="hr">Naslov</translation>
+                        <translation lang="it">Titolo</translation>
+                        <translation lang="pl">Tytuł</translation>
+                        <translation lang="pt">Título</translation>
+                        <translation lang="pt_BR">Título</translation>
+                        <translation lang="ro">Titlu</translation>
+                        <translation lang="ru">Название</translation>
+                        <translation lang="zh">职称</translation>
+                    </label>
+                </field>
+                <field col="2" displaylabel="true" name="V.1" align="left" hadjust="true" row="0" valign="center">
+                    <value>
+                        <translation lang="en">V.1</translation>
+                    </value>
+                    <label>
+                        <translation lang="ar">ملف</translation>
+                        <translation lang="ca">Fitxer</translation>
+                        <translation lang="cs">Soubor</translation>
+                        <translation lang="da">Filnavn</translation>
+                        <translation lang="de">Datei</translation>
+                        <translation lang="el">Αρχείο</translation>
+                        <translation lang="en">File</translation>
+                        <translation lang="es">Archivo</translation>
+                        <translation lang="fr">Fichier</translation>
+                        <translation lang="hr">Datoteka</translation>
+                        <translation lang="it">File</translation>
+                        <translation lang="pl">Plik</translation>
+                        <translation lang="pt">Ficheiro</translation>
+                        <translation lang="pt_BR">Arquivo</translation>
+                        <translation lang="ro">Fisier</translation>
+                        <translation lang="ru">Файл</translation>
+                        <translation lang="zh">文件名</translation>
+                    </label>
+                </field>
+                <field col="0" displaylabel="true" name="date" align="left" hadjust="true" row="1" valign="center">
+                    <value>
+                        <translation lang="en">%date</translation>
+                    </value>
+                    <label>
+                        <translation lang="ar">تاريخ</translation>
+                        <translation lang="ca">Data</translation>
+                        <translation lang="cs">Datum</translation>
+                        <translation lang="da">Dato</translation>
+                        <translation lang="de">Datum</translation>
+                        <translation lang="el">Ημ/νία</translation>
+                        <translation lang="en">Date</translation>
+                        <translation lang="es">Fecha</translation>
+                        <translation lang="fr">Date</translation>
+                        <translation lang="hr">Datum</translation>
+                        <translation lang="it">Data</translation>
+                        <translation lang="pl">Data</translation>
+                        <translation lang="pt">Data</translation>
+                        <translation lang="pt_BR">Data</translation>
+                        <translation lang="ro">Data</translation>
+                        <translation lang="ru">Дата</translation>
+                        <translation lang="zh">日期</translation>
+                    </label>
+                </field>
+                <field col="2" displaylabel="true" name="folio" align="left" hadjust="true" row="1" valign="center">
+                    <value>
+                        <translation lang="en">%folio</translation>
+                    </value>
+                    <label>
+                        <translation lang="ar">صفحة</translation>
+                        <translation lang="ca">Folio</translation>
+                        <translation lang="cs">Folio</translation>
+                        <translation lang="da">Ark</translation>
+                        <translation lang="de">Seite</translation>
+                        <translation lang="el">Σελίδα</translation>
+                        <translation lang="en">Folio</translation>
+                        <translation lang="es">Folio</translation>
+                        <translation lang="fr">Folio</translation>
+                        <translation lang="hr">List</translation>
+                        <translation lang="it">Foglio</translation>
+                        <translation lang="pl">Arkusz</translation>
+                        <translation lang="pt">Folha</translation>
+                        <translation lang="pt_BR">Folha</translation>
+                        <translation lang="ro">Pagina</translation>
+                        <translation lang="ru">Фолио</translation>
+                        <translation lang="zh">当前页</translation>
+                    </label>
+                </field>
+            </grid>
+        </titleblocktemplate>
+    </titleblocktemplates>
+    <properties>
+        <property name="saveddate" show="1">09/12/2026</property>
+        <property name="saveddate-eu" show="1">09-12-2026</property>
+        <property name="saveddate-us" show="1">2026-12-09</property>
+        <property name="savedfilename" show="1">Material de estudo - Sesor de Proximidade Indutivo PNP 1NF M30 Autonics PR30-10DP2</property>
+        <property name="savedfilepath" show="1">E:/industrial_automation/QElectroTech/Material de estudo - Sesor de Proximidade Indutivo PNP 1NF M30 Autonics PR30-10DP2.qet</property>
+        <property name="savedtime" show="1">19:11</property>
+    </properties>
+    <newdiagrams>
+        <border cols="17" colsize="60" rows="8" displaycols="true" displayrows="true" rowsize="80"/>
+        <inset date="null" title="" auto_page_num="" displayAt="bottom" filename="" author="" plant="" locmach="" indexrev="" folio="%id/%total" version=""/>
+        <conductors num="_" conductor_color="" type="multi" displaytext="1" onetextperfolio="0" vertirotatetext="270" color2="#000000" horizrotatetext="0" bicolor="false" condsize="1" numsize="7" tension_protocol="" bus="" dash-size="2" conductor_section="" vertical-alignment="AlignRight" function="" horizontal-alignment="AlignBottom" text_color="#000000" cable="" formula=""/>
+        <report label="%f-%l%c"/>
+        <xrefs>
+            <xref type="protection" displayhas="cross" offset="0" slave_label="(%f-%l%c)" showpowerctc="true" delayprefix="" switchprefix="" powerprefix="" snapto="label" xrefpos="" master_label="%f-%l%c"/>
+            <xref type="coil" displayhas="cross" offset="40" slave_label="(%f-%l%c)" showpowerctc="true" delayprefix="" switchprefix="" powerprefix="" snapto="label" xrefpos="AlignTop" master_label="%f-%l%c"/>
+            <xref type="commutator" displayhas="cross" offset="0" slave_label="(%f-%l%c)" showpowerctc="true" delayprefix="" switchprefix="" powerprefix="" snapto="label" xrefpos="" master_label="%f-%l%c"/>
+        </xrefs>
+        <conductors_autonums freeze_new_conductors="false" current_autonum=""/>
+        <folio_autonums/>
+        <element_autonums freeze_new_elements="false" current_autonum=""/>
+    </newdiagrams>
+    <diagram colsize="60" indexrev="" displaycols="true" plant="" locmach="" title="" rows="8" rowsize="80" height="660" filename="" order="1" date="20261209" author="" version="0.100.0" freezeNewConductor="false" cols="17" titleblocktemplateCollection="embedded" displayAt="bottom" auto_page_num="Créer un Folio Numérotation Auto" folio="%id/%total" displayrows="true" freezeNewElement="false" titleblocktemplate="Sidney">
+        <defaultconductor num="_" conductor_color="" type="multi" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" bicolor="false" condsize="1" numsize="7" tension_protocol="" bus="" dash-size="2" conductor_section="" vertical-alignment="AlignRight" function="" horizontal-alignment="AlignBottom" text_color="#000000" cable="" formula=""/>
+        <inputs>
+            <input x="30" y="330" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;h1 style=&quot; margin-top:18px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:xx-large; font-weight:600;&quot;>Material de estudo - Sesor de Proximidade Indutivo PNP 1NF M30 Autonics PR30-10DP2&lt;/span>&lt;/h1>&lt;/body>&lt;/html>"/>
+        </inputs>
+    </diagram>
+    <diagram colsize="60" indexrev="" displaycols="true" plant="" locmach="" title="" rows="8" rowsize="80" height="660" filename="" order="2" date="20261209" author="" version="0.100.0" freezeNewConductor="false" cols="17" titleblocktemplateCollection="embedded" displayAt="bottom" auto_page_num="Créer un Folio Numérotation Auto" folio="%id/%total" displayrows="true" freezeNewElement="false" titleblocktemplate="Sidney">
+        <defaultconductor num="_" conductor_color="" type="multi" displaytext="1" vertirotatetext="270" onetextperfolio="0" color2="#000000" horizrotatetext="0" bicolor="false" condsize="1" numsize="7" tension_protocol="" bus="" dash-size="2" conductor_section="" vertical-alignment="AlignRight" function="" horizontal-alignment="AlignBottom" text_color="#000000" cable="" formula=""/>
+        <elements>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/91_en_60617/en_60617_05/en_60617_05_03/en_60617_05_03_03.elmt" x="200" y="580" z="10" freezeLabel="false" prefix="" uuid="{c6913e57-1147-4b90-94c8-ff31a98680a9}" orientation="3">
+                <terminals>
+                    <terminal x="0" y="-36" id="0" orientation="0"/>
+                    <terminal x="0" y="-4" id="1" orientation="2"/>
+                </terminals>
+                <inputs/>
+                <elementInformations/>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="2.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{736fef88-c589-4d80-b05e-891f1ae9c9d0}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/91_en_60617/en_60617_04/en_60617_04_01/en_60617_04_01_01.elmt" x="620" y="50" z="10" freezeLabel="false" prefix="" uuid="{04ab0d83-5c4d-4626-b0f1-603292259515}" orientation="0">
+                <terminals>
+                    <terminal x="-16" y="0" id="2" orientation="3"/>
+                    <terminal x="26" y="0" id="3" orientation="1"/>
+                </terminals>
+                <inputs/>
+                <elementInformations/>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="12.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{b9b4be7b-82e6-430e-8b36-439f33e24d0b}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element type="embed://import/qelectrotech-elements-main/10_electric/91_en_60617/en_60617_05/en_60617_05_05/en_60617_05_05_01.elmt" x="260" y="330" z="10" freezeLabel="false" prefix="" uuid="{3e449880-552d-4432-b730-b66e3b16b630}" orientation="0">
+                <terminals/>
+                <inputs/>
+                <elementInformations/>
+                <dynamic_texts>
+                    <dynamic_elmt_text frame="false" Halignment="AlignLeft" x="5" y="2.5" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{72503ea8-080c-41a0-a742-26697642c176}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+        </elements>
+        <inputs>
+            <input x="62.6773" y="440.461" rotation="270" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:11pt; font-weight:600;&quot;>CIRCUITO PRINCIPAL&lt;/span>&lt;/p>&lt;/body>&lt;/html>"/>
+            <input x="760" y="30" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;>DIAGRAMA ELÉTRICO (PNP)&lt;/span>&lt;/p>&lt;/body>&lt;/html>"/>
+        </inputs>
+        <shapes>
+            <shape type="Rectangle" ry="0" closed="0" z="0" is_movable="1" y1="270" y2="450" x1="60" x2="100" rx="0">
+                <pen style="SolidLine" widthF="1" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+        </shapes>
+    </diagram>
+    <collection>
+        <category name="import">
+            <names>
+                <name lang="ca">Elements importats</name>
+                <name lang="cs">Zavedené prvky</name>
+                <name lang="da">Importerede elementer</name>
+                <name lang="de">Importierte Elemente</name>
+                <name lang="el">Εισηγμένα στοιχεία</name>
+                <name lang="en">Imported elements</name>
+                <name lang="es">Elementos importados</name>
+                <name lang="fr">Éléments importés</name>
+                <name lang="hr">Uvezeni elementi</name>
+                <name lang="it">Elementi importati</name>
+                <name lang="ja">インバートされた要素</name>
+                <name lang="nl">Elementen geïmporteerd</name>
+                <name lang="nl_BE">Elementen geïmporteerd</name>
+                <name lang="pl">Elementy importowane</name>
+                <name lang="pt">Elementos importados</name>
+                <name lang="pt_BR">Elementos importados</name>
+                <name lang="ro">Elemente importate</name>
+                <name lang="ru">Импортированные элементы</name>
+                <name lang="sl">Uvoženi elementi</name>
+                <name lang="sv">Importerade element</name>
+                <name lang="tr">İthal öğeler</name>
+                <name lang="uk">Імпортовані елементи</name>
+                <name lang="zh">导入元件</name>
+            </names>
+            <category name="qelectrotech-elements-main">
+                <category name="10_electric">
+                    <names>
+                        <name lang="cs">Elektrotechnika</name>
+                        <name lang="da">Elektrisk</name>
+                        <name lang="de">Elektrik</name>
+                        <name lang="el">Ηλεκτρικά</name>
+                        <name lang="en">Electric</name>
+                        <name lang="es">Eléctrica</name>
+                        <name lang="fr">Electrique</name>
+                        <name lang="it">Elettrica</name>
+                        <name lang="ja">電気</name>
+                        <name lang="ko">전기</name>
+                        <name lang="nl">Elektrotechniek</name>
+                        <name lang="pl">Elektrotechnika</name>
+                        <name lang="pt_BR">Elétrica</name>
+                        <name lang="ru">Электротехника</name>
+                        <name lang="zh">10_电气</name>
+                        <name lang="zn">电气工程</name>
+                    </names>
+                    <category name="10_allpole">
+                        <names>
+                            <name lang="cs">Vícežilový</name>
+                            <name lang="da">Flere ledere</name>
+                            <name lang="de">Allpolig</name>
+                            <name lang="el">Πολυγραμμικό</name>
+                            <name lang="en">All-pole</name>
+                            <name lang="es">Multifilar</name>
+                            <name lang="fr">Multifilaire</name>
+                            <name lang="hu">Többvonalas szimbólumok</name>
+                            <name lang="it">Multifilare</name>
+                            <name lang="ja">複線</name>
+                            <name lang="ko">다-극</name>
+                            <name lang="nl">Veel polig</name>
+                            <name lang="pl">Schematy wieloliniowe</name>
+                            <name lang="pt_BR">Multifilar</name>
+                            <name lang="ru">Многополюсные</name>
+                            <name lang="zh">10_全极</name>
+                        </names>
+                        <category name="395_electronics_semiconductors">
+                            <names>
+                                <name lang="cs">Elektronika a polovodiče</name>
+                                <name lang="de">Elektronik und Halbleiter</name>
+                                <name lang="el">Ηλεκτρονικά και ημιαγωγοί</name>
+                                <name lang="en">Electronics and semiconductors</name>
+                                <name lang="es">Electrónica y semiconductores</name>
+                                <name lang="fr">Electronique et semi-conducteurs</name>
+                                <name lang="it">Elettronica e semiconduttori</name>
+                                <name lang="ja">電子と半導体</name>
+                                <name lang="ko">전자 공학 및 반도체</name>
+                                <name lang="nl">Electronica en halfgeleiders</name>
+                                <name lang="pl">Elektronika i półprzewodniki</name>
+                                <name lang="pt_BR">Eletrônica e semi-condutores</name>
+                                <name lang="ru">Электроника и полупроводники</name>
+                                <name lang="zh">电子与半导体</name>
+                            </names>
+                            <category name="12_transistors">
+                                <names>
+                                    <name lang="ar">ترنزيستور</name>
+                                    <name lang="cs">Tranzistory</name>
+                                    <name lang="de">Transistoren</name>
+                                    <name lang="el">Τρανζίστορ</name>
+                                    <name lang="en">Transistors</name>
+                                    <name lang="fr">Transistors</name>
+                                    <name lang="it">Transistor</name>
+                                    <name lang="ko">트랜지스터</name>
+                                    <name lang="nl">Transistor</name>
+                                    <name lang="pl">Tranzystory</name>
+                                    <name lang="ru">Транзисторы</name>
+                                    <name lang="zh">晶体管</name>
+                                </names>
+                                <element name="transistor_1.elmt">
+                                    <definition type="element" link_type="simple" hotspot_x="20" hotspot_y="30" width="40" height="60" version="0.100.0">
+                                        <uuid uuid="{09c925fd-a17f-3cae-eb05-d594238f4f21}"/>
+                                        <names>
+                                            <name lang="ar">ترنزيستور ثنائي القطبيّة PNP</name>
+                                            <name lang="ca">Transistor bipolar PNP</name>
+                                            <name lang="cs">Bipolární tranzistor PNP</name>
+                                            <name lang="en">Transistor bipolar PNP</name>
+                                            <name lang="fr">Transistor bipolaire PNP</name>
+                                            <name lang="it">Transistor bipolare PNP</name>
+                                            <name lang="nl">Transistor bipolare PNP</name>
+                                            <name lang="pl">Tranzystor biopolarny PNP</name>
+                                            <name lang="zh">晶体管1</name>
+                                        </names>
+                                        <informations>EN 60617: 05-05-01</informations>
+                                        <description>
+                                            <polygon closed="false" y1="-6" antialias="true" y2="-5" y3="-9" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="7" x2="3" x3="4"/>
+                                            <polygon closed="false" y1="3" antialias="false" y2="12" y3="20" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="1" x2="10" x3="10"/>
+                                            <line end1="none" end2="none" y1="0" antialias="false" y2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="1" length1="1.5" x2="-10" length2="1.5"/>
+                                            <polygon closed="false" y1="-3" antialias="false" y2="-12" y3="-20" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="1" x2="10" x3="10"/>
+                                            <line end1="none" end2="none" y1="-5" antialias="false" y2="5" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="1" length1="1.5" x2="1" length2="1.5"/>
+                                            <dynamic_text Halignment="AlignLeft" frame="false" x="13" y="-10" z="6" rotation="0" font="Liberation Sans,8,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{e3ea4333-59f1-4135-b4be-9fa7fa463a60}" keep_visual_rotation="false" Valignment="AlignTop" text_from="ElementInfo">
+                                                <text/>
+                                                <info_name>label</info_name>
+                                            </dynamic_text>
+                                            <terminal type="Generic" x="10" y="-20" name="" uuid="{58030b08-4afe-44a2-ab6e-9b546d8e445e}" orientation="n"/>
+                                            <terminal type="Generic" x="10" y="20" name="" uuid="{6ec4b8f4-3470-40ae-81d5-d1e49345cb51}" orientation="s"/>
+                                            <terminal type="Generic" x="-10" y="0" name="" uuid="{d30f340c-624f-41de-82bd-980fc1f4ae5b}" orientation="w"/>
+                                        </description>
+                                    </definition>
+                                </element>
+                            </category>
+                        </category>
+                    </category>
+                    <category name="91_en_60617">
+                        <names>
+                            <name lang="cs">EN 60617</name>
+                            <name lang="da">DS/IEC 60617</name>
+                            <name lang="de">DIN EN 60617</name>
+                            <name lang="en">IEC 60617</name>
+                            <name lang="es">IEC 60617</name>
+                            <name lang="fr">EN 60617</name>
+                            <name lang="ja">電気用図記号 (JIS C 0617 / IEC 60617)</name>
+                            <name lang="ko">IEC 60617</name>
+                            <name lang="pt_BR">IEC 60617</name>
+                            <name lang="zh">91_EN_60617</name>
+                        </names>
+                        <category name="en_60617_05">
+                            <names>
+                                <name lang="cs">05- Polovodiče a elektronky</name>
+                                <name lang="da">05- Halvledere og elektronrør</name>
+                                <name lang="de">05- Halbleiter und Elektronenröhren</name>
+                                <name lang="en">05- Semiconductors and electron tubes</name>
+                                <name lang="es">05- Semiconductores y tubos electrónicos</name>
+                                <name lang="fr">05- Semiconducteurs et tubes électroniques</name>
+                                <name lang="ja">05- 半導体及び電子管</name>
+                                <name lang="ko">05- 반도체 및 전자관</name>
+                                <name lang="pt_BR">05- Semicondutores e válvulas eletrônicas</name>
+                                <name lang="zh">EN 60617 第05部分</name>
+                            </names>
+                            <category name="en_60617_05_05">
+                                <names>
+                                    <name lang="cs">05- Příklady tranzistorů</name>
+                                    <name lang="de">05- Beispiele für Transistoren</name>
+                                    <name lang="en">05- Examples of transistors</name>
+                                    <name lang="fr">05- Exemples de transistors</name>
+                                    <name lang="ja">05- トランジスタの例</name>
+                                    <name lang="ko">05- 트랜지스터의 예</name>
+                                    <name lang="pt_BR">05- Exemplos de transistores</name>
+                                    <name lang="zh">变压器与电感器</name>
+                                </names>
+                                <element name="en_60617_05_05_01.elmt">
+                                    <definition type="element" link_type="simple" hotspot_x="35" hotspot_y="45" width="50" height="50" version="0.100.0">
+                                        <uuid uuid="{fa80cae7-1876-1a31-4440-d72f809ea387}"/>
+                                        <names>
+                                            <name lang="ca">Transistor PNP</name>
+                                            <name lang="cs">PNP-Tranzistor</name>
+                                            <name lang="de">PNP-Transistor</name>
+                                            <name lang="en">PNP transistor</name>
+                                            <name lang="fr">Transistor PNP</name>
+                                            <name lang="zh">接线端子01</name>
+                                        </names>
+                                        <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+                                        <description>
+                                            <dynamic_text Halignment="AlignLeft" frame="false" x="5" y="2.5" z="1" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{df6f4268-969c-400a-82a1-b391d4e3196e}" keep_visual_rotation="false" Valignment="AlignTop" text_from="ElementInfo">
+                                                <text/>
+                                                <info_name>label</info_name>
+                                            </dynamic_text>
+                                            <line end1="none" end2="none" y1="-30" antialias="false" y2="-10" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-10" length1="1.5" x2="-10" length2="1.5"/>
+                                            <line end1="none" end2="none" y1="-15" antialias="false" y2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-10" length1="1.5" x2="10" length2="1.5"/>
+                                            <line end1="none" end2="none" y1="-20" antialias="false" y2="-20" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-10" length1="1.5" x2="-30" length2="1.5"/>
+                                            <line end1="none" end2="none" y1="-40" antialias="false" y2="-25" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="10" length1="1.5" x2="-10" length2="1.5"/>
+                                            <polygon closed="false" y1="-31" antialias="false" y2="-27" y3="-28" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-5" x2="-7" x3="-3"/>
+                                        </description>
+                                    </definition>
+                                </element>
+                            </category>
+                            <category name="en_60617_05_03">
+                                <names>
+                                    <name lang="cs">03- Příklady polovodičových diod</name>
+                                    <name lang="de">03- Beispiele für Halbleiterdioden</name>
+                                    <name lang="en">03- Examples of semiconductor diodes</name>
+                                    <name lang="fr">03- Exemples de diodes à semiconducteur</name>
+                                    <name lang="ja">03- 半導体ダイオードの例</name>
+                                    <name lang="ko">03- 반도체 다이오드의 예</name>
+                                    <name lang="pt_BR">03- Exemplos de diodos semicondutores</name>
+                                    <name lang="zh">电容器</name>
+                                </names>
+                                <element name="en_60617_05_03_03.elmt">
+                                    <definition type="element" link_type="simple" hotspot_x="15" hotspot_y="50" width="30" height="60" version="0.100.0">
+                                        <uuid uuid="{1b1c7544-3277-eece-dcc1-ada9a9648a4b}"/>
+                                        <names>
+                                            <name lang="ca">Díode sensor de temperatura</name>
+                                            <name lang="cs">Dioda s teplotní závislostí</name>
+                                            <name lang="de">Halbleiterdiode, allgemein</name>
+                                            <name lang="en">Temperature sensing diode</name>
+                                            <name lang="fr">Diode à semiconducteur (symbole général)</name>
+                                            <name lang="zh">接线端子03</name>
+                                        </names>
+                                        <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+                                        <description>
+                                            <dynamic_text Halignment="AlignLeft" frame="false" x="5" y="2.5" z="1" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{7ecda9b1-41a7-4c86-b871-46312753a584}" keep_visual_rotation="false" Valignment="AlignTop" text_from="ElementInfo">
+                                                <text/>
+                                                <info_name>label</info_name>
+                                            </dynamic_text>
+                                            <line end1="none" end2="none" y1="-40" antialias="false" y2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" length1="1.5" x2="0" length2="1.5"/>
+                                            <line end1="none" end2="none" y1="-10" antialias="false" y2="-10" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-10" length1="1.5" x2="10" length2="1.5"/>
+                                            <polygon y1="-30" antialias="false" y2="-30" y3="-10" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-10" x2="10" x3="0"/>
+                                            <terminal type="Generic" x="0" y="0" name="" uuid="{3793def3-eba6-4d3a-8db2-26133d17fe47}" orientation="s"/>
+                                            <terminal type="Generic" x="0" y="-40" name="" uuid="{34046af2-1059-42a6-a3b5-27595770adff}" orientation="n"/>
+                                        </description>
+                                    </definition>
+                                </element>
+                            </category>
+                        </category>
+                        <category name="en_60617_04">
+                            <names>
+                                <name lang="cs">04- Základní pasivní součástky</name>
+                                <name lang="da">04- Grundlæggende passive komponenter</name>
+                                <name lang="de">04- Passive Bauelemente</name>
+                                <name lang="en">04- Basic passive components</name>
+                                <name lang="es">04- Componentes pasivos básicos</name>
+                                <name lang="fr">04- Composants passifs de base</name>
+                                <name lang="ja">04- 基礎受動部品</name>
+                                <name lang="ko">04- 기본 수동 부품</name>
+                                <name lang="pt_BR">04- Componentes passivos básicos</name>
+                                <name lang="zh">EN 60617 第04部分</name>
+                            </names>
+                            <category name="en_60617_04_01">
+                                <names>
+                                    <name lang="cs">01- Rezistory</name>
+                                    <name lang="de">01- Widerstände</name>
+                                    <name lang="en">01- Resistors</name>
+                                    <name lang="fr">01- Résistances</name>
+                                    <name lang="ja">01- 抵抗器</name>
+                                    <name lang="ko">01- 저항</name>
+                                    <name lang="pt_BR">01- Resistores</name>
+                                    <name lang="zh">接线端子01</name>
+                                </names>
+                                <element name="en_60617_04_01_01.elmt">
+                                    <definition type="element" link_type="simple" hotspot_x="30" hotspot_y="10" width="70" height="20" version="0.100.0">
+                                        <uuid uuid="{8a93784c-adcc-ba45-f11c-881b954ac0d4}"/>
+                                        <names>
+                                            <name lang="ca">Resistència, símbol general</name>
+                                            <name lang="cs">Rezistory</name>
+                                            <name lang="de">Widerstand
+Dämpfungsglied</name>
+                                            <name lang="en">Resistor, general symbol</name>
+                                            <name lang="fr">Résistance</name>
+                                            <name lang="zh">连接点</name>
+                                        </names>
+                                        <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+                                        <description>
+                                            <dynamic_text Halignment="AlignLeft" frame="false" x="5" y="12.5" z="1" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{311588ad-ca3b-4879-b900-33181d359904}" keep_visual_rotation="false" Valignment="AlignTop" text_from="ElementInfo">
+                                                <text/>
+                                                <info_name>label</info_name>
+                                            </dynamic_text>
+                                            <line end1="none" end2="none" y1="0" antialias="false" y2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-20" length1="1.5" x2="-10" length2="1.5"/>
+                                            <rect ry="0" x="-10" y="-5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" width="30" height="10" rx="0"/>
+                                            <line end1="none" end2="none" y1="0" antialias="false" y2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="20" length1="1.5" x2="30" length2="1.5"/>
+                                            <terminal type="Generic" x="-20" y="0" name="" uuid="{70a74afa-71c1-476b-b0f8-5a5b74ec4ab1}" orientation="w"/>
+                                            <terminal type="Generic" x="30" y="0" name="" uuid="{12f3ad4a-3566-4a79-88b7-5178a6af1efa}" orientation="e"/>
+                                        </description>
+                                    </definition>
+                                </element>
+                            </category>
+                        </category>
+                    </category>
+                </category>
+            </category>
+        </category>
+    </collection>
+</project>
